@@ -1,0 +1,1197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cuistot Duet</title>
+<meta name="claude:search" content="Cuistot Duet, a cozy illustrated kitchen companion for one or two cooks on a phone, tablet or TV. Three menus: a weeknight Red Sauce Supper (whipped ricotta crostini, crispy chicken cutlets, vodka pasta, arugula salad), a slow Sunday braise with muffins, onion tart and apple crisp, and an Alpine Christmas supper with roast duck, red cabbage, potato dumplings and hand-stretched apple strudel. A flexible planner shares the steps between two cooks around the oven and adapts to experience and pace, with one-tap steps, big timers and undo. Storybook drawings on a snowy wallpaper in parchment, evergreen, cranberry and gold.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,400..800,0..100,0..1&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F1EBDD,#101914);--card:light-dark(#FBF7EE,#17231d);--card2:light-dark(#F4ECDC,#1f2d26);--ink:light-dark(#302E28,#EFE8D7);--mute:light-dark(#6c6554,#aaa391);--green:light-dark(#263C32,#b9d3c2);--ever:#182820;--forest:#263C32;--brass:#A78B57;--brassT:light-dark(#7a6234,#dcbf87);--gold:#D4A954;--cran:light-dark(#8E3A37,#eba39e);--stone:light-dark(#DDD5C5,#2d3b34);--chA:light-dark(#2F63A0,#8fb6e6);--chB:light-dark(#A23B6B,#eba0c5);--muffins:light-dark(#8B5A2B,#e3b47e);--tart:light-dark(#5d6834,#c5d08d);--roast:light-dark(#9E3B37,#f0a29b);--crisp:light-dark(#3f6f43,#a3d3a6);--duck:light-dark(#9a5524,#e7b083);--rk:light-dark(#6E3A8C,#d2a7ea);--kn:light-dark(#7d6d1f,#dccf86);--st:light-dark(#a0601d,#ecbb7c);--rt:light-dark(#9a6b1f,#e6c27e);--vp:light-dark(#B0413E,#f2a29b);--cut:light-dark(#8f5f1c,#e3b77a);--ar:light-dark(#4d7a2f,#aed38f);--disp:Fraunces,Georgia,serif;--ui:Nunito,"Segoe UI",system-ui,sans-serif;--hand:Caveat,"Segoe Print","Bradley Hand",cursive;--pad:2.6vw;--sh:0 .25rem .9rem rgb(60 40 20/.10);
+--wall:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240' viewBox='0 0 240 240'%3E%3Cg fill='none' stroke-linecap='round' stroke-width='2'%3E%3Cpath stroke='%23A78B57' stroke-opacity='.3' d='M40 24v32M26 32l28 16M26 48l28-16M40 24l-5 5M40 24l5 5M40 56l-5-5M40 56l5-5M172 140v20M163 145l18 10M163 155l18-10'/%3E%3Cpath stroke='%233E6B52' stroke-opacity='.24' d='M128 64c13-9 28-15 44-17M139 57l-6-9M149 52l-5-9M159 49l-3-9M140 58l2 8M150 53l3 8M160 50l4 8M22 204c10-15 23-25 39-31M31 193l-8-4M39 185l-7-6M47 179l-5-7M34 195l3 7M42 187l5 6M50 181l6 5'/%3E%3C/g%3E%3Cpath d='M92 108q0 12 12 12q-12 0-12 12q0-12-12-12q12 0 12-12z' fill='%23D4A954' fill-opacity='.32'/%3E%3Cpath d='M204 206c-6-6-14-2-14 4 0 7 14 14 14 14s14-7 14-14c0-6-8-10-14-4z' fill='%23C8443C' fill-opacity='.16'/%3E%3Cg fill='%23A78B57' fill-opacity='.3'%3E%3Ccircle cx='120' cy='28' r='2.5'/%3E%3Ccircle cx='212' cy='92' r='2'/%3E%3Ccircle cx='100' cy='204' r='2'/%3E%3Ccircle cx='18' cy='112' r='1.8'/%3E%3Ccircle cx='226' cy='20' r='1.6'/%3E%3C/g%3E%3C/svg%3E");
+--hills:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 140' preserveAspectRatio='xMidYMax slice'%3E%3Cpath d='M0 84C190 46 380 66 560 86S910 56 1110 70 1420 96 1600 64V140H0Z' fill='%23DCE6DF' fill-opacity='.8'/%3E%3Cg fill='%233E6B52' fill-opacity='.32'%3E%3Cpath d='M145 72l19 22h-8l12 18H122l12-18h-8z'/%3E%3Cpath d='M1250 62l16 26h-9l13 20h-40l13-20h-9z'/%3E%3Cpath d='M1290 76l11 18h-6l9 14h-28l9-14h-6z'/%3E%3C/g%3E%3Cpath d='M0 110C240 84 470 102 700 114S1120 90 1360 102 1520 116 1600 108V140H0Z' fill='%23F4F7F3'/%3E%3C/svg%3E")}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--wall:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240' viewBox='0 0 240 240'%3E%3Cg fill='none' stroke-linecap='round' stroke-width='2'%3E%3Cpath stroke='%23D4A954' stroke-opacity='.15' d='M40 24v32M26 32l28 16M26 48l28-16M40 24l-5 5M40 24l5 5M40 56l-5-5M40 56l5-5M172 140v20M163 145l18 10M163 155l18-10'/%3E%3Cpath stroke='%237FA86F' stroke-opacity='.15' d='M128 64c13-9 28-15 44-17M139 57l-6-9M149 52l-5-9M159 49l-3-9M140 58l2 8M150 53l3 8M160 50l4 8M22 204c10-15 23-25 39-31M31 193l-8-4M39 185l-7-6M47 179l-5-7M34 195l3 7M42 187l5 6M50 181l6 5'/%3E%3C/g%3E%3Cpath d='M92 108q0 12 12 12q-12 0-12 12q0-12-12-12q12 0 12-12z' fill='%23D4A954' fill-opacity='.18'/%3E%3Cpath d='M204 206c-6-6-14-2-14 4 0 7 14 14 14 14s14-7 14-14c0-6-8-10-14-4z' fill='%23E88B85' fill-opacity='.13'/%3E%3C/svg%3E");--hills:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 140' preserveAspectRatio='xMidYMax slice'%3E%3Cpath d='M0 84C190 46 380 66 560 86S910 56 1110 70 1420 96 1600 64V140H0Z' fill='%231c2b24'/%3E%3Cpath d='M0 110C240 84 470 102 700 114S1120 90 1360 102 1520 116 1600 108V140H0Z' fill='%23223229'/%3E%3C/svg%3E")}}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark;--wall:none;--hills:none}
+*{box-sizing:border-box;min-width:0}
+html{font-size:clamp(15px,min(1.25vw,2.3vh),46px);scroll-padding-top:9rem;-webkit-text-size-adjust:100%}
+body{margin:0;background-color:var(--bg);background-image:radial-gradient(120% 100% at 50% 0%,light-dark(rgb(255 252 244/.8),rgb(46 80 64/.35)),transparent 70%),var(--wall);background-size:100% 60rem,15rem 15rem;background-repeat:no-repeat,repeat;color:var(--ink);font:1.05rem/1.5 var(--ui);overflow-x:clip;min-height:100vh;-webkit-tap-highlight-color:transparent}
+body::after{content:"";position:fixed;left:0;right:0;bottom:0;height:min(15vh,9rem);background:var(--hills) center bottom/100% 100% no-repeat;pointer-events:none;z-index:-1}
+h1,h2,h3,h4{font-family:var(--disp);font-variation-settings:"SOFT" 100,"WONK" 1;font-weight:650;line-height:1.08;margin:0;color:var(--green)}
+p{margin:0 0 .7rem}a{color:var(--green)}button,input{font:inherit;color:inherit}button{cursor:pointer;touch-action:manipulation}button:disabled{opacity:.4;cursor:default}
+:focus-visible{outline:.18rem solid var(--gold);outline-offset:.15rem}
+.i{width:1.15em;height:1.15em;flex:none;vertical-align:-.2em}.sr{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}.mute{color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{position:sticky;top:0;z-index:30;padding:1.2vh var(--pad) 0}
+.bar{background:var(--ever);color:#efe6d2;border-radius:1.6rem;display:flex;align-items:center;gap:.7rem;padding:.4rem .5rem .4rem .7rem;box-shadow:0 .4rem 1.4rem rgb(20 30 25/.25)}
+.brand{display:flex;gap:.55rem;align-items:center;border:0;background:none;padding:.2rem .4rem .2rem .1rem;border-radius:1rem;color:#f6efdf;text-align:left;flex:none}
+.brand:hover{background:#22382d}.brand svg{width:2.3rem;height:2.3rem;flex:none}
+.brand b{display:block;font:650 1.15rem/1.05 var(--disp);font-variation-settings:"SOFT" 100,"WONK" 1;white-space:nowrap}.brand small{display:block;font:700 .78rem var(--ui);color:var(--gold);white-space:nowrap}
+.tabs{display:flex;gap:.25rem;margin:0 auto}
+.tab{display:flex;align-items:center;gap:.45rem;min-height:2.6rem;padding:0 1rem;border:0;background:transparent;border-radius:999px;color:#dcd2bb;font:800 1rem var(--ui);white-space:nowrap;transition:background .15s}
+.tab:hover{background:#2c4639;color:#fff}.tab[aria-current]{background:#FBF7EE;color:#182820}
+.rt{display:flex;align-items:center;gap:.4rem;flex:none}
+.hb{display:inline-flex;align-items:center;gap:.4rem;min-height:2.6rem;padding:0 .95rem;border-radius:999px;border:0;background:#2a4236;color:#efe6d2;font:800 .85rem var(--ui);white-space:nowrap}
+.hb:hover{background:#355344}.hb.on{background:var(--gold);color:#1d1a12}.hb.icon{width:2.6rem;padding:0;justify-content:center}
+.clock{font:800 1.45rem/1 var(--ui);color:#fff;font-variant-numeric:tabular-nums;padding:0 .4rem 0 .5rem;white-space:nowrap}.clock small{font-size:.6em;color:#d8c9a6;margin-left:.2em}
+@media(max-width:1240px){.brand b{display:none}.brand small{display:none}}
+@media(max-width:1000px){.wide{display:none!important}.tab{padding:0 .7rem}}
+@media(max-width:760px){.top{padding:.5rem .5rem 0}.bar{padding:.3rem;gap:.2rem;border-radius:1.2rem}.brand{display:none}.tabs{flex:1;margin:0;gap:.1rem}.tab{flex:1;flex-direction:column;justify-content:center;gap:.1rem;min-height:3.1rem;padding:0 .1rem;font-size:.68rem;border-radius:.9rem}.tab .i{width:1.35rem;height:1.35rem}.hb.icon{width:2.7rem;min-height:3.1rem;border-radius:.9rem}}
+.strip{display:flex;gap:.5rem;padding-top:.5rem;overflow-x:auto;scrollbar-width:none}.strip:empty{display:none}
+.tm{display:flex;align-items:center;gap:.3rem;background:var(--card);border:.14rem solid var(--gold);border-radius:1.2rem;padding:.3rem .35rem .4rem .8rem;position:relative;overflow:hidden;box-shadow:var(--sh);flex:none}
+.tm .tx{display:flex;flex-direction:column;line-height:1.05;margin-right:.3rem}
+.tm .nm{font:800 .76rem var(--ui);color:var(--mute);max-width:13rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tm b{font:800 1.6rem var(--ui);font-variant-numeric:tabular-nums;color:var(--green)}
+.tm .ib{width:2.3rem;height:2.3rem}.pg{position:absolute;left:0;bottom:0;height:.22rem;background:var(--gold);transition:width .5s linear}
+.tm.paused b{color:var(--mute)}.tm.done{background:#9E3B37;border-color:#9E3B37;animation:pulse 1.1s infinite}.tm.done b,.tm.done .nm{color:#fff}.tm.done .ib{background:rgb(255 255 255/.2);color:#fff}
+@keyframes pulse{50%{box-shadow:0 0 0 .4rem rgb(158 59 55/.3)}}
+@media(max-width:760px){.tm b{font-size:1.25rem}.tm .ib{width:2.2rem;height:2.2rem}.tm .nm{max-width:8rem}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:2.75rem;padding:0 1.15rem;border-radius:999px;border:.12rem solid var(--green);background:transparent;color:var(--green);font:800 .95rem var(--ui);text-decoration:none;white-space:nowrap;transition:background .15s,transform .15s}
+.btn:hover:not(:disabled){background:color-mix(in srgb,var(--green) 12%,transparent)}
+.btn:active:not(:disabled){transform:scale(.97)}
+.btn.p{background:var(--forest);border-color:var(--forest);color:#FBF7EE}.btn.p:hover:not(:disabled){background:#33503f}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .btn.p{background:#cfe3d5;border-color:#cfe3d5;color:#13221b}:root:not([data-theme=light]) .btn.p:hover:not(:disabled){background:#e2efe6}}
+:root[data-theme=dark] .btn.p{background:#cfe3d5;border-color:#cfe3d5;color:#13221b}
+.btn.g{background:var(--gold);border-color:var(--gold);color:#1d1a12}.btn.g:hover:not(:disabled){background:#e0b862}
+.btn.s{min-height:2.4rem;padding:0 .9rem;font-size:.85rem}.btn.l{min-height:3.1rem;font-size:1.05rem;padding:0 1.2rem}.btn.xl{min-height:3.5rem;font-size:1.15rem;padding:0 1.5rem}
+.btn.ghost{border-color:rgb(255 255 255/.35);color:#F6EEDD}.btn.ghost:hover{background:rgb(255 255 255/.1)}
+.btn b{font-variant-numeric:tabular-nums}
+.ib{width:2.6rem;height:2.6rem;display:inline-grid;place-items:center;border:0;border-radius:50%;background:color-mix(in srgb,var(--stone) 70%,transparent);color:var(--green);flex:none;font:800 1rem var(--ui);transition:background .15s,transform .15s}
+.ib:hover{background:var(--stone)}.ib.big{width:3.1rem;height:3.1rem;font-size:1.1rem}
+.acts{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:.9rem}.acts.c{justify-content:center}
+.card{background:var(--card);border-radius:1.5rem;padding:1.15rem 1.35rem;border:1px solid var(--stone);box-shadow:var(--sh)}
+.lbl{font:700 1.5rem/1 var(--hand);color:var(--brassT);margin:0 0 .4rem}
+.lbl2{display:block;font:800 .85rem var(--ui);color:var(--mute);margin:0 0 .35rem}
+.meta1{font:700 .9rem var(--ui);color:var(--mute);margin:0}
+.tag{display:inline-flex;align-items:center;gap:.35rem;font:800 .8rem var(--ui);color:var(--c);white-space:nowrap}
+.tag::before{content:"";width:.6rem;height:.6rem;border-radius:50%;background:var(--c)}
+.mini{display:block;width:2.8rem;height:2.8rem;border-radius:50%;overflow:hidden;background:var(--card2);flex:none;border:.1rem solid var(--stone)}
+.mini svg{display:block;width:160%;height:auto;margin:-4% 0 0 -30%}
+.pic svg{display:block;width:100%;height:auto}
+.cb{display:inline-grid;place-items:center;width:2.2rem;height:2.2rem;border-radius:.7rem;border:.16rem solid var(--green);background:var(--card);flex:none;transition:background .15s}
+.cb .i{width:1.3rem;height:1.3rem;color:#fff;opacity:0}
+input.sr:checked+.cb{background:var(--forest);border-color:var(--forest)}input.sr:checked+.cb .i{opacity:1}
+input.sr:focus-visible+.cb{outline:.18rem solid var(--gold);outline-offset:.15rem}
+.ck{display:flex;gap:.8rem;align-items:flex-start;padding:.5rem .5rem;border-radius:.9rem;cursor:pointer;position:relative}
+.ck:hover{background:color-mix(in srgb,var(--brass) 12%,transparent)}.ck .txt{padding-top:.2rem}.ck.on .txt{text-decoration:line-through;color:var(--mute)}
+.seg{display:inline-flex;flex-wrap:wrap;background:var(--card);border:1px solid var(--stone);border-radius:1.3rem;padding:.25rem;gap:.2rem;box-shadow:var(--sh)}
+.seg button{border:0;background:transparent;border-radius:1.1rem;min-height:2.7rem;padding:0 1.1rem;font:800 .95rem var(--ui);color:var(--mute);display:inline-flex;align-items:center;justify-content:center;gap:.4rem}
+.seg button:hover{color:var(--green)}.seg button[aria-pressed=true]{background:var(--forest);color:#fff}
+.seg.big{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;width:100%}.seg.big button{min-height:3.4rem;font-size:1rem;flex-direction:column;gap:0;line-height:1.15}.seg.big small{font-weight:700;font-size:.72rem;opacity:.8}
+.main{padding:1.1rem var(--pad) 5vh}
+body[data-view=cook] .main{padding-top:.8rem;padding-bottom:.8rem}
+@media(max-width:760px){.main{padding:.8rem .7rem 4rem}}
+.loading{font:700 2rem var(--hand);color:var(--brassT);text-align:center;padding:4rem 0}
+.sh{display:flex;align-items:baseline;flex-wrap:wrap;gap:.2rem 1rem;margin:1.8rem 0 .8rem}.sh h2{font-size:2.1rem}.sh .hand{font:700 1.5rem var(--hand);color:var(--brassT)}
+footer{margin-top:2.4rem;padding:1rem 0 8rem;border-top:.1rem dashed var(--stone);font:600 .8rem/1.6 var(--ui);color:var(--mute)}
+.av{display:grid;place-items:center;width:2.6rem;height:2.6rem;border-radius:50%;background:var(--ch);color:light-dark(#fff,#10201a);font:800 1.1rem var(--ui);flex:none;box-shadow:0 0 0 .15rem var(--card)}
+</style>
+
+<header class="top" id="top">
+<div class="bar">
+<button class="brand" data-a="menuSheet" title="Choose a dinner"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="21" r="12" fill="none" stroke="#3E6B52" stroke-width="7"/><circle cx="20" cy="21" r="12" fill="none" stroke="#7FA86F" stroke-width="3" stroke-dasharray="2 4"/><circle cx="11.5" cy="27" r="2.2" fill="#D9574F"/><circle cx="28.5" cy="14" r="2.2" fill="#D9574F"/><circle cx="30" cy="26" r="1.9" fill="#FFD36E"/><path d="M20 9c-4-4-9-3-8 0s5 2 8 0zM20 9c4-4 9-3 8 0s-5 2-8 0z" fill="#C8443C"/></svg><span><b>Cuistot Duet</b><small id="mname"></small></span></button>
+<nav class="tabs" aria-label="Sections">
+<button class="tab" data-a="go" data-v="home"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Home</span></button>
+<button class="tab" data-a="go" data-v="cook"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 14a4 4 0 1 1 2.2-7.4 4.5 4.5 0 0 1 7.6 0A4 4 0 1 1 18 14v6H6zM6 17h12"/></svg><span>Cook</span></button>
+<button class="tab" data-a="go" data-v="plan"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Plan</span></button>
+<button class="tab" data-a="go" data-v="recipes"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h6a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2zM22 5h-6a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h7z"/></svg><span>Recipes</span></button>
+<button class="tab" data-a="go" data-v="shop"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h18l-2 10H5zM8 10l3-6M16 10l-3-6M9 14v3M15 14v3"/></svg><span>Shop</span></button>
+</nav>
+<div class="rt"><button class="hb wide" id="snd" data-a="sound">Sound</button><button class="hb icon" id="tnb" data-a="tnew" aria-label="New timer" title="New timer"></button><button class="hb icon wide" id="fsb" data-a="fs" aria-label="Full screen" title="Full screen"></button><button class="hb icon" id="gear" data-a="settings" aria-label="Settings" title="Settings"></button><div class="clock wide" id="clk"></div></div>
+</div>
+<div class="strip" id="strip" aria-label="Running timers"></div>
+</header>
+
+<main id="app" class="main"><p class="loading">Setting the table…</p></main>
+
+<style>
+.hero{position:relative;overflow:hidden;background:radial-gradient(120% 140% at 85% 0%,#2f5040 0%,#182820 62%);color:#efe6d2;border-radius:2rem;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center;gap:1.4rem;padding:1.5rem 2.1rem;box-shadow:var(--sh)}
+.hero .htx{position:relative;z-index:1}
+.hero .hi{font:700 2rem/1 var(--hand);color:var(--gold);margin:0 0 .3rem;display:flex;align-items:center;gap:.5rem}.hero .hi .i{fill:#E88B85;stroke:#E88B85}
+.hero h1{font-size:3.6rem;color:#fbf3e2;margin:.1rem 0}
+.hero .tg{font:italic 500 1.3rem var(--disp);color:#e7d3a3;margin:.3rem 0 1rem;max-width:30em}
+.facts{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem}
+.fact{display:inline-flex;align-items:center;gap:.45rem;background:rgb(255 255 255/.08);border:1px solid rgb(255 255 255/.16);border-radius:999px;padding:.35rem .9rem;font:700 .95rem var(--ui);color:#f3ead6}.fact b{color:#fff}
+.hero .pic{position:relative;z-index:1}.hero .pic svg{max-height:22rem}
+.snow{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.snow i{position:absolute;top:-1rem;border-radius:50%;background:#fff;opacity:.5;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(2.5rem,34rem)}}
+.fl{animation:fl linear infinite}@keyframes fl{from{transform:translateY(-30px)}to{transform:translateY(300px)}}
+.tw{animation:tw 2.6s ease-in-out infinite}@keyframes tw{50%{opacity:.35}}
+.flk{animation:flk 2.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes flk{50%{opacity:.75;transform:scale(.93)}}
+.setup{margin-bottom:1rem;border:.16rem solid var(--gold)}.setup h2{font-size:2rem;margin-bottom:.8rem}
+.setup .q{margin:.9rem 0}
+.menus{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:1rem}
+.mcard{display:grid;grid-template-columns:9rem minmax(0,1fr);gap:1rem;align-items:center;background:var(--card);border-radius:1.6rem;border:.16rem solid var(--stone);padding:.8rem 1.1rem .8rem .8rem;text-align:left;box-shadow:var(--sh);color:inherit;transition:transform .2s}
+.mcard:hover{transform:translateY(-.2rem)}.mcard[aria-current]{border-color:var(--gold)}
+.mcard .pic{background:var(--card2);border-radius:1.2rem;overflow:hidden}
+.mcard .t3{display:block;font:650 1.5rem/1.1 var(--disp);font-variation-settings:"SOFT" 100,"WONK" 1;color:var(--green);margin:.15rem 0 .3rem}
+.mcard .sub{display:block;font:600 .9rem/1.4 var(--ui);color:var(--mute)}
+.badge{display:inline-block;font:800 .75rem var(--ui);background:var(--gold);color:#1d1a12;border-radius:999px;padding:.1rem .6rem}
+.recs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem}
+.rcard{display:flex;flex-direction:column;background:var(--card);border-radius:1.6rem;overflow:hidden;border:1px solid var(--stone);box-shadow:var(--sh)}
+.rcard>button{all:unset;cursor:pointer;display:block}.rcard .pic{background:var(--card2);padding:.4rem .4rem 0}
+.rcard .bd{padding:.7rem 1rem 1rem;display:flex;flex-direction:column;gap:.3rem;flex:1}
+.course{display:block;font:700 1.35rem/1 var(--hand);color:var(--c)}
+.rcard .t3{display:block;font:650 1.25rem/1.1 var(--disp);font-variation-settings:"SOFT" 100,"WONK" 1;color:var(--green)}
+.bar2{display:block;height:.4rem;background:var(--stone);border-radius:1rem;overflow:hidden;margin-top:.3rem}.bar2 i{display:block;height:100%;background:var(--c);border-radius:1rem}
+.inc{display:flex;align-items:center;gap:.5rem;margin-top:auto;padding-top:.5rem;font:800 .85rem var(--ui);color:var(--mute);cursor:pointer}.inc .cb{width:1.8rem;height:1.8rem;border-radius:.55rem}
+@media(max-width:1000px){.recs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.hero{grid-template-columns:1fr;padding:1.2rem}.hero .pic{order:-1}.hero h1{font-size:2.6rem}.mcard{grid-template-columns:6.5rem minmax(0,1fr)}}
+</style>
+
+<style>
+.cw{display:grid;gap:1rem}
+.cw.split,.cw.solo{height:calc(100vh - var(--hh,6rem) - 1.7rem);height:calc(100dvh - var(--hh,6rem) - 1.7rem);min-height:24rem}
+.cw.split{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.cw.solo{grid-template-columns:minmax(0,1fr) minmax(0,21rem)}
+.cw.narrow{grid-template-columns:minmax(0,1fr);gap:.7rem}
+.cp{--c:var(--green);display:flex;flex-direction:column;min-height:0;background:var(--card);border-radius:1.8rem;border:.18rem solid color-mix(in srgb,var(--ch) 30%,var(--stone));box-shadow:var(--sh);overflow:hidden;touch-action:pan-y}
+.cw.split .cp.act,.cw.solo .cp,.cw.narrow .cp{border-color:var(--ch)}
+.cph{display:flex;align-items:center;gap:.7rem;padding:.6rem .8rem;background:color-mix(in srgb,var(--ch) 13%,var(--card));border-bottom:1px solid var(--stone)}
+.cph .who{flex:1}.cph .who b{display:block;font:800 1.05rem/1.2 var(--ui);color:var(--ink)}.cph .who small{display:block;font:700 .8rem var(--ui);color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cpt{display:flex;gap:.4rem;flex:none}
+.cpb{flex:1;min-height:0;overflow:auto;padding:1rem 1.4rem;scrollbar-width:thin;position:relative}
+.rk{display:flex;align-items:center;gap:.6rem;margin-bottom:.3rem}.rk .mini{width:2.6rem;height:2.6rem}.rk b{display:block;font:700 1.45rem/1 var(--hand);color:var(--c)}.rk small{display:block;font:800 .82rem var(--ui);color:var(--mute)}
+.cpb h2{font-size:2.35rem;margin:.25rem 0 .55rem}
+.cpb .sx{font-size:1.35rem;line-height:1.5;margin:0;max-width:36em}
+.split .cpb h2{font-size:2.1rem}.split .cpb .sx{font-size:1.25rem}
+.fsl{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.85rem}
+.fsl span{background:color-mix(in srgb,var(--c) 10%,var(--card2));border:.1rem solid color-mix(in srgb,var(--c) 25%,transparent);border-radius:999px;padding:.25rem .85rem;font:700 1rem var(--ui)}.fsl b{font-weight:800}
+.tip{margin-top:.9rem;padding:.65rem .9rem;border-radius:1rem;background:color-mix(in srgb,var(--gold) 14%,transparent);border:.1rem dashed var(--brass);font-size:1.02rem;max-width:40em}.tip b{font:700 1.25rem var(--hand);color:var(--brassT);margin-right:.35rem}
+.note{display:flex;gap:.55rem;align-items:center;padding:.5rem .8rem;border-radius:1rem;margin-bottom:.7rem;font:800 .92rem/1.3 var(--ui);background:var(--card2);color:var(--ink)}
+.note.wait{background:color-mix(in srgb,var(--gold) 20%,var(--card2))}.note.tog{background:color-mix(in srgb,var(--chB) 14%,var(--card2))}.note.first{background:color-mix(in srgb,var(--chA) 12%,var(--card2))}
+.cpf{padding:.7rem .9rem .9rem;border-top:1px solid var(--stone);background:var(--card)}
+.sacts{display:flex;gap:.5rem;align-items:stretch}
+.sacts .go{flex:1 1 auto;min-height:4.2rem;font-size:1.3rem;border-radius:1.4rem;white-space:normal;line-height:1.1;text-align:left;padding:0 1.1rem}
+.go>span{display:flex;flex-direction:column;align-items:flex-start}.go small{display:block;font:700 .66em/1.2 var(--ui);opacity:.88}
+.sacts .btn.l{border-radius:1.2rem;min-height:4.2rem;padding:0 1rem}.sacts .btn.sqb{width:4.2rem;padding:0;flex:none}
+.nx{display:block;text-align:left;width:min(100%,30rem);border:.12rem dashed var(--stone);border-radius:1.1rem;padding:.7rem 1rem;margin:.4rem 0 .6rem;background:var(--card2)}.nx b{font:800 1.15rem/1.25 var(--ui);margin-right:.4rem}
+.getr{margin-top:1rem;border:.12rem dashed var(--stone);border-radius:1.1rem;padding:.2rem .7rem .4rem;max-width:44rem}
+.getr summary{font:700 1.45rem var(--hand);color:var(--brassT);padding:.35rem .2rem;cursor:pointer}
+.cw.hasb{grid-template-rows:auto minmax(0,1fr)}.cw>.banner{grid-column:1/-1}
+.banner{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem;padding:.6rem 1rem;border-radius:1.2rem;background:color-mix(in srgb,var(--gold) 18%,var(--card));border:.12rem solid var(--gold);font:800 .95rem var(--ui)}
+.then{margin:.5rem .2rem 0;font:700 .85rem var(--ui);color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.idle{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:.4rem;min-height:17rem}.idle>svg{width:6.5rem}.cpb.idle h2{font-size:1.9rem;margin:.2rem 0}
+.csw{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+.cs{display:flex;align-items:center;gap:.55rem;padding:.45rem .6rem;border-radius:1.2rem;border:.18rem solid var(--stone);background:var(--card);text-align:left;min-height:3.6rem;box-shadow:var(--sh);color:var(--ink)}
+.cs .av{width:2.4rem;height:2.4rem;font-size:1rem}.cs b{display:block;font:800 .95rem/1.15 var(--ui)}.cs small{display:block;font:700 .78rem var(--ui);color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cs[aria-pressed=true]{border-color:var(--ch);background:color-mix(in srgb,var(--ch) 13%,var(--card))}
+.cside{display:flex;flex-direction:column;gap:1rem;min-height:0;overflow:auto;scrollbar-width:thin}
+.upn{padding:1rem}
+.ur{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:.6rem;align-items:center;padding:.45rem 0;border-top:.1rem dotted var(--stone)}
+.ur .mini{width:2.4rem;height:2.4rem}.ur .t{display:block;font:800 .95rem/1.2 var(--ui)}.ur small{display:block;font:700 .78rem var(--ui);color:var(--mute)}
+.ur .av{width:1.9rem;height:1.9rem;font-size:.8rem}
+.cw.narrow .cp,.cw.narrow .cpb{overflow:visible}
+.csw+.cp .cph>.av,.csw+.cp .who>b{display:none}.csw+.cp .who small{font-size:.9rem;color:var(--ink)}
+.cw.narrow .cpf{position:sticky;bottom:0;z-index:3;border-radius:0 0 1.6rem 1.6rem;box-shadow:0 -.5rem 1rem rgb(40 30 20/.08);padding-bottom:calc(.8rem + env(safe-area-inset-bottom))}
+.cw.narrow .cpb h2{font-size:1.85rem}.cw.narrow .cpb .sx{font-size:1.15rem}.cw.narrow .cpb{padding:.9rem 1rem}
+@media(max-width:560px){.cpt .btn span{display:none}.cpt .btn{padding:0 .75rem}.sacts .go{font-size:1.12rem;padding:0 .8rem}.sacts .btn.sqb{width:3.4rem}.sacts .btn.l{padding:0 .7rem}.cpf{padding:.6rem .6rem .7rem}.cph{padding:.5rem .6rem}}
+</style>
+
+<style>
+.phead{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1rem;margin:.6rem 0 1rem}
+.phead h1{font-size:3rem}
+.sum{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:1rem}
+.hl{font:650 2.4rem/1.05 var(--disp);font-variation-settings:"SOFT" 100,"WONK" 1;color:var(--green);margin:.1rem 0 .4rem}
+.hl.late{color:var(--cran)}
+.stp{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}.stp b{font:800 1.4rem var(--ui);min-width:6.6rem;text-align:center;font-variant-numeric:tabular-nums;color:var(--green)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{min-height:2.6rem;padding:0 1rem;border-radius:999px;border:.12rem solid var(--stone);background:var(--card2);font:800 .92rem var(--ui);color:var(--ink);display:inline-flex;align-items:center;gap:.4rem}
+.chip:hover{border-color:var(--gold)}.chip.on,.chip[aria-pressed=true]{background:var(--forest);border-color:var(--forest);color:#fff}
+.chip.off{opacity:.55;text-decoration:line-through}
+.gantt{padding:1rem 1.2rem}
+.lane{display:grid;grid-template-columns:7rem minmax(0,1fr);gap:.8rem;align-items:center;margin:.45rem 0}
+.lane>span{display:flex;align-items:center;gap:.4rem;font:800 .9rem var(--ui);color:var(--mute)}.lane .av{width:1.8rem;height:1.8rem;font-size:.75rem}
+.track{position:relative;height:2.5rem;background:color-mix(in srgb,var(--stone) 55%,transparent);border-radius:.8rem}
+.blk{position:absolute;top:.25rem;bottom:.25rem;background:var(--c);border-radius:.45rem;color:#fff;font:800 .7rem/2rem var(--ui);padding:0 .25rem;overflow:hidden;white-space:nowrap;text-align:center;min-width:.25rem}
+.blk.pass{opacity:.35}
+.vl{position:absolute;top:-.35rem;bottom:-.35rem;width:.22rem;border-radius:.2rem;background:var(--cran)}.vl.now{background:var(--gold)}
+.ticks{position:relative;height:1.4rem;margin-left:7.8rem;font:700 .75rem var(--ui);color:var(--mute)}.ticks span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));gap:1rem}
+.col h3{display:flex;align-items:center;gap:.5rem;font-size:1.5rem;margin-bottom:.5rem}
+.row{display:grid;grid-template-columns:5.6rem minmax(0,1fr);gap:.6rem;padding:.45rem 0;border-top:.1rem dotted var(--stone);align-items:baseline}
+.row time{font:800 .9rem var(--ui);color:var(--brassT);font-variant-numeric:tabular-nums}.row time small{display:block;font-weight:700;color:var(--mute);font-size:.75rem}
+.row b{display:block;font:800 .98rem/1.25 var(--ui)}.row .dt{font:700 .78rem var(--ui);color:var(--mute)}
+.row.both b::after{content:" · together";color:var(--chB);font-weight:800}
+.dmark{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.6rem 1rem;margin:.4rem 0;border-radius:1rem;background:color-mix(in srgb,var(--cran) 12%,var(--card));border:.14rem dashed var(--cran)}
+.dmark span{font:700 1.6rem/1 var(--hand);color:var(--cran)}.dmark b{font:800 1rem var(--ui);color:var(--cran)}
+@media(max-width:900px){.sum{grid-template-columns:1fr}.lane{grid-template-columns:4.6rem minmax(0,1fr)}.ticks{margin-left:5.4rem}.hl{font-size:1.9rem}.phead h1{font-size:2.4rem}}
+</style>
+
+<style>
+.rlib{display:grid;grid-template-columns:15rem minmax(0,1fr);gap:1.2rem;align-items:start}
+.rrail{display:flex;flex-direction:column;gap:.6rem;position:sticky;top:8rem}
+.rtab{display:flex;align-items:center;gap:.7rem;padding:.5rem;border-radius:1.3rem;border:.14rem solid transparent;background:transparent;text-align:left;font:800 1rem/1.15 var(--ui);color:var(--ink)}
+.rtab:hover{background:var(--card)}.rtab small{display:block;font:700 1.25rem/1 var(--hand);color:var(--c);margin-bottom:.1rem}
+.rtab .mini{width:4rem;height:4rem}.rtab[aria-current]{background:var(--card);border-color:var(--c);box-shadow:var(--sh)}
+.rsheet{background:var(--card);border-radius:2rem;padding:1.6rem 2rem 2rem;border:1px solid var(--stone);box-shadow:var(--sh)}
+.rtop{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:1.6rem;align-items:center}
+.rtop .pic{background:var(--card2);border-radius:1.5rem;padding:.5rem}.rtop .pic svg{max-height:19rem}
+.rtop h2{font-size:2.6rem}.rtop .sub{font:italic 500 1.2rem var(--disp);color:var(--mute);margin:.4rem 0 1rem}
+.meta{display:flex;flex-wrap:wrap;gap:.6rem;margin:0 0 .4rem}.meta div{background:var(--card2);border-radius:1rem;padding:.45rem .9rem}
+.meta dt{font:800 .72rem var(--ui);color:var(--mute)}.meta dd{margin:0;font:800 1rem var(--ui);color:var(--green)}
+.intro{font-size:1.15rem;margin:1.3rem 0 .6rem;max-width:50rem}
+.kit{font:700 .95rem var(--ui);color:var(--mute);display:flex;gap:.4rem;align-items:center}
+.rcols{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:2rem;margin-top:1.2rem}
+.rcols h3{font-size:1.8rem;margin-bottom:.3rem}.rcols h4{font:700 1.5rem/1 var(--hand);color:var(--brassT);margin:1rem 0 .3rem}
+.mk{font:800 .7rem var(--ui);color:var(--brassT);border:.1rem solid var(--brass);border-radius:999px;padding:.05rem .45rem;margin-left:.35rem;white-space:nowrap;vertical-align:.12em}
+.meth{list-style:none;margin:0;padding:0}
+.meth li{display:grid;grid-template-columns:2.4rem minmax(0,1fr);gap:.7rem;padding:.75rem 0;border-bottom:.1rem dotted var(--stone)}
+.meth .no{display:grid;place-items:center;width:2.2rem;height:2.2rem;border-radius:50%;background:var(--card2);font:800 1rem var(--ui);color:var(--c)}
+.meth li.d .no{background:var(--c);color:#fff}
+.meth b{display:block;font:650 1.2rem var(--disp);font-variation-settings:"SOFT" 100,"WONK" 1;color:var(--green)}
+.tmn{display:inline-flex;align-items:center;gap:.25rem;font:800 .8rem var(--ui);color:var(--brassT)}
+.mods{margin-top:1.8rem;padding:1.2rem 1.4rem;border-radius:1.4rem;background:color-mix(in srgb,var(--brass) 10%,transparent);border:.12rem dashed var(--brass)}
+.mods h3{font-size:1.5rem;margin-bottom:.4rem}.mods ul{margin:.4rem 0 0;padding-left:1.2rem}.mods li{margin:.25rem 0}
+.left{font:700 1.9rem/1 var(--hand);color:var(--brassT);margin:.3rem 0 0}
+.pgrid{columns:3 19rem;column-gap:1rem}.pcat{break-inside:avoid;margin-bottom:1rem}
+.pcat .ph{display:flex;align-items:center;gap:.7rem;margin-bottom:.3rem}.pcat .ph svg{width:3.2rem;height:3.2rem;flex:none}
+.pcat h2{font-size:1.55rem}.pcat .ph small{margin-left:auto;font:800 .8rem var(--ui);color:var(--mute)}
+.pq{display:block;font:800 .9rem var(--ui);color:var(--green)}.pw{display:block;font:600 .8rem var(--ui);color:var(--mute)}
+.lk{border:0;background:none;padding:.3rem 0;font:800 .85rem var(--ui);color:var(--c,var(--green));display:inline-flex;align-items:center;gap:.25rem;min-height:2.2rem}.lk:hover{text-decoration:underline}
+@media(max-width:1000px){.rlib{grid-template-columns:1fr}.rrail{flex-direction:row;overflow-x:auto;position:static;scrollbar-width:none}.rtab{flex:none;width:14rem}.rtop,.rcols{grid-template-columns:1fr}.rsheet{padding:1.1rem}}
+</style>
+
+<style>
+#sheet,#alarm{position:fixed;inset:0;z-index:50;background:rgb(14 22 18/.6);display:grid;place-items:center;padding:3vh 3vw}
+#sheet[hidden],#alarm[hidden]{display:none}#alarm{z-index:60;background:rgb(14 22 18/.78)}
+.sheetin,.acard{background:var(--card);border-radius:2rem;padding:1.4rem 1.7rem;width:min(44rem,100%);max-height:92vh;overflow:auto;border:.15rem solid var(--gold);box-shadow:0 1rem 3rem rgb(0 0 0/.35)}
+@media(max-width:760px){#sheet{place-items:end center;padding:0}.sheetin{border-radius:1.6rem 1.6rem 0 0;max-height:88vh;padding:1.1rem 1rem calc(1.2rem + env(safe-area-inset-bottom))}}
+.shd{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:.6rem}.shd h2{font-size:1.9rem}
+.opt{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:.8rem;align-items:center;width:100%;padding:.7rem .8rem;border-radius:1.2rem;border:.14rem solid var(--stone);background:var(--card2);text-align:left;color:var(--ink);margin-bottom:.5rem}
+.opt:hover{border-color:var(--gold)}.opt b{display:block;font:800 1.02rem/1.2 var(--ui)}.opt small{display:block;font:700 .82rem var(--ui);color:var(--mute)}.opt .mini{width:3rem;height:3rem}
+.opt.on{border-color:var(--forest)}
+.field{display:grid;gap:.3rem;font:800 .85rem var(--ui);color:var(--mute)}.field input{font:700 max(16px,1.05rem) var(--ui);min-height:3rem;padding:0 .9rem;border:.12rem solid var(--stone);border-radius:1rem;background:var(--bg);color:var(--ink)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+.sq{margin:1rem 0}
+.mins{display:flex;align-items:center;gap:.6rem;margin-bottom:.8rem}.mins b{font:800 2.3rem var(--ui);min-width:8rem;text-align:center;color:var(--green);font-variant-numeric:tabular-nums}
+.acard{text-align:center;width:min(46rem,100%);padding:2rem 2.2rem}
+.acard .bellb{width:5rem;height:5rem;color:var(--cran);animation:ringb 1s ease-in-out infinite;transform-origin:50% 12%}
+@keyframes ringb{0%,100%{transform:rotate(0)}15%{transform:rotate(16deg)}30%{transform:rotate(-14deg)}45%{transform:rotate(10deg)}60%{transform:rotate(-6deg)}75%{transform:rotate(2deg)}}
+.acard .hand{font:700 2.5rem/1 var(--hand);color:var(--brassT);margin:.2rem 0 0}.acard h2{font-size:2.4rem;margin:.2rem 0 .6rem}.acard p{font-size:1.25rem}
+#toasts{position:fixed;z-index:70;left:50%;bottom:calc(5vh + env(safe-area-inset-bottom));transform:translateX(-50%);display:grid;gap:.5rem;width:min(36rem,94vw)}
+body[data-view=cook] #toasts{bottom:calc(9.5rem + env(safe-area-inset-bottom))}
+.toast{display:flex;align-items:center;gap:.6rem;background:var(--ever);color:#f6eedd;border:.12rem solid var(--gold);border-radius:1.2rem;padding:.55rem .55rem .55rem 1rem;font:700 1rem var(--ui);box-shadow:0 .8rem 2rem rgb(0 0 0/.3)}
+.toast span{flex:1}.toast .btn{min-height:2.6rem;border-color:var(--gold);color:var(--gold)}.toast .ib{background:rgb(255 255 255/.12);color:#fff}
+@media (pointer:fine) and (min-width:1100px){
+html{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44' viewBox='0 0 44 44'%3E%3Cpath d='M6 4l28 14-12 3.5L16 34z' fill='%23FBF7EE' stroke='%23182820' stroke-width='3' stroke-linejoin='round'/%3E%3C/svg%3E") 6 4,auto}
+a,button,label,summary{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44' viewBox='0 0 44 44'%3E%3Cpath d='M6 4l28 14-12 3.5L16 34z' fill='%23D4A954' stroke='%23182820' stroke-width='3' stroke-linejoin='round'/%3E%3C/svg%3E") 6 4,pointer}}
+</style>
+<div id="sheet" hidden><div class="sheetin" id="sheetIn" role="dialog" aria-modal="true"></div></div>
+<div id="alarm" hidden></div>
+<div id="toasts" aria-live="polite"></div>
+
+<script>
+{
+/* ================= RECIPES =================
+ step fields: t title, x text, g ingredient ids, a active min, p passive min, o oven °F (during p), w wait step (timer starts on Done),
+ tm timer min, m alarm text, c chained next step, d deps (step indexes or 'recipe:i'), an start offset from serve time, mn part of the main serving, b both cooks, tip */
+const RCP=[
+{id:'muffins',short:'Muffins',title:'Gingerbread Streusel Muffins',sub:'Molasses, warm spice and a thick, crunchy crumb',course:'Morning',prep:'25 min',cook:'20 min',yield:'16 muffins',oven:'425°F, then 350°F',
+src:'https://hostessatheart.com/gingerbread-muffins-recipe/',srcName:'Hostess at Heart, Gingerbread Muffins',
+intro:'A breakfast treat while the rest of the day gets going. A quick blast of high heat gives tall domes; the streusel is scaled up so it bakes into a crunchy, buttery cap over a soft, dark crumb.',
+before:['Melt the salted butter: 1 stick for the batter (let it cool) and 6 Tbsp for the streusel.','Set out the 2 eggs and the sour cream so they lose their chill.','Peel and finely grate 1 Tbsp fresh ginger.','Measure the flour, spices, baking powder, baking soda and salt into one big bowl.','Line 16 muffin cups.'],
+mods:['Streusel increased by half (source: ½ cup each flour and sugar, ¼ cup butter) so it is a real feature, not a dusting.','Fresh ginger, nutmeg and cloves added for a deeper gingerbread spice.','Everything else, including the 425°F then 350°F bake, follows the source.'],
+groups:[['Streusel topping',[['ms1','¾ cup','all-purpose flour',1],['ms2','¾ cup','light brown sugar, packed',1],['ms3','1½ tsp','ground cinnamon',1],['ms4','¾ tsp','ground ginger',1],['ms5','6 Tbsp','salted butter, melted',1]]],
+['Muffins',[['mm1','3 cups','all-purpose flour'],['mm2','2 tsp','ground cinnamon'],['mm3','1 tsp','ground ginger'],['mm4','¼ tsp','ground nutmeg',1],['mm5','¼ tsp','ground cloves',1],['mm6','2 tsp','baking powder'],['mm7','1 tsp','baking soda'],['mm8','½ tsp','salt'],['mm9','½ cup (1 stick)','salted butter, melted and cooled'],['mm10','2','large eggs'],['mm11','½ cup','light brown sugar, packed'],['mm12','¾ cup','molasses'],['mm13','½ cup','sour cream'],['mm14','2 tsp','vanilla extract'],['mm15','1 Tbsp','freshly grated ginger',1],['mm16','¼ cup','milk']]]],
+steps:[
+{t:'Heat the oven.',x:'Set a rack in the center and heat the oven to 425°F. Line 16 muffin cups: a 12-cup pan plus 4 cups of a second pan, or bake the last four as a small second batch.',a:2},
+{t:'Make the streusel.',x:'Stir the flour, brown sugar, cinnamon and ground ginger together. Pour in the melted butter and work it with a fork or your fingertips into damp clumps from pea to marble size. Set aside; it firms as it sits.',g:'ms1 ms2 ms3 ms4 ms5',a:6,tip:'Clumps should hold when pinched. If it looks sandy, add a spoonful more melted butter.'},
+{t:'Whisk the dry ingredients.',x:'In a large bowl, whisk the flour, cinnamon, ground ginger, nutmeg, cloves, baking powder, baking soda and salt.',g:'mm1 mm2 mm3 mm4 mm5 mm6 mm7 mm8',a:4},
+{t:'Mix the wet ingredients.',x:'In a second bowl, beat the cooled melted butter with the eggs and brown sugar until smooth. Whisk in the molasses, sour cream, vanilla and grated fresh ginger.',g:'mm9 mm10 mm11 mm12 mm13 mm14 mm15',a:5},
+{t:'Combine gently.',x:'Stir half the dry mixture into the wet. Add the milk, then the rest of the dry mixture, mixing only until no dry streaks remain. A few lumps are fine.',g:'mm16',a:3,tip:'Stop as soon as the last streak of flour disappears. Overmixing makes muffins tough.'},
+{t:'Fill and crown.',x:'Divide the batter among the lined cups, about three quarters full. Pile the streusel generously on each and press it lightly so it stays put.',a:5},
+{t:'Bake hot, then lower.',x:'Bake 5 minutes at 425°F for a quick rise. Then, without opening the door, turn the oven down to 350°F.',a:1,p:5,o:425,w:1,tm:5,m:'Turn the oven down to 350°F now. Keep the door closed.',c:7},
+{t:'Finish baking.',x:'Bake 12 to 15 minutes more, until a toothpick in the center comes out with a few moist crumbs and the tops spring back.',a:0,p:13,o:350,w:1,tm:13,m:'Check the muffins: a toothpick should show only moist crumbs.',tip:'Wet batter on the toothpick means 2 to 3 more minutes.'},
+{t:'Cool, then coffee.',x:'Let the muffins rest in the pan 5 to 8 minutes, then lift them onto a rack. Best eaten warm.',a:1,p:6,w:1,tm:6,m:'Muffins can come out of the pan now.'}]},
+
+{id:'tart',short:'Tart',title:'Caramelized Onion & Gruyère Tart',sub:'Whole-wheat shortcrust, slow onions, a just-set custard',course:'Appetizer',prep:'1 hr 15 min active',cook:'2 hr (onions and two bakes)',yield:'One 11-inch tart, about 8 slices',oven:'400°F, then 375°F',
+src:'https://pastryathome.com/caramelized-onion-and-gruyere-tart-with-whole-wheat-crust/',srcName:'Pastry at Home, Caramelized Onion and Gruyère Tart',
+intro:'Entirely homemade, crust included. Pastry and onions happen side by side, the tart bakes before the roast takes over the oven, and it rewarms beautifully just before you sit down.',
+kit:'11-inch tart pan with removable bottom, parchment, pie weights or dried beans.',
+before:['Cube 8 Tbsp cold butter for the crust and keep it in the freezer.','Fill a glass with ice water for the dough.','Thinly slice 2 lb yellow onions.','Grate 3 oz Gruyère and chop 1 tsp fresh thyme.','Set out the tart pan, parchment, and pie weights or dried beans.'],
+mods:['Crust, onion and custard quantities follow the source exactly.','A spoonful of olive oil joins the butter in the onions, and thyme sprigs cook in for the last 15 minutes.','Because the roast holds the oven at 300°F, the tart bakes earlier, rests, and rewarms at 350°F for 10 minutes before dinner.'],
+groups:[['Whole-wheat shortcrust',[['tp1','1 cup (130 g)','all-purpose flour'],['tp2','⅓ cup (41 g)','whole wheat flour'],['tp3','¼ tsp','fine sea salt'],['tp4','8 Tbsp (113 g)','cold unsalted butter, ½-inch cubes'],['tp5','¼ cup (56 g)','ice-cold water']]],
+['Caramelized onions',[['to1','4 Tbsp (56 g)','unsalted butter'],['to2','1 Tbsp','olive oil',1],['to3','2 lb (907 g)','yellow onions, thinly sliced'],['to4','About ½ tsp','fine sea salt, to taste'],['to5','To taste','freshly ground black pepper'],['to6','3 sprigs','fresh thyme',1],['to7','As needed','water, a spoonful at a time']]],
+['Gruyère custard',[['tf1','2','large eggs'],['tf2','⅓ cup (77 g)','heavy cream'],['tf3','⅓ cup (80 g)','whole milk'],['tf4','1 tsp','chopped fresh thyme'],['tf5','⅛ tsp','fine sea salt'],['tf6','A few grinds','black pepper'],['tf7','3 oz (85 g)','Gruyère, grated (about 1⅓ cups)']]]],
+steps:[
+{t:'Freeze the butter.',x:'Cut the butter into ½-inch cubes and freeze them for 15 minutes. Very cold butter gives a tender, flaky crust.',g:'tp4',a:4,p:15,w:1,tm:15,m:'Butter is frozen. Time to make the pastry.'},
+{t:'Combine the flours.',x:'Pulse or whisk the all-purpose flour, whole wheat flour and salt together.',g:'tp1 tp2 tp3',a:2},
+{t:'Cut in the butter.',x:'Add the frozen butter and pulse, or rub it in with your fingertips, until the largest pieces are the size of small peas.',g:'tp4',a:5,tip:'Work quickly so the butter stays cold. Visible bits of butter make a flaky crust.'},
+{t:'Add water gradually.',x:'Drizzle in the ice water a little at a time, tossing, until the dough holds together when squeezed. Stop as soon as it clumps.',g:'tp5',a:3,tip:'Squeeze a handful: if it holds together, it has enough water.'},
+{t:'Form and chill.',x:'Press the dough into a flat disc, wrap it tightly and refrigerate at least 1 hour.',a:2,p:60,w:1,tm:60,m:'Pastry has chilled an hour. Ready to roll.'},
+{t:'Start the onions.',x:'Melt the butter with the olive oil in a large skillet over medium heat. Add the onions and a good pinch of salt, cover, and cook 10 minutes until they collapse.',g:'to1 to2 to3 to4',a:5,p:10,w:1,tm:10,m:'Uncover the onions and turn the heat to medium-low.',d:[]},
+{t:'Caramelize slowly.',x:'Uncover, lower the heat to medium-low and cook 30 to 45 minutes, stirring often. When the pan looks dry or starts to catch, add a spoonful of water and scrape. Add the thyme sprigs for the last 15 minutes. Stop when the onions are deep amber, soft and sweet. Season with pepper, pull out the stems and let cool.',g:'to5 to6 to7',a:40,tm:40,m:'Check the onions: deep amber and jammy? If not, keep going 5 minutes at a time.',tip:'Stir every few minutes. Between stirs, there is time for small jobs nearby.'},
+{t:'Roll and line the pan.',x:'On a floured surface, roll the dough into a 13-inch round about ⅛ inch thick. Ease it into the tart pan, press it into the fluted edge and trim the excess flush with the rim.',a:12,d:[4],tip:'If the dough cracks, let it sit 5 minutes to soften. Patch any tears with scraps.'},
+{t:'Chill the shell.',x:'Refrigerate the lined pan for 30 minutes. Meanwhile, heat the oven to 400°F.',a:1,p:30,w:1,tm:30,m:'Shell is chilled and the oven should be at 400°F.'},
+{t:'Blind-bake with weights.',x:'Line the shell with parchment, fill it with pie weights or dried beans and bake 20 minutes.',a:3,p:20,o:400,w:1,tm:20,m:'Lift out the parchment and weights.'},
+{t:'Finish the blind bake.',x:'Remove the parchment and weights and bake 12 to 15 minutes more, until the base looks dry and lightly golden. Cool on a rack and lower the oven to 375°F.',a:2,p:13,o:400,w:1,tm:13,m:'Shell is done. Lower the oven to 375°F.'},
+{t:'Make the custard.',x:'Whisk the eggs, cream, milk, chopped thyme, salt and pepper until smooth.',g:'tf1 tf2 tf3 tf4 tf5 tf6',a:5,d:[],j:1},
+{t:'Assemble.',x:'Spread the cooled onions evenly over the shell. Pour the custard over them and scatter the Gruyère across the top.',g:'tf7',a:5,d:[10,11,6]},
+{t:'Bake until set.',x:'Set the tart on a baking sheet and bake at 375°F for 25 to 35 minutes, until the center is just set and the top is golden.',a:1,p:30,o:375,w:1,tm:30,m:'Check the tart: set in the center with no wobble, golden on top?',tip:'It is done when the center barely jiggles, like set jelly.'},
+{t:'Rest, then hold.',x:'Cool at least 15 minutes before removing the ring. Hold at room temperature until dinner.',a:1,p:15,w:1,tm:15,m:'The tart has rested. Hold it at room temperature until it’s time to rewarm.'},
+{t:'Rewarm and slice.',x:'Just before dinner, rewarm the tart at 350°F for about 10 minutes. Slice and serve warm.',a:2,p:10,o:350,w:1,tm:10,m:'The tart is warm. Slice and serve!',an:-12,mn:1}]},
+
+{id:'roast',short:'Roast',title:'Slow-Braised Beef Chuck Roast',sub:'Braised in cabernet and beef stock, with rich pan gravy',course:'Main course',prep:'1 hr active',cook:'3½ to 4½ hr, plus rest',yield:'4 to 6 servings',oven:'300°F',
+src:'https://www.foodnetwork.com/recipes/ree-drummond/perfect-pot-roast-recipe-2118771',srcName:'Food Network, Ree Drummond’s Perfect Pot Roast',
+intro:'A boneless chuck roast, seared hard, then braised low in cabernet and stock until a fork twists through it. Tenderness decides when it’s done, not the clock. The liquid becomes a glossy gravy while the meat rests.',
+kit:'Large Dutch oven with lid, saucepan, fine strainer.',
+before:['Pat the roast dry and let it sit out about 30 minutes if you have time.','Halve 2 onions, cut 6 to 8 carrots into 2-inch pieces, chop 2 celery ribs and smash 4 garlic cloves.','Measure 1 cup cabernet and 3 cups beef stock.','Set the tomato paste, Worcestershire, Dijon, bay leaves, rosemary and thyme by the stove.','Chop 2 Tbsp parsley and keep 2 Tbsp butter cold for the gravy.'],
+mods:['Cabernet: the source lists 1 cup red wine as optional; here it deglazes the pot and reduces by half before the stock goes in.','Oven at 300°F (source: 275°F) for a 3½ to 4½ hour window.','Celery, garlic, tomato paste, Worcestershire, bay leaves and optional Dijon added for a deeper braise.','Carrots and onions go in after 2 hours so they stay whole.','Strained, reduced gravy finished with butter and parsley is an addition; the source serves the pot juices as they are.','Prefer no alcohol? Swap the wine for 1 more cup of beef stock and add 1 Tbsp red wine vinegar.'],
+groups:[['The roast',[['rr1','4 to 5 lb','boneless beef chuck roast'],['rr2','1 Tbsp','kosher salt'],['rr3','1½ tsp','freshly ground black pepper'],['rr4','3 Tbsp','olive oil']]],
+['Vegetables and aromatics',[['rv1','2','yellow onions, peeled and halved'],['rv2','6 to 8','carrots, cut into 2-inch pieces'],['rv3','2 ribs','celery, chopped',1],['rv4','4 cloves','garlic, smashed',1],['rv5','2 Tbsp','tomato paste',1]]],
+['Braising liquid',[['rb1','1 cup','cabernet sauvignon'],['rb2','3 cups','beef stock'],['rb3','1 Tbsp','Worcestershire sauce',1],['rb4','1 tsp','Dijon mustard (optional)',1],['rb5','2','bay leaves',1],['rb6','3 sprigs','fresh rosemary'],['rb7','3 sprigs','fresh thyme']]],
+['Gravy finish',[['rg1','2 Tbsp','cold unsalted butter',1],['rg2','2 Tbsp','chopped flat-leaf parsley',1]]]],
+steps:[
+{t:'Dry and season.',x:'Pat the roast very dry with paper towels. Season every side, edges too, with the kosher salt and pepper.',g:'rr1 rr2 rr3',a:6,j:1},
+{t:'Heat oven and pot.',x:'Set a rack in the lower third and heat the oven to 300°F. Heat the olive oil in the Dutch oven over medium-high until it shimmers.',g:'rr4',a:4,j:1,tip:'The oil is ready when it shimmers and a drop of water sizzles instantly.'},
+{t:'Sear deeply.',x:'Sear the roast about 4 minutes per side, edges included, until every surface is a deep mahogany. Let it release on its own before turning. Move it to a plate.',a:15,tm:15,j:1,m:'Every side seared? Move the roast to a plate.',tip:'Don’t move it early. It lifts off the pan on its own once it’s well browned.'},
+{t:'Brown the vegetables.',x:'Add the onion halves cut side down and the carrots. Cook until well browned in spots, about 5 minutes, then set them aside with the roast.',g:'rv1 rv2',a:6,tm:5,j:1},
+{t:'Build the aromatic base.',x:'Lower the heat to medium. Cook the celery 3 minutes, then add the garlic and tomato paste and stir until the paste darkens to brick red, about 2 minutes.',g:'rv3 rv4 rv5',a:5,tm:5,j:1},
+{t:'Deglaze with cabernet.',x:'Pour in the wine and scrape up every browned bit from the bottom. Simmer until it reduces by about half, 4 to 5 minutes.',g:'rb1',a:5,tm:5,j:1,m:'Wine reduced by half? Add the stock.'},
+{t:'Build the braise.',x:'Stir in the beef stock, Worcestershire and Dijon. Add the bay leaves, rosemary and thyme. Return the roast and its juices; the liquid should come about halfway up the meat. Bring to a gentle simmer.',g:'rb2 rb3 rb4 rb5 rb6 rb7',a:5,j:1},
+{t:'Into the oven.',x:'Cover and slide the pot into the oven. Braise 2 hours.',a:2,p:120,o:300,w:1,tm:120,d:[6,'tart:13'],m:'Two hours in: tuck the carrots and onions around the roast.'},
+{t:'Add the vegetables, braise on.',x:'Tuck the browned carrots and onions around the roast, cover and return the pot to the oven. Braise 1½ to 2½ hours more, checking from 1½ hours. It’s done when a fork twists easily and the meat pulls apart; if it resists, give it 30 minutes more.',g:'rv1 rv2',a:3,p:105,o:300,w:1,tm:105,m:'Check the roast with a fork. Not yielding yet? Give it 30 more minutes.',tip:'Twist a fork in the thickest part. If it turns easily, it’s ready.'},
+{t:'Rest the roast.',x:'Move the roast and vegetables to a platter and tent loosely with foil. Rest 20 to 30 minutes.',a:3,p:25,w:1,tm:25,m:'The roast has rested. Carve when the gravy is ready.'},
+{t:'Strain and reduce.',x:'Strain the braising liquid into a saucepan, pressing on the solids. Skim off the fat. Boil until reduced to about 2 cups and glossy enough to coat a spoon, 10 to 15 minutes.',a:5,p:12,w:1,tm:12,m:'Check the gravy: does it coat the back of a spoon?',d:[8],tip:'Drag a finger across the coated spoon. A clean line that holds means it’s ready.'},
+{t:'Finish the gravy and carve.',x:'Off the heat, swirl in the cold butter a piece at a time. Stir in the parsley and taste for salt and pepper. Slice or pull the roast across the grain and spoon gravy over the top.',g:'rg1 rg2',a:10,d:[9,10],mn:1}]},
+
+{id:'crisp',short:'Crisp',title:'Classic Apple Crisp',sub:'With vanilla ice cream, baked while you eat dinner',course:'Dessert',prep:'35 min',cook:'1 hr, plus 20 min rest',yield:'One 9-inch square, 6 to 8 servings',oven:'350°F',
+src:'https://www.kingarthurbaking.com/recipes/classic-apple-crisp-recipe',srcName:'King Arthur Baking, Classic Apple Crisp',
+intro:'Assembled ahead and held, then slid into the oven the moment you sit down to dinner. By the time the plates are cleared, it’s bubbling, golden and ready for a scoop of vanilla.',
+kit:'9-inch square baking dish, rimmed baking sheet, foil.',
+before:['Butter the 9-inch square baking dish.','Juice the lemon (you need 2 Tbsp).','Melt 2 Tbsp butter for the filling; cut 8 Tbsp cold butter into pats for the crumble and chill them.','Measure the crumble’s flour, oats, brown sugar, cinnamon, baking powder and salt into a bowl.','Line a rimmed baking sheet with foil to go under the dish.'],
+mods:['Granny Smith and Honeycrisp together make up the source’s 3 lb of apples.','Lemon juice, ½ cup brown sugar and cinnamon, nutmeg and ginger are chosen from the options the source gives.','A teaspoon of vanilla added to the filling.','Old-fashioned rolled oats instead of quick oats, for a chewier crumble. Optional nuts left out.'],
+groups:[['Apple filling',[['ca1','1½ lb (about 3)','Granny Smith apples',1],['ca2','1½ lb (about 3)','Honeycrisp apples',1],['ca3','2 Tbsp','fresh lemon juice'],['ca4','½ cup','light brown sugar, packed'],['ca5','2 Tbsp','unsalted butter, melted'],['ca6','1 tsp','ground cinnamon'],['ca7','¼ tsp','ground nutmeg'],['ca8','¼ tsp','ground ginger'],['ca9','1 tsp','vanilla extract',1],['ca10','3 Tbsp','all-purpose flour'],['ca11','¼ tsp','salt']]],
+['Oat crumble',[['cc1','¾ cup (90 g)','all-purpose flour'],['cc2','½ cup','old-fashioned rolled oats',1],['cc3','Heaping ¼ tsp','salt'],['cc4','⅔ cup (142 g)','light brown sugar, packed'],['cc5','1 tsp','ground cinnamon'],['cc6','¾ tsp','baking powder'],['cc7','8 Tbsp (113 g)','cold unsalted butter, cut into pats']]],
+['To serve',[['cs1','1 quart','vanilla ice cream']]]],
+steps:[
+{t:'Prepare the dish.',x:'Butter a 9-inch square baking dish.',a:1,an:-120},
+{t:'Peel and slice.',x:'Peel and core the apples and slice them about ¼ inch thick. Toss with the lemon juice as you go to keep them bright.',g:'ca1 ca2 ca3',a:15,tip:'Even ¼-inch slices cook evenly. A mandoline makes this quick.'},
+{t:'Mix the filling.',x:'Add the brown sugar, melted butter, spices, vanilla, flour and salt and toss until every slice is coated. Spread evenly in the dish.',g:'ca4 ca5 ca6 ca7 ca8 ca9 ca10 ca11',a:5},
+{t:'Make the crumble.',x:'Whisk the flour, oats, salt, brown sugar, cinnamon and baking powder. Work in the cold butter with your fingertips until unevenly crumbly, with some larger clumps.',g:'cc1 cc2 cc3 cc4 cc5 cc6 cc7',a:8,tip:'Leave some marble-size clumps. They bake into the best crunchy bits.'},
+{t:'Assemble and hold.',x:'Scatter the crumble over the apples. Cover and leave at room temperature until dinner, up to about 2 hours, ready to go straight into the oven.',a:3},
+{t:'Bake during dinner.',x:'When you sit down to eat, set the dish on a foil-lined baking sheet and bake at 350°F about 60 minutes, until the juices bubble thickly at the edges and the top is deep golden.',a:0,p:60,o:350,w:1,tm:60,m:'The crisp is out. Let it rest 20 minutes.',c:6,an:0,tip:'Look for thick, slow bubbles at the edges. That’s the filling setting.'},
+{t:'Rest.',x:'Let the crisp cool at least 20 minutes so the juices settle.',a:0,p:20,w:1,tm:20,m:'Dessert time: warm crisp, cold vanilla ice cream.'},
+{t:'Serve.',x:'Spoon into bowls while warm and top each with a scoop of vanilla ice cream.',g:'cs1',a:3,an:30}]},
+
+{id:'duck',short:'Duck',title:'Roast Duck with Apples',sub:'Oma-style, slow-roasted, with crisp skin and pan gravy',course:'Main course',prep:'20 min',cook:'2½ to 3 hr, plus rest',yield:'4 servings',oven:'325°F, then 400°F',
+src:'https://www.quick-german-recipes.com/roast-duck-recipe-print.html',srcName:'Just Like Oma, Traditional Roast Duck',
+intro:'A German holiday centerpiece: the duck roasts low and slow on a bed of vegetables, first breast-down, then breast-up, and finishes with a short hot blast for crackling skin. The pan juices become the gravy.',
+kit:'Shallow roasting pan, a second clean pan, kitchen twine or skewers, instant-read thermometer.',
+before:['If your duck is frozen, thaw it in the fridge for 1 to 2 days.','Quarter the apple; cut the celery, carrots and onions into chunks.','Set out twine or skewers and a thermometer.','Clear the lower half of the oven for the roasting pan.'],
+mods:['Pricking the skin all over is an addition, for crisper skin; the source roasts the duck as is.','The source’s optional 10-minute crisping at 400°F is built into the plan.','Thawing guidance for frozen ducks added to the prep list.'],
+groups:[['The duck',[['dk1','1, about 4 lb (1.8 kg)','whole duck'],['dk2','To taste','salt and freshly ground black pepper'],['dk3','1 large','apple, quartered']]],
+['Roasting vegetables',[['dk4','2 ribs','celery, coarsely chopped'],['dk5','4 large','carrots, in chunks'],['dk6','2 medium','onions, quartered'],['dk7','About 1 inch','water in the pan']]],
+['Gravy',[['dk8','1 Tbsp (8 g)','cornstarch'],['dk9','A little','cold water, to mix']]]],
+steps:[
+{t:'Prep the duck.',x:'Pull out the giblets and neck. Rinse the duck, pat it very dry inside and out, then prick the skin all over with a thin skewer, angled so you don’t pierce the meat.',g:'dk1',a:10,tip:'Prick only the skin and fat. The fat drips out as it roasts, and that is what makes the skin crisp.'},
+{t:'Season and stuff.',x:'Heat the oven to 325°F. Season the duck inside and out with salt and pepper, tuck the apple quarters into the cavity and close it with twine or skewers.',g:'dk2 dk3',a:6},
+{t:'Roast breast-side down.',x:'Set the duck breast-side down in a shallow roasting pan, scatter the celery, carrots and onions around it and pour in about an inch of water. Roast 1 hour.',g:'dk4 dk5 dk6 dk7',a:4,p:60,o:325,w:1,tm:60,m:'Time to turn the duck breast-side up.'},
+{t:'Turn it over.',x:'Turn the duck breast-side up and roast 1 hour more.',a:3,p:60,o:325,w:1,tm:60,m:'Baste the duck with the pan juices.',tip:'Tongs plus a spatula, or two wads of paper towel, make turning a slippery duck easy.'},
+{t:'Baste and finish roasting.',x:'Baste with the pan juices and roast 30 to 60 minutes more, until the thickest part of the thigh reads 180°F and the leg joint wiggles freely.',a:3,p:30,o:325,w:1,tm:30,m:'Check the thigh: 180°F and a loose leg joint?',tip:'Not at 180°F yet? Give it 10 to 15 minutes more and check again.'},
+{t:'Crisp the skin.',x:'Move the duck to a clean pan, raise the oven to 400°F and roast about 10 minutes more. Keep the first pan and its juices for the gravy.',a:4,p:10,o:400,w:1,tm:10,m:'Out it comes. Tent it with foil to rest; the rest timer has started.',c:6},
+{t:'Rest.',x:'Tent the duck loosely with foil and let it rest about 10 minutes.',a:0,p:10,w:1,tm:10,m:'Rested. Time to carve.'},
+{t:'Make the gravy.',x:'Strain the pan juices, discard the vegetables and skim off the fat. Scrape the browned bits from the pan with a little of the juices, then bring everything to a simmer in a saucepan. Stir the cornstarch into a little cold water and add just enough to thicken. Season to taste.',g:'dk8 dk9',a:10,d:[5],tip:'Add the cornstarch mixture a little at a time; it thickens as it simmers.'},
+{t:'Carve and serve.',x:'Cut the duck into 4 pieces, discard the apple and serve with the gravy.',a:8,d:[6,7],mn:1}]},
+
+{id:'rk',short:'Cabbage',title:'Braised Red Cabbage',sub:'Rotkohl: sweet, sour and spiced with clove and juniper',course:'Side',prep:'15 min',cook:'2 hr 15 min',yield:'6 servings',oven:'Stovetop',
+src:'https://www.daringgourmet.com/traditional-german-rotkohl-sweet-sour-red-cabbage/',srcName:'The Daring Gourmet, Rotkohl (German Red Cabbage)',
+intro:'Germany’s favorite holiday side: red cabbage braised for two hours with apple, onion, red currant jam and warm spices until it’s glossy, tender and sweet-sour. It tastes even better made ahead.',
+kit:'Dutch oven or heavy pot with a lid; cheesecloth (optional).',
+before:['Thinly slice 1½ lb red cabbage.','Finely dice the onion; peel, core and dice the apple.','Tie the bay leaf, cloves and juniper berries in a scrap of cheesecloth.','Measure the broth, vinegar, jam, sugar and salt.'],
+mods:['Ingredients and method follow the source.','The plan cooks it early and gently reheats it just before dinner; the source notes the flavor only improves.'],
+groups:[['Cabbage',[['rk1','1½ lb','red cabbage, very thinly sliced'],['rk2','1 large','yellow onion, finely diced'],['rk3','1 large','Granny Smith or other semi-tart apple, peeled, cored and diced'],['rk4','¼ cup','butter']]],
+['Braising liquid and spices',[['rk5','½ cup','vegetable broth, plus more if needed'],['rk6','2 Tbsp','red currant jam or jelly (or cherry jam)'],['rk7','2 to 3 Tbsp','red wine vinegar'],['rk8','1 tsp','sugar'],['rk9','1 tsp','salt'],['rk10','1','bay leaf'],['rk11','3','whole cloves'],['rk12','3','juniper berries']]],
+['To thicken',[['rk13','1 Tbsp','all-purpose flour'],['rk14','2 Tbsp','water']]]],
+steps:[
+{t:'Slice the cabbage.',x:'Quarter and core the cabbage, then slice it very thinly by hand, on a mandoline or with a food processor.',g:'rk1',a:10,tip:'The finer the shreds, the silkier the result.'},
+{t:'Brown the onion.',x:'Melt the butter in a Dutch oven over medium-high heat and cook the onion 7 to 10 minutes, until lightly browned.',g:'rk2 rk4',a:8,tm:8},
+{t:'Wilt the cabbage.',x:'Add the cabbage and cook 5 minutes, stirring.',a:5,tm:5},
+{t:'Add everything and simmer.',x:'Add the apple, broth, jam, vinegar, sugar, salt and spices. Bring to a boil, then cover, lower the heat and simmer 2 hours, stirring now and then. Add a splash of broth if it looks dry.',g:'rk3 rk5 rk6 rk7 rk8 rk9 rk10 rk11 rk12',a:4,p:120,w:1,tm:120,m:'Two hours: time to thicken and season the cabbage.',tip:'Tied in cheesecloth, the spices are easy to fish out at the end.'},
+{t:'Thicken and season.',x:'Stir the flour into the water until smooth, stir it in and simmer about a minute. Taste and adjust the salt, sugar and vinegar, then remove the spices.',g:'rk13 rk14',a:4},
+{t:'Warm it for dinner.',x:'Just before dinner, reheat the cabbage gently over low heat, stirring.',a:2,p:8,w:1,tm:8,m:'The cabbage is hot. Into a warm bowl it goes.',an:-10,mn:1}]},
+
+{id:'kn',short:'Dumplings',title:'Potato Dumplings',sub:'Kartoffelklöße: pillowy, with buttery croutons tucked inside',course:'Side',prep:'25 min',cook:'20 min simmer',yield:'12 dumplings (6 servings)',oven:'Stovetop',
+src:'https://www.daringgourmet.com/wprm_print/kartoffelklose-german-potato-dumplings',srcName:'The Daring Gourmet, Kartoffelklöße (German Potato Dumplings)',
+intro:'Soft, pillowy dumplings made from riced potatoes and potato starch, each hiding a few buttery croutons. They are made to soak up duck gravy.',
+kit:'Potato ricer, large pot, slotted spoon, nonstick skillet.',
+before:['Scrub 2¼ lb russet potatoes; leave them whole and unpeeled.','Cut the sourdough into small cubes for the croutons.','Measure the potato starch, salt and nutmeg; set out the egg.','Chop a little parsley for serving.'],
+mods:['Ingredients and method follow the source; the croutons are its optional filling.','The source boils the potatoes until tender; 25 to 30 minutes is our estimate for whole russets.'],
+groups:[['Dumplings',[['kn1','2¼ lb','russet potatoes'],['kn2','1 large','egg'],['kn3','1 cup','potato starch, plus more if needed'],['kn4','1½ tsp','salt'],['kn5','⅛ tsp','ground nutmeg']]],
+['Crouton centers (optional)',[['kn6','1 large slice','sourdough bread, in small cubes'],['kn7','2 Tbsp','butter']]],
+['To serve',[['kn8','A handful','fresh parsley, chopped']]]],
+steps:[
+{t:'Boil the potatoes.',x:'Boil the whole, unpeeled potatoes in lightly salted water until a knife slides in easily, about 25 to 30 minutes.',g:'kn1',a:3,p:25,w:1,tm:25,m:'Test a potato with a knife. Tender? Drain them.',an:-150,j:1},
+{t:'Fry the croutons.',x:'Melt the butter in a nonstick skillet over medium heat and fry the bread cubes until golden on all sides. Set aside.',g:'kn6 kn7',a:6,d:[]},
+{t:'Cool a little.',x:'Drain the potatoes and let them cool until you can handle them.',a:1,p:10,w:1,tm:10,j:1,d:[0],m:'Cool enough to handle? Time to peel and rice.'},
+{t:'Peel and rice.',x:'Peel the potatoes and press them through a ricer into a large bowl. Don’t mash them, or the dumplings turn dense.',a:10,j:1,tip:'Rice them while they’re still warm; cold potatoes turn gluey.'},
+{t:'Make the dough.',x:'Add the potato starch, salt, egg and nutmeg and knead gently into a soft dough that isn’t sticky. Add a little more starch only if it is.',g:'kn2 kn3 kn4 kn5',a:5,j:1},
+{t:'Shape the dumplings.',x:'Form 12 balls about 2½ inches across. For croutons, press a thumb-sized well into each, add 2 or 3 croutons, then seal and roll smooth.',a:12,d:[4,1],j:1},
+{t:'Simmer gently.',x:'Bring a large pot of lightly salted water to a boil, then lower the heat. Lower in the dumplings with a spoon, holding each a moment so it doesn’t stick, and keep the water at a gentle simmer, uncovered, for 20 minutes. They float within a few minutes.',a:4,p:20,w:1,tm:20,j:1,m:'Dumplings are done. Turn off the heat.',tip:'Keep the water barely bubbling. A rolling boil can break them apart.'},
+{t:'Hold and serve.',x:'Turn off the heat; they’ll keep warm in the water up to 15 minutes. Lift them out with a slotted spoon and scatter with parsley.',g:'kn8',a:2,mn:1,an:-3}]},
+
+{id:'st',short:'Strudel',title:'Hand-Stretched Apple Strudel',sub:'Paper-thin dough, buttery crumbs and rum-plumped raisins',course:'Dessert',prep:'1 hr 15 min',cook:'45 min, plus 20 min cooling',yield:'One 14-inch strudel, 12 to 16 slices',oven:'400°F',
+src:'https://smittenkitchen.com/2016/11/apple-strudel/',srcName:'Smitten Kitchen, Apple Strudel',
+intro:'The showpiece: a silky dough stretched by hand until you can see the towel through it, wrapped around tart apples, toasted crumbs and raisins. Stretching goes fastest with two pairs of hands.',
+kit:'Linen or cotton towel at least 24 by 32 inches, rolling pin, pastry brush, parchment-lined baking sheet.',
+before:['Ideally the day before: cover the raisins with the rum to soak.','Clear a table about 2 by 3 feet and cover it with a floured linen towel.','Line a baking sheet with parchment.','Take off rings and watches; they snag the dough.'],
+mods:['Ingredients and method follow the source.','The raisins soak ideally a day ahead; the source’s microwave shortcut covers same-day cooking.','The 45-minute bake is split into three 15-minute timers so the butter brushing is never missed.','Prefer no alcohol? Plump the raisins in warm apple juice instead (our swap).'],
+groups:[['Raisins',[['st1','½ cup (80 g)','raisins'],['st2','2 Tbsp (30 ml)','dark rum']]],
+['Strudel dough',[['st3','1 cup + 3 Tbsp (150 g)','all-purpose flour, plus more for dusting'],['st4','A pinch','salt'],['st5','3 Tbsp (45 ml)','sunflower, safflower or other neutral oil'],['st6','⅓ cup (80 ml)','water']]],
+['Filling',[['st7','2 lb (905 g)','firm apples, 5 to 6'],['st8','1','lemon, juiced'],['st9','⅓ cup (65 g)','granulated or vanilla sugar'],['st10','½ tsp','ground cinnamon (optional)'],['st11','8 Tbsp (115 g)','unsalted butter, divided'],['st12','¾ cup (40 g)','plain dried breadcrumbs (panko works well)'],['st13','1 Tbsp','sugar, for the crumbs'],['st14','⅛ tsp','salt']]],
+['To finish',[['st15','For dusting','confectioners’ sugar'],['st16','To serve','lightly sweetened whipped cream or vanilla ice cream']]]],
+steps:[
+{t:'Plump the raisins.',x:'Ideally a day ahead, cover the raisins with the rum and let them soak. Short on time? Warm them together in the microwave for 10 to 15 seconds and let them sit while you work.',g:'st1 st2',a:2,d:[]},
+{t:'Make the dough, then rest it.',x:'Mix the flour, salt, oil and water into a rough dough, then knead it on a lightly floured counter about 10 minutes, until soft and silky. Shape it into a ball, cover it with an upturned bowl and let it rest 30 minutes. Not much longer, or it dries out.',g:'st3 st4 st5 st6',a:13,p:30,w:1,tm:30,m:'Dough has rested. Time to stretch!',an:-150,d:[],j:1,tip:'Silky, elastic dough is what lets you stretch it paper thin.'},
+{t:'Prepare the apples.',x:'Peel, halve and core the apples, slice them thin, then cut the slices crosswise into small pieces. Toss with the lemon juice, sugar, cinnamon, raisins and any leftover rum.',g:'st7 st8 st9 st10',a:15,d:[0],an:-130,j:1},
+{t:'Toast the crumbs.',x:'Melt 3 Tbsp of the butter in a skillet over medium-low heat. Stir in the breadcrumbs, 1 Tbsp sugar and the salt until golden and fragrant, then tip them onto a plate. Melt the other 5 Tbsp of butter for brushing.',g:'st11 st12 st13 st14',a:7,d:[]},
+{t:'Stretch, fill and roll.',x:'Make sure the oven is heating to 400°F. On the floured towel, roll the dough to about 10 by 13 inches, then stretch it to about 16 by 24 inches: slide your hands, in loose fists, under the dough and pull gently outward from the center, working your way around and pinching any holes closed. Brush it with half the melted butter, spread the crumbs in a strip near one short end and pile the apples on top. Fold in the sides, lift the towel to roll the strudel up, and slide it onto the lined baking sheet, seam down.',a:30,b:1,d:[1,2,3],j:1,tip:'With two people, stand on opposite sides and stretch in turns until you can see the towel’s pattern through the dough. Spoon the apples on with a slotted spoon so their juice doesn’t make the pastry soggy.'},
+{t:'Into the oven.',x:'Brush with more butter and bake 15 minutes.',a:0,p:15,o:400,w:1,tm:15,m:'Brush with butter and rotate the pan.',c:6},
+{t:'Brush and rotate.',x:'Brush the strudel with butter, rotate the pan and bake 15 minutes more.',a:0,p:15,o:400,w:1,tm:15,m:'Brush once more and rotate.',c:7},
+{t:'Brush, rotate, finish.',x:'Brush again, rotate and bake a final 15 minutes, until deep golden all over.',a:0,p:15,o:400,w:1,tm:15,m:'Deep golden? Out it comes to cool; the cooling timer has started.',c:8,tip:'It should look burnished and sound crisp when tapped.'},
+{t:'Cool.',x:'Let the strudel cool at least 20 minutes.',a:1,p:20,w:1,tm:20,m:'Dessert is ready to slice!'},
+{t:'Dust, slice and serve.',x:'Dust with confectioners’ sugar, slice and serve with whipped cream or vanilla ice cream.',g:'st15 st16',a:5,an:30}]},
+
+{id:'rt',short:'Toasts',title:'Whipped Ricotta Crostini',sub:'Crisp toasts, fluffy ricotta, honey, thyme and pine nuts',course:'Appetizer',prep:'15 min',cook:'5 min',yield:'About 26 crostini',oven:'320°F',
+src:'https://theclevermeal.com/ricotta-crostini/',srcName:'The Clever Meal, Whipped Ricotta Crostini',
+intro:'A quick, elegant bite to pass around while dinner comes together: golden toasts, ricotta whipped until light and silky, and a drizzle of honey with thyme and pine nuts.',
+kit:'Baking sheet, pastry brush, food processor.',
+before:['Take the ricotta out of the fridge.','Pick 1 Tbsp of thyme leaves off the stems.','Toast the pine nuts in a dry pan until golden, if you like.','Set out the honey (clear and runny) and the flaky salt.'],
+mods:['Ingredients and method follow the source.','How long the oven takes to heat is our estimate, so the plan knows when it’s free.','The plan has you top and serve them before the main course, while the cutlets rest or fry.'],
+groups:[['Crostini',[['rt1','About 26 slices (1 baguette)','baguette or ciabatta'],['rt2','½ to 1 Tbsp','olive oil, for brushing']]],
+['Topping',[['rt3','1 cup (250 g)','whole-milk ricotta'],['rt4','2 to 3 Tbsp','clear, runny honey'],['rt5','1 Tbsp','pine nuts (or 2 Tbsp chopped walnuts or pistachios)'],['rt6','1 Tbsp','fresh thyme leaves'],['rt7','To taste','flaky sea salt']]]],
+steps:[
+{t:'Heat the oven, slice the bread.',x:'Heat the oven to 320°F (160°C). Slice the bread about ¼ inch thick, on the diagonal if you can.',g:'rt1',a:5,p:10,o:320,w:1,tm:10,m:'The oven should be hot. Time to toast.'},
+{t:'Toast the crostini.',x:'Spread the slices on a baking sheet, brush or spray them lightly with olive oil and bake 4 to 5 minutes, until golden and crisp.',g:'rt2',a:3,p:5,o:320,w:1,tm:5,m:'Golden and crisp? Out they come.',tip:'Golden, not dark. They keep crisping as they cool.'},
+{t:'Whip the ricotta.',x:'Whip the ricotta in a food processor for 1 to 2 minutes, until smooth and creamy.',g:'rt3',a:3,d:[]},
+{t:'Top and serve.',x:'Spread the ricotta on the toasts, drizzle with a little honey, then scatter on the thyme, pine nuts and a pinch of flaky salt. Serve right away, or set it all out and let everyone build their own.',g:'rt4 rt5 rt6 rt7',a:5,d:[1,2],an:-45,ap:1,tip:'Top them just before serving so the toasts stay crisp.'}]},
+
+{id:'cut',short:'Cutlets',title:'Crispy Italian Chicken Cutlets',sub:'Garlicky, cheesy crumbs, fried golden in olive oil',course:'Main course',prep:'30 min',cook:'15 to 20 min',yield:'6 servings',oven:'Stovetop (250°F oven to keep warm)',
+src:'https://coleycooks.com/chicken-cutlets/',srcName:'Coley Cooks, Crispy Italian Breaded Chicken Cutlets',
+intro:'The New Jersey Italian-American classic: thin chicken breasts in a crust of breadcrumbs, garlic, parsley and pecorino, fried in olive oil until deep golden. Seasoning every layer is what makes them so good.',
+kit:'Meat mallet or rolling pin, plastic wrap, 3 shallow dishes, large heavy skillet, wire rack set over a sheet pan, instant-read thermometer.',
+before:['Mince the garlic and parsley.','Grate the pecorino or Parmesan.','Line up three shallow dishes and a wire rack set over a sheet pan.','If the chicken breasts are thick, slice them in half horizontally.'],
+mods:['Ingredients follow the source.','The source gives no frying time or oil depth. About 3 to 4 minutes a side, a thin layer of oil and 165°F inside are our additions.','The source suggests resting the breaded cutlets about 30 minutes; the plan uses 15 so dinner lands sooner.','Lemon wedges for serving are our addition.'],
+groups:[['Breadcrumb coating',[['ct1','3 cups','homemade breadcrumbs or panko'],['ct2','3 cloves','garlic, minced or grated'],['ct3','2 Tbsp','fresh flat-leaf parsley, minced'],['ct4','½ tsp','dried Italian seasoning (optional)'],['ct5','¾ cup','grated pecorino Romano or Parmesan'],['ct6','To taste','kosher salt and black pepper']]],
+['Egg wash and flour',[['ct7','3 large','eggs'],['ct8','½ cup','grated pecorino Romano or Parmesan'],['ct9','1 Tbsp','water'],['ct10','1 cup','all-purpose flour, seasoned with salt and pepper']]],
+['Chicken',[['ct11','2 lb','boneless, skinless chicken breasts, thinly sliced'],['ct12','About 1 cup','extra virgin olive oil, for frying'],['ct13','1','lemon, cut into wedges',1]]]],
+steps:[
+{t:'Mix the crumbs.',x:'In a shallow dish, combine the breadcrumbs, garlic, parsley, Italian seasoning and ¾ cup of the cheese. Season with salt and pepper and rub it together with your fingers so the garlic spreads through.',g:'ct1 ct2 ct3 ct4 ct5 ct6',a:6},
+{t:'Set up the egg and flour.',x:'Whisk the eggs with the remaining ½ cup cheese, the water and a pinch of salt and pepper. In another shallow dish, season the flour with salt and pepper.',g:'ct7 ct8 ct9 ct10',a:4},
+{t:'Pound and season the chicken.',x:'Lay each piece between sheets of plastic wrap and pound it to an even ½ inch. Season both sides of every piece with salt and pepper.',g:'ct11',a:10,d:[],tip:'Even thickness means every cutlet is done at the same time.'},
+{t:'Bread the cutlets, then rest.',x:'Line up the chicken, flour, egg and crumbs, with a plate at the end. Dredge each piece in flour and tap off the excess, dip it in egg and let it drip, then press it firmly into the crumbs on both sides. Let the cutlets rest 15 to 30 minutes so the coating sets.',a:12,p:15,w:1,tm:15,d:[0,1,2],m:'The coating has set. Heat the oil.',tip:'Keep one hand for the dry dishes and one for the egg, so your fingers don’t get breaded too.'},
+{t:'Heat the oil.',x:'Pour a thin layer of olive oil, about ⅛ inch, into a large heavy skillet over medium-high heat until it shimmers. Set a wire rack over a sheet pan for draining. To hold cutlets, heat the oven to 250°F.',g:'ct12',a:4,tip:'A crumb dropped in should sizzle right away.'},
+{t:'Fry in batches.',x:'Fry 1 to 3 cutlets at a time without crowding, about 3 to 4 minutes a side, until deep golden and cooked through (165°F in the thickest part). Drain on the rack and add more oil between batches as needed.',a:20,tm:4,m:'Check the underside: deep golden? Flip.',tip:'Crowding the pan cools the oil and makes the crust soggy.'},
+{t:'Serve.',x:'Serve the cutlets right away with lemon wedges, or keep them warm in a single layer on the rack in the 250°F oven for up to an hour.',g:'ct13',a:1,mn:1}]},
+
+{id:'vp',short:'Pasta',title:'Vodka Pasta',sub:'Penne in a silky tomato cream sauce with a splash of vodka',course:'Pasta',prep:'10 min',cook:'20 min',yield:'4 to 5 servings',oven:'Stovetop',
+src:'https://www.recipetineats.com/vodka-pasta/',srcName:'RecipeTin Eats, Vodka Pasta (Penne alla Vodka)',
+intro:'A whole tub of tomato paste, toasted until it darkens, melts into cream with a splash of vodka and plenty of Parmesan. The sauce takes about as long as the pasta, and a little starchy pasta water makes it cling.',
+kit:'Large pot, large skillet, colander, a mug for scooping out pasta water.',
+before:['Finely dice ½ small onion and mince 2 garlic cloves.','Finely grate 50 g (1 loosely packed cup) of Parmesan, plus extra for serving.','Measure the cream, vodka and tomato paste.','Put a mug by the stove for the pasta water.'],
+mods:['Ingredients and method follow the source.','How long the water takes to boil is our estimate.','No vodka? The source suggests the same amount of chicken stock (it won’t taste quite the same), or ½ cup dry white wine to deglaze after the tomato paste.'],
+groups:[['Pasta',[['vp1','1 lb (500 g)','penne or ziti (rigatoni works too)'],['vp2','2 tsp','kosher salt, for the pasta water']]],
+['Vodka sauce',[['vp3','1½ Tbsp','olive oil'],['vp4','½ small','onion, finely diced'],['vp5','2 cloves','garlic, finely minced'],['vp6','½ cup (140 g / 4.5 oz)','tomato paste'],['vp7','1¼ cups','heavy cream'],['vp8','⅓ cup','vodka (or chicken stock)'],['vp9','½ tsp','red pepper flakes (optional)'],['vp10','¾ tsp','kosher salt'],['vp11','A pinch','black pepper'],['vp12','50 g (1 loosely packed cup)','finely grated Parmesan, plus extra to serve']]],
+['To finish',[['vp13','½ cup or more','reserved pasta cooking water'],['vp14','2 tsp','chopped parsley (optional)']]]],
+steps:[
+{t:'Boil the water.',x:'Bring a large pot of water to a boil and add the salt.',g:'vp2',a:2,p:15,w:1,tm:15,j:1,m:'Rolling boil? Time for the pasta.'},
+{t:'Cook the pasta.',x:'Stir in the pasta and cook until al dente, following the packet time (usually 10 to 12 minutes).',g:'vp1',a:2,p:11,w:1,tm:11,j:1,m:'Taste a piece: al dente? Save some pasta water, then drain.'},
+{t:'Toast the tomato paste.',x:'Heat the oil in a large skillet over medium-high. Cook the onion and garlic about 1½ minutes, until translucent. Add the tomato paste and stir constantly for about 2 minutes, until it darkens. Turn the heat down if it starts to catch.',g:'vp3 vp4 vp5 vp6',a:5,d:[],j:1,tip:'Toasting the paste until it turns brick red takes away its raw, tinny taste.'},
+{t:'Add the cream and vodka.',x:'Stir in the cream until the paste dissolves. Add the pepper flakes, salt, pepper and vodka and simmer on low for 3 minutes, stirring often. Stir in the Parmesan until it melts, then turn off the heat.',g:'vp7 vp8 vp9 vp10 vp11 vp12',a:6,j:1},
+{t:'Toss and serve.',x:'Just before draining, scoop out about 1 cup of the pasta water. Drain the pasta, add it to the sauce with ½ cup of the water and toss over medium heat for 1 to 1½ minutes, until every piece is coated. Loosen with more water if needed. Serve in warm bowls with extra Parmesan and parsley.',g:'vp13 vp14',a:4,d:[1,3],mn:1,an:-2,tip:'Warm the bowls in the microwave while the sauce simmers.'}]},
+
+{id:'ar',short:'Salad',title:'Arugula Salad with Parmesan',sub:'Peppery greens, bright lemon vinaigrette, big shavings of Parmesan',course:'Salad',prep:'15 min',cook:'No cooking',yield:'6 servings',oven:'No cooking',
+src:'https://barefootcontessa.com/recipes/arugula-with-parmesan',srcName:'Barefoot Contessa, Arugula with Parmesan',
+intro:'A big, generous salad to cut through the creamy pasta and crisp cutlets: peppery arugula, a sharp lemon vinaigrette and wide shavings of good Parmesan.',
+kit:'Salad spinner, large bowl, vegetable peeler or very sharp knife.',
+before:['Squeeze 2 lemons for ¼ cup of juice.','Trim any roots off the arugula.'],
+mods:['Ingredients and method follow the source.','The plan dresses it just before dinner so the leaves stay crisp.'],
+groups:[['Salad',[['ar1','½ lb (about 3 large bunches)','fresh arugula'],['ar2','¼ lb chunk','very good Parmesan']]],
+['Lemon vinaigrette',[['ar3','¼ cup (about 2 lemons)','fresh lemon juice'],['ar4','½ cup','good olive oil'],['ar5','½ tsp','kosher salt'],['ar6','¼ tsp','freshly ground black pepper']]]],
+steps:[
+{t:'Wash and dry the arugula.',x:'Cut off any roots, soak the leaves in a sink of cold water for a few minutes, then spin them completely dry and put them in a large bowl.',g:'ar1',a:8,tip:'Dry leaves hold the dressing; wet ones water it down.'},
+{t:'Make the vinaigrette.',x:'Whisk the lemon juice, olive oil, salt and pepper together in a small bowl.',g:'ar3 ar4 ar5 ar6',a:3,d:[]},
+{t:'Shave the Parmesan.',x:'Use a vegetable peeler or a very sharp knife to shave the Parmesan into big, thin pieces.',g:'ar2',a:4,d:[]},
+{t:'Dress and serve.',x:'Toss the arugula with just enough vinaigrette to moisten the leaves, divide it among plates and lay the Parmesan shavings on top.',a:3,d:[0,1,2],mn:1,an:-5,tip:'Dress it at the last minute; arugula wilts fast once it’s dressed.'}]}
+];
+const REC={};
+for(const r of RCP){r.ing={};for(const g of r.groups)for(const i of g[1])r.ing[i[0]]={id:i[0],q:i[1],n:i[2],mod:!!i[3]};r.steps.forEach(s=>{s.ings=s.g?s.g.split(' '):[]});REC[r.id]=r}
+
+const MENUS=[
+{id:'redsauce',name:'Red Sauce Supper',sub:'Whipped ricotta crostini, crispy chicken cutlets, creamy vodka pasta and a big lemony arugula salad.',recipes:['rt','cut','vp','ar'],serves:'Serves 4 to 6',pic:'vp',day:'About an hour, an easy weeknight feast'},
+{id:'sunday',name:'A Slow Sunday',sub:'Gingerbread muffins, an onion and Gruyère tart, cabernet-braised chuck roast and warm apple crisp.',recipes:['muffins','tart','roast','crisp'],serves:'Serves 4 to 6',pic:'roast',day:'A long, easy day, mostly hands-off'},
+{id:'alpine',name:'Alpine Christmas',sub:'Crisp roast duck with apples, spiced red cabbage, potato dumplings and a hand-stretched apple strudel.',recipes:['duck','rk','kn','st'],serves:'Serves 4',pic:'duck',day:'An afternoon, with a showpiece dessert'}];
+const MENU={};MENUS.forEach(m=>MENU[m.id]=m);
+const menuOf=rid=>MENUS.find(m=>m.recipes.includes(rid));
+
+const SHOP={
+redsauce:[
+['Meat',[['chk','Boneless, skinless chicken breasts','2 lb','Cutlets']]],
+['Dairy',[['rcta','Whole-milk ricotta','1 cup (250 g)','Crostini'],['crm','Heavy cream','1¼ cups (buy a pint)','Pasta'],['parm','Parmesan (plus pecorino, if you like it in the cutlets)','About 10 oz in all: a ¼ lb chunk to shave and about 2½ cups grated','Salad ¼ lb chunk; cutlets 1¼ cups grated; pasta 1 loosely packed cup grated, plus extra to serve'],['egg3','Large eggs','3','Cutlets']]],
+['Produce',[['arug','Arugula','½ lb (about 3 large bunches)','Salad'],['lem','Lemons','3','Salad 2, cutlet wedges 1'],['onion3','Yellow onion','1 small (you need half)','Pasta'],['garl','Garlic','5 cloves','Cutlets 3, pasta 2']]],
+['Fresh herbs',[['pars','Flat-leaf parsley','A small bunch','Cutlets 2 Tbsp, pasta 2 tsp'],['thy','Fresh thyme','A few sprigs (1 Tbsp leaves)','Crostini']]],
+['Bakery',[['bag','Baguette or ciabatta','1 (about 26 thin slices)','Crostini']]],
+['Pantry',[['pen','Penne or ziti','1 lb','Pasta'],['tpaste','Tomato paste','½ cup (140 g): a 4.5 oz tube or a 6 oz can','Pasta'],['crumbs','Breadcrumbs or panko','3 cups','Cutlets'],['flr','All-purpose flour','1 cup','Cutlets'],['evoo','Olive oil','About 2 cups','Frying about 1 cup, salad ½ cup, pasta 1½ Tbsp, crostini up to 1 Tbsp'],['hon','Honey, clear and runny','2 to 3 Tbsp','Crostini'],['pine','Pine nuts','1 Tbsp','Crostini (or walnuts or pistachios)'],['vod','Vodka','⅓ cup','Pasta (or chicken stock)']]],
+['Spices',[['ksalt3','Kosher salt','About 1 Tbsp, plus more to taste','Pasta water 2 tsp, sauce ¾ tsp, salad ½ tsp, cutlets to taste'],['pep3','Black pepper','To taste','Everything'],['rpf','Red pepper flakes','½ tsp (optional)','Pasta'],['itl','Dried Italian seasoning','½ tsp (optional)','Cutlets'],['flk','Flaky sea salt','A pinch','Crostini']]],
+['Kitchen kit',[['proc','Food processor','','Crostini'],['mallet','Meat mallet or rolling pin, plus plastic wrap','','Cutlets'],['rack','Wire rack and a sheet pan','','Cutlets'],['peel','Vegetable peeler','','Salad'],['therm3','Instant-read thermometer','Optional','Cutlets']]]],
+sunday:[
+['Meat',[['beef','Boneless beef chuck roast','4 to 5 lb','Roast']]],
+['Dairy',[['ubut','Unsalted butter','3 sticks (24 Tbsp)','Tart crust 8 Tbsp, onions 4, crisp topping 8, crisp filling 2, gravy 2'],['sbut','Salted butter','14 Tbsp (buy 2 sticks)','Muffins 8 Tbsp, streusel 6'],['eggs','Large eggs','4','Muffins 2, tart custard 2'],['sour','Sour cream','½ cup','Muffins'],['cream','Heavy cream','⅓ cup (a half pint)','Tart custard'],['milk','Whole milk','About ⅔ cup','Muffins ¼ cup, tart custard ⅓ cup'],['gruy','Gruyère','3 oz (about 1⅓ cups grated)','Tart']]],
+['Produce',[['onion','Yellow onions','About 6 medium','Tart 2 lb sliced, roast 2 halved'],['carrot','Carrots','6 to 8','Roast'],['celery','Celery','2 ribs','Roast'],['garlic','Garlic','1 head (4 cloves)','Roast'],['ginger','Fresh ginger','1-inch knob (1 Tbsp grated)','Muffins'],['lemon','Lemon','1 (2 Tbsp juice)','Crisp'],['gs','Granny Smith apples','1½ lb (about 3)','Crisp'],['hc','Honeycrisp apples','1½ lb (about 3)','Crisp']]],
+['Fresh herbs',[['thyme','Fresh thyme','1 package (about 10 sprigs)','Onions 3 sprigs, custard 1 tsp chopped, roast 3 sprigs'],['rosemary','Fresh rosemary','3 sprigs','Roast'],['parsley','Flat-leaf parsley','Small bunch (2 Tbsp chopped)','Gravy']]],
+['Baking',[['apf','All-purpose flour','About 5¾ cups','Muffins 3¾ cups, tart crust 1 cup, crisp ¾ cup + 3 Tbsp'],['wwf','Whole wheat flour','⅓ cup','Tart crust'],['bsug','Light brown sugar','About 2½ cups packed (a 2 lb bag)','Muffins 1¼ cups, crisp 1 cup + 3 Tbsp'],['mol','Molasses','¾ cup','Muffins'],['bp','Baking powder','2¾ tsp','Muffins 2 tsp, crisp ¾ tsp'],['bs','Baking soda','1 tsp','Muffins'],['van','Vanilla extract','1 Tbsp','Muffins 2 tsp, crisp 1 tsp'],['oats','Old-fashioned rolled oats','½ cup','Crisp crumble']]],
+['Spices',[['cin','Ground cinnamon','5½ tsp','Muffins 3½ tsp, crisp 2 tsp'],['gging','Ground ginger','2 tsp','Muffins 1¾ tsp, crisp ¼ tsp'],['nut','Ground nutmeg','½ tsp','Muffins ¼ tsp, crisp ¼ tsp'],['clove','Ground cloves','¼ tsp','Muffins'],['bay','Bay leaves','2','Roast'],['pep','Black peppercorns','Enough for about 2 tsp ground','Roast 1½ tsp, tart to taste'],['ksalt','Kosher salt','1 Tbsp','Roast'],['fsalt','Fine sea salt or table salt','About 2 tsp','Muffins ½ tsp, tart about ⅞ tsp, crisp about ½ tsp']]],
+['Pantry',[['oil','Olive oil','4 Tbsp','Roast 3 Tbsp, onions 1 Tbsp'],['tp','Tomato paste','2 Tbsp','Roast'],['dij','Dijon mustard','1 tsp (optional)','Roast'],['cab','Cabernet sauvignon','1 cup','Roast']]],
+['Stocks and sauces',[['stock','Beef stock','3 cups (one 32 oz carton)','Roast'],['wor','Worcestershire sauce','1 Tbsp','Roast']]],
+['Frozen',[['ice','Vanilla ice cream','1 quart','Crisp']]]],
+alpine:[
+['Meat',[['duck','Whole duck','About 4 lb (1.8 kg)','Duck. If frozen, allow 1 to 2 days to thaw in the fridge']]],
+['Produce',[['rcab','Red cabbage','1½ lb (about 1 small head)','Cabbage'],['onion2','Yellow onions','3 (2 medium, 1 large)','Duck 2, cabbage 1'],['apl2','Apples','1 large of any kind, 1 large Granny Smith, 2 lb firm baking apples','Duck, cabbage, strudel'],['carrot2','Carrots','4 large','Duck'],['celery2','Celery','2 ribs','Duck'],['russet','Russet potatoes','2¼ lb','Dumplings'],['lemon2','Lemon','1','Strudel'],['parsley2','Fresh parsley','A small bunch','Dumplings']]],
+['Dairy',[['butter2','Butter','14 Tbsp (1¾ sticks); unsalted works for all','Cabbage 4 Tbsp, croutons 2, strudel 8'],['egg2','Large egg','1','Dumplings'],['cream2','Whipping cream or vanilla ice cream','To serve','Strudel']]],
+['Bakery',[['sour2','Sourdough bread','1 large slice','Dumpling croutons']]],
+['Baking',[['flour2','All-purpose flour','About 1¼ cups, plus more for dusting','Strudel dough 1 cup + 3 Tbsp, cabbage 1 Tbsp'],['pst','Potato starch','1 cup, plus a little extra','Dumplings'],['cst','Cornstarch','1 Tbsp','Duck gravy'],['sug2','Granulated sugar','About ½ cup','Strudel ⅓ cup + 1 Tbsp, cabbage 1 tsp'],['psug','Confectioners’ sugar','For dusting','Strudel'],['crumb','Plain dried breadcrumbs or panko','¾ cup','Strudel'],['rais','Raisins','½ cup','Strudel']]],
+['Spices',[['bay2','Bay leaf','1','Cabbage'],['clv2','Whole cloves','3','Cabbage'],['jun','Juniper berries','3','Cabbage'],['nut2','Ground nutmeg','⅛ tsp','Dumplings'],['cin2','Ground cinnamon','½ tsp (optional)','Strudel'],['salt2','Salt','About 3 tsp, plus more for seasoning and the pots','Cabbage 1 tsp, dumplings 1½ tsp, strudel a pinch + ⅛ tsp'],['pep2','Black pepper','To taste','Duck']]],
+['Pantry',[['jam','Red currant jam or jelly','2 Tbsp','Cabbage (cherry jam works too)'],['rwv','Red wine vinegar','2 to 3 Tbsp','Cabbage'],['noil','Neutral oil (sunflower or safflower)','3 Tbsp','Strudel dough'],['rum','Dark rum','2 Tbsp (optional)','Strudel raisins']]],
+['Stocks and sauces',[['vb','Vegetable broth','½ cup, plus a little extra','Cabbage']]],
+['Kitchen kit',[['twine','Kitchen twine or skewers','','Duck'],['ricer','Potato ricer','','Dumplings'],['towel','Large linen or cotton towel','At least 24 by 32 inches','Strudel'],['thermo','Instant-read thermometer','','Duck'],['cheese','Cheesecloth','Optional','Cabbage spices']]]]};
+
+/* ================= STATE ================= */
+const KEY='cuistot-duet';
+const load=()=>{try{return JSON.parse(localStorage.getItem(KEY)||localStorage.getItem('winter-table-v4'))||{}}catch(e){return{}}};
+const S=Object.assign({v:5,menu:'redsauce',chefs:2,names:['',''],level:'home',target:null,view:'home',active:0,setup:false,timers:[],pace:[],m:{},lib:{}},load());
+if(!Array.isArray(S.timers))S.timers=[];if(!S.m||typeof S.m!=='object')S.m={};if(!MENU[S.menu])S.menu='redsauce';
+/* first visit since the weeknight menu arrived: open on it, unless another dinner is mid-cook */
+if(!S.seenRS){const cur=S.m[S.menu],busy=cur&&cur.done&&Object.values(cur.done).some(t=>typeof t==='number'&&Date.now()-t<12*3600e3);if(!busy)S.menu='redsauce';S.seenRS=true}if(!Array.isArray(S.names))S.names=['',''];if(!S.lib)S.lib={};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+function msFor(id){const m=S.m[id]||(S.m[id]={});for(const k of ['done','wait','by','at','skip','ing','prep','shop','rel'])if(!m[k]||typeof m[k]!=='object')m[k]={};if(!Array.isArray(m.pick))m.pick=[null,null];if(!Array.isArray(m.last))m.last=[[],[]];return m}
+const MS=()=>msFor(S.menu);
+const menu=()=>MENU[S.menu];
+const chefName=c=>(S.names[c]||'').trim()||(c?'Chef B':'Chef A');
+const initial=c=>{const n=(S.names[c]||'').trim();return n?n[0].toUpperCase():(c?'B':'A')};
+const chefCol=c=>c?'var(--chB)':'var(--chA)';
+const LEVELS={new:{f:1.3,l:'New to this',d:'Extra time on every step, and tips throughout.'},home:{f:1,l:'Home cook',d:'Standard timings, with tips on the tricky bits.'},pro:{f:.8,l:'Seasoned',d:'Brisker timings and no tips.'}};
+
+/* ================= HELPERS ================= */
+const $=s=>document.querySelector(s);
+const pad=n=>String(n).padStart(2,'0');
+const nowM=()=>{const d=new Date();return d.getHours()*60+d.getMinutes()+d.getSeconds()/60};
+function fmt(m){m=Math.round(m);m=((m%1440)+1440)%1440;const h=Math.floor(m/60);return `${h%12||12}:${pad(m%60)} ${h<12?'AM':'PM'}`}
+const fmtH=m=>{const h=Math.floor((((Math.round(m)%1440)+1440)%1440)/60);return `${h%12||12} ${h<12?'AM':'PM'}`};
+const dur=m=>{m=Math.max(0,Math.round(m));return m<60?`${m} min`:`${Math.floor(m/60)} hr${m%60?' '+(m%60)+' min':''}`};
+const fmtT=s=>{const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;return h?`${h}:${pad(m)}:${pad(x)}`:`${m}:${pad(x)}`};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const lc=s=>s.charAt(0).toLowerCase()+s.slice(1);
+const nod=s=>s.replace(/\.$/,'');
+const tag=r=>`<span class="tag" style="--c:var(--${r})">${REC[r].short}</span>`;
+
+/* ================= ICONS ================= */
+const IC={home:'<path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',chef:'<path d="M6 14a4 4 0 1 1 2.2-7.4 4.5 4.5 0 0 1 7.6 0A4 4 0 1 1 18 14v6H6zM6 17h12"/>',clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+play:'<path d="M7 4.5v15l12-7.5z"/>',pause:'<path d="M8 5v14M16 5v14"/>',reset:'<path d="M3 12a9 9 0 1 0 2.6-6.4L3 8M3 3v5h5"/>',x:'<path d="M6 6l12 12M18 6 6 18"/>',plus:'<path d="M12 5v14M5 12h14"/>',minus:'<path d="M5 12h14"/>',
+check:'<path d="M5 12.5l4.5 4.5L19 7"/>',right:'<path d="M9 5l7 7-7 7"/>',timer:'<circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6"/>',bell:'<path d="M6 16v-5a6 6 0 0 1 12 0v5l2 2H4zM10 21a2 2 0 0 0 4 0"/>',
+flame:'<path d="M12 3c1 4 6 6 6 11a6 6 0 0 1-12 0c0-3 2-4.5 2-6.5 1 1.2 1.6 2.8 3.2 3C11 7.5 11 5 12 3z"/>',list:'<path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/>',knife:'<path d="M3 21 15 9M14 4l6 6-5 5-6-6z"/>',
+copy:'<rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/>',eye:'<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',eyeoff:'<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12zM3 3l18 18"/>',
+full:'<path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/>',alert:'<path d="M12 3 2 20h20zM12 10v4M12 17h.01"/>',undo:'<path d="M9 14 4 9l5-5M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/>',swap:'<path d="M7 7h12l-3-3M17 17H5l3 3"/>',
+fresh:'<path d="M12 3v3M12 18v3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M3 12h3M18 12h3M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/>',vol:'<path d="M4 9h4l5-4v14l-5-4H4zM16.5 8.5a5 5 0 0 1 0 7"/>',mute:'<path d="M4 9h4l5-4v14l-5-4H4zM17 9l5 6M22 9l-5 6"/>',
+heart:'<path d="M12 20s-7.5-4.6-9.3-9.2A5 5 0 0 1 12 7a5 5 0 0 1 9.3 3.8C19.5 15.4 12 20 12 20z"/>',gear:'<path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h11M19 18h1"/><circle cx="15" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="18" r="2"/>',
+users:'<circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5M16 4.8a3.2 3.2 0 0 1 0 6.4M17.5 14.7c2 .6 3.5 2.6 3.5 5.3"/>'};
+const I=(n,c='')=>`<svg class="i ${c}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[n]||''}</svg>`;
+
+/* ================= ILLUSTRATIONS (original drawings) ================= */
+const O='#4a3428',f1=n=>+(+n).toFixed(1);
+const ln=(d,c=O,w=3,x='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"${x}/>`;
+const sh=(d,f,w=3,x='')=>`<path d="${d}" fill="${f}"${w?` stroke="${O}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"`:''}${x}/>`;
+const ci=(x,y,r,f,w=3,a='')=>`<circle cx="${f1(x)}" cy="${f1(y)}" r="${f1(r)}" fill="${f}"${w?` stroke="${O}" stroke-width="${w}"`:''}${a}/>`;
+const el=(x,y,rx,ry,f,w=3,a='')=>`<ellipse cx="${f1(x)}" cy="${f1(y)}" rx="${f1(rx)}" ry="${f1(ry)}" fill="${f}"${w?` stroke="${O}" stroke-width="${w}"`:''}${a}/>`;
+const spark=(x,y,s,f='#E7B95A')=>`<path d="M${x} ${y-s}Q${x} ${y} ${x+s} ${y}Q${x} ${y} ${x} ${y+s}Q${x} ${y} ${x-s} ${y}Q${x} ${y} ${x} ${y-s}Z" fill="${f}"/>`;
+const hp=(x,y,s)=>`M${f1(x)} ${f1(y+s)}C${f1(x-s*1.7)} ${f1(y-s*.1)} ${f1(x-s*.8)} ${f1(y-s*1.5)} ${f1(x)} ${f1(y-s*.5)}C${f1(x+s*.8)} ${f1(y-s*1.5)} ${f1(x+s*1.7)} ${f1(y-s*.1)} ${f1(x)} ${f1(y+s)}Z`;
+const heart=(x,y,s,f)=>`<path d="${hp(x,y,s)}" fill="${f}"/>`;
+const steamH=(x,y,s)=>`<path d="${hp(x,y,s)}" fill="none" stroke="${O}" stroke-opacity=".18" stroke-width="8" stroke-linejoin="round"/><path d="${hp(x,y,s)}" fill="none" stroke="#fff" stroke-width="4.5" stroke-linejoin="round"/>`;
+const wisp=d=>`<path d="${d}" fill="none" stroke="${O}" stroke-opacity=".18" stroke-width="8" stroke-linecap="round"/><path d="${d}" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/>`;
+const SVG=(vb,b)=>`<svg viewBox="${vb}" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">${b}</svg>`;
+const blob=f=>`<path d="M46 150C38 78 118 28 204 32S364 70 358 146 284 264 196 258 54 222 46 150Z" fill="${f}"/>`;
+const pine=(x,y,s)=>{const X=v=>f1(x+v*s),Y=v=>f1(y+v*s);return `<path d="M${X(0)} ${Y(-64)}L${X(18)} ${Y(-38)}H${X(10)}L${X(26)} ${Y(-16)}H${X(16)}L${X(32)} ${Y(4)}H${X(-32)}L${X(-16)} ${Y(-16)}H${X(-26)}L${X(-10)} ${Y(-38)}H${X(-18)}Z" fill="#2F5141"/><rect x="${X(-4)}" y="${Y(4)}" width="${f1(8*s)}" height="${f1(9*s)}" fill="#5a3b25"/><path d="M${X(-8)} ${Y(-50)}L${X(0)} ${Y(-64)}L${X(8)} ${Y(-50)}Q${X(0)} ${Y(-46)} ${X(-8)} ${Y(-50)}Z" fill="#fff"/>`};
+function muffin(cx,by,s){const X=v=>f1(cx+v*s),Y=v=>f1(by+v*s);let o=sh(`M${X(-34)} ${Y(-48)}L${X(34)} ${Y(-48)}L${X(25)} ${Y(0)}L${X(-25)} ${Y(0)}Z`,'#F6E3BF');
+ for(const k of [-2,-1,0,1,2])o+=ln(`M${X(k*13)} ${Y(-45)}L${X(k*9.5)} ${Y(-3)}`,'#D9BC86',2.5);
+ o+=sh(`M${X(-43)} ${Y(-46)}C${X(-52)} ${Y(-106)} ${X(52)} ${Y(-106)} ${X(43)} ${Y(-46)}Q${X(0)} ${Y(-37)} ${X(-43)} ${Y(-46)}Z`,'#8B4F2A')+ln(`M${X(-27)} ${Y(-68)}Q${X(-23)} ${Y(-82)} ${X(-10)} ${Y(-86)}`,'#B06D3C',4);
+ [[-26,-62,8],[-11,-77,9],[7,-81,8],[23,-69,9],[31,-55,7],[-33,-51,6],[-6,-60,8],[13,-57,7],[1,-70,6.5],[-19,-88,5.5],[18,-87,5.5],[-1,-93,5.5]].forEach(([dx,dy,r],i)=>o+=ci(X(dx),Y(dy),r*s,i%3?'#EDCB8E':'#D9A35A',2));return o}
+function mug(x,y){const H=`M${x+60} ${y+16}h8a15 15 0 0 1 0 30h-8`;return ln(H,O,10)+ln(H,'#A8433F',4.5)+sh(`M${x} ${y}h62v56a14 14 0 0 1-14 14h-34a14 14 0 0 1-14-14z`,'#A8433F')+el(x+31,y,31,7,'#5B3520')+heart(x+31,y+36,8,'#F6D7CF')+wisp(`M${x+20} ${y-10}c-6-10 6-14 0-24`)+steamH(x+40,y-30,9)}
+function apple(cx,cy,f,s=1){const X=v=>f1(cx+v*s),Y=v=>f1(cy+v*s);return sh(`M${X(0)} ${Y(-20)}C${X(-14)} ${Y(-30)} ${X(-34)} ${Y(-24)} ${X(-32)} ${Y(0)}C${X(-30)} ${Y(22)} ${X(-14)} ${Y(32)} ${X(0)} ${Y(26)}C${X(14)} ${Y(32)} ${X(30)} ${Y(22)} ${X(32)} ${Y(0)}C${X(34)} ${Y(-24)} ${X(14)} ${Y(-30)} ${X(0)} ${Y(-20)}Z`,f)
+ +ln(`M${X(0)} ${Y(-20)}Q${X(2)} ${Y(-32)} ${X(6)} ${Y(-38)}`,O,3)+sh(`M${X(6)} ${Y(-32)}C${X(14)} ${Y(-44)} ${X(28)} ${Y(-40)} ${X(30)} ${Y(-36)}C${X(22)} ${Y(-28)} ${X(12)} ${Y(-28)} ${X(6)} ${Y(-32)}Z`,'#7FA05A',2.5)
+ +`<ellipse cx="${X(-14)}" cy="${Y(-6)}" rx="${f1(5*s)}" ry="${f1(9*s)}" fill="#fff" opacity=".45" transform="rotate(20 ${X(-14)} ${Y(-6)})"/>`}
+function ginger(x,y,s=1){const P=`<circle cx="50" cy="24" r="19"/><rect x="31" y="36" width="38" height="48" rx="16"/><rect x="4" y="36" width="34" height="15" rx="7.5" transform="rotate(38 34 44)"/><rect x="62" y="44" width="32" height="15" rx="7.5" transform="rotate(18 66 51)"/><rect x="31" y="74" width="16" height="36" rx="8" transform="rotate(10 39 76)"/><rect x="53" y="74" width="16" height="36" rx="8" transform="rotate(-10 61 76)"/>`;
+ return `<g transform="translate(${x} ${y}) scale(${s})"><g fill="${O}" stroke="${O}" stroke-width="7" stroke-linejoin="round">${P}</g><g fill="#B8743E">${P}</g><circle cx="43" cy="21" r="2.8" fill="#2c1a10"/><circle cx="57" cy="21" r="2.8" fill="#2c1a10"/><circle cx="36.5" cy="29" r="4" fill="#F29C96" opacity=".85"/><circle cx="63.5" cy="29" r="4" fill="#F29C96" opacity=".85"/><path d="M44 29q6 6 12 0" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M42 40l8 4 8-4v8l-8-4-8 4z" fill="#C8443C"/><circle cx="50" cy="57" r="3.2" fill="#fff"/><circle cx="50" cy="69" r="3.2" fill="#fff"/><path d="M13.2 34.8Q18 31 20.6 25.4M82.9 63.3Q86 58 86.9 51.9M27.4 101.4Q34 104 41.2 103.8M58.8 103.8Q66 104 72.6 101.4" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></g>`}
+const needles=(x0,y0,dx,n,c='#5E8A55')=>{let o='';for(let k=0;k<n;k++){const x=x0+k*dx,y=f1(y0-Math.sin(k/(n-1)*Math.PI)*5);o+=ln(`M${x} ${y}l-4 -7M${x} ${y}l4 -6`,c,2.5)}return o};
+const PIC={};
+PIC.muffins=(blob('#F7E3B5')+spark(70,70,10)+spark(338,46,8)+spark(364,200,6)+el(178,234,150,26,'#FBF3E4')+el(178,229,120,16,'#F0E1C3',0)+mug(292,150)+muffin(122,226,.92)+muffin(218,236,1.1)+sh('M40 250l64-15a6 6 0 0 1 3 12l-64 15a6 6 0 0 1-3-12z','#A8653A',2.5)+sh('M44 262l62-13a6 6 0 0 1 3 12l-62 13a6 6 0 0 1-3-12z','#B8743E',2.5));
+PIC.tart=(()=>{let o=blob('#E6EBD0')+spark(64,58,9)+spark(352,64,8)+spark(40,206,6)+sh('M326 174h44a13 13 0 0 1 0 26h-44z','#C99260')+ci(356,187,4.5,'#E6EBD0',2.5)+el(188,186,150,64,'#C99260')+ln('M70 200c40 16 200 18 236 0','#B07C4F',2.5)+ln('M96 228c50 12 140 12 184 0','#B07C4F',2.5);
+ const cx=188,cy=166,rx=118,ry=46;o+=sh(`M${cx-rx} ${cy}A${rx} ${ry} 0 0 0 ${cx+rx} ${cy}L${cx+rx} ${cy+15}A${rx} ${ry} 0 0 1 ${cx-rx} ${cy+15}Z`,'#C98B45');
+ for(let a=0;a<360;a+=12){const t=a*Math.PI/180;o+=ci(cx+rx*Math.cos(t),cy+ry*Math.sin(t),9,'#DDA65C',2.5)}
+ o+=el(cx,cy,rx,ry,'#DDA65C',0)+el(cx,cy-1,100,36,'#EDBE5E',2.5);
+ [[110,160],[138,178],[160,148],[192,170],[222,150],[246,174],[128,142],[204,186],[262,156],[176,160]].forEach(([x,y])=>o+=ln(`M${x} ${y}c5-7 12-7 16 0s11 7 16 0`,'#A86A2E',3.5));
+ [[120,170,8],[150,158,7],[182,176,9],[214,162,8],[238,160,6],[200,146,7],[262,170,6],[140,186,6]].forEach(([x,y,r])=>o+=ci(x,y,r,'#F8E19A',0));
+ [[132,166],[176,150],[226,178],[250,150],[160,182]].forEach(([x,y])=>o+=ci(x,y,3,'#B97532',0));
+ [[146,170,20],[196,156,-30],[232,168,40],[170,178,-10],[258,162,15],[120,156,30]].forEach(([x,y,r])=>o+=el(x,y,2.6,5,'#6E9B4E',0,` transform="rotate(${r} ${x} ${y})"`));
+ o+=ln('M250 240c18-8 40-10 66-2','#5E8A55',3);[[262,236,-40],[276,232,-60],[290,232,-80],[304,234,-100],[270,240,40],[285,238,60],[300,239,80]].forEach(([x,y,r])=>o+=el(x,y,3.2,6.5,'#7FA05A',1.8,` transform="rotate(${r} ${x} ${y})"`));return o})();
+PIC.roast=(()=>{let o=blob('#F3D3CA')+spark(58,64,9)+spark(350,50,8)+spark(368,196,6)+el(200,244,156,20,'#EFE3CC')+el(318,128,64,18,'#B84B45',3,' transform="rotate(-24 318 128)"')+el(305,112,10,6,'#F3E7CF',2.5,' transform="rotate(-24 305 112)"');
+ const hl='M82 148h-16a11 11 0 0 0 0 22h16',hr='M318 148h16a11 11 0 0 1 0 22h-16';o+=ln(hl,O,10)+ln(hl,'#A8433F',4.5)+ln(hr,O,10)+ln(hr,'#A8433F',4.5);
+ o+=sh('M80 128C80 214 112 242 200 242S320 214 320 128Z','#A8433F')+ln('M104 150c2 30 14 54 38 66','#fff',6,' stroke-opacity=".3"')+el(200,128,120,32,'#C0504A')+el(200,130,104,24,'#5A2A22',0)+el(200,136,94,17,'#7E4527',0);
+ o+=sh('M126 134C122 108 166 95 204 97S272 112 266 132C252 148 146 150 126 134Z','#7A3E22')+ln('M150 112c18-9 50-11 72-5','#A35E36',5)+ln('M140 126c20 6 70 8 104 0','#5E2C17',2.5,' stroke-opacity=".5"');
+ [[112,132,-24],[262,128,18],[232,142,-6],[150,144,10],[288,138,-30]].forEach(([x,y,r])=>o+=`<rect x="${x-15}" y="${y-6.5}" width="30" height="13" rx="6.5" fill="#EE8A3A" stroke="${O}" stroke-width="2.5" transform="rotate(${r} ${x} ${y})"/>`);
+ o+=el(184,146,13,7,'#F2D9A0',2.5)+ln('M176 146h16','#D9B878',2)+el(250,148,11,6,'#F2D9A0',2.5)+ln('M170 104c18-10 42-12 60-6','#4F7A4A',3)+needles(176,101,8,7);
+ o+=wisp('M160 84c-8-10 4-18-4-30')+wisp('M240 84c8-10-4-18 4-30')+steamH(200,56,13);return o})();
+PIC.crisp=(()=>{let o=blob('#E2ECD0')+spark(60,60,9)+spark(346,48,8)+spark(36,196,6)+el(208,250,150,14,O,0,' fill-opacity=".12"')+sh('M92 184L318 174L312 234Q310 246 296 246L116 250Q102 250 100 238Z','#F2E8D5')+'<path d="M96 206L315 197L313 212L98 222Z" fill="#8FAED3"/>'+sh('M78 130Q80 117 96 116L300 108Q315 108 321 121L344 167Q348 181 332 182L104 192Q88 192 85 179Z','#FBF5EA')+sh('M101 132L297 124L321 168L114 178Z','#D9A35A',2.5);
+ [[108,138],[130,176],[300,130],[316,162],[200,128],[220,174]].forEach(([x,y])=>o+=ci(x,y,4.5,'#C0583A',0));
+ const A=[106,136],B=[292,128],D=[118,172];let k=0;
+ for(let i=0;i<7;i++)for(let j=0;j<3;j++){const u=(i+.5)/7+((k*37)%10-5)/200,v=(j+.5)/3+((k*53)%10-5)/120;k++;o+=ci(A[0]+(B[0]-A[0])*u+(D[0]-A[0])*v,A[1]+(B[1]-A[1])*u+(D[1]-A[1])*v,6+(k*7)%5,k%3?'#EDCB8E':'#C88B45',2)}
+ o+=el(214,158,36,8,O,0,' fill-opacity=".12"')+sh('M180 146C172 122 196 104 216 110C238 102 260 120 252 142C256 154 244 160 236 156C234 168 224 170 222 160C214 166 202 164 200 154C188 160 176 156 180 146Z','#FFF8EA')+ln('M196 120c6-6 14-8 22-6','#fff',4)+[[206,128],[222,124],[232,136],[214,140],[240,128]].map(([x,y])=>ci(x,y,1.8,'#A8653A',0)).join('');
+ o+=apple(318,238,'#D2463C')+apple(364,214,'#9BBF4E',.82);return o})();
+PIC.duck=(()=>{let o=blob('#F4DCC4')+spark(60,64,9)+spark(352,50,8)+spark(370,198,6)+el(200,216,166,34,'#FBF3E4')+el(200,210,140,22,'#F0E1C3',0);
+ o+=ln('M58 204c26-30 56-38 84-36','#4F7A4A',3)+needles(68,196,10,7);
+ o+=sh('M122 192C98 190 84 204 92 216C100 226 122 222 134 210Z','#A35A27')+ci(86,218,7,'#F6EBD3',2.5)+ci(79,212,5,'#F6EBD3',2.5);
+ o+=sh('M278 192C302 190 316 204 308 216C300 226 278 222 266 210Z','#A35A27')+ci(314,218,7,'#F6EBD3',2.5)+ci(321,212,5,'#F6EBD3',2.5);
+ o+=sh('M108 182C102 134 150 110 200 112C252 114 296 136 292 182C290 214 252 228 200 228C150 228 110 214 108 182Z','#B8672F');
+ o+=ln('M140 152c24-18 76-22 116-6','#D99A5E',7,' stroke-opacity=".8"')+ln('M160 134c16-9 38-11 56-6','#fff',5,' stroke-opacity=".45"');
+ [[150,172],[180,182],[210,178],[240,170],[170,198],[226,200],[256,190]].forEach(([x,y])=>o+=ln(`M${x-6} ${y-4}l12 8M${x+6} ${y-4}l-12 8`,'#8E4A20',2,' stroke-opacity=".45"'));
+ o+=sh('M62 230q16-28 38-8q-18 16-38 8z','#D2463C',2.5)+ln('M68 228q12-12 26-6','#F6E7C8',3)+sh('M300 236q20-26 40-4q-20 14-40 4z','#9BBF4E',2.5)+ln('M306 234q12-12 28-4','#F6E7C8',3);
+ o+=wisp('M176 94c-8-10 4-18-4-28')+wisp('M224 94c8-10-4-18 4-28')+steamH(200,68,12);return o})();
+PIC.rk=(()=>{let o=blob('#ECDDF1')+spark(66,60,9)+spark(346,56,8)+spark(40,200,6);
+ o+=ci(322,200,42,'#7E3A84')+ln('M322 164c-14 14-16 54 0 72M322 164c14 14 16 54 0 72M296 186c18 6 36 6 52 0M298 214c18-6 34-6 48 0','#E7C6EA',3)+ci(322,200,9,'#E7C6EA',0);
+ const hl='M70 150h-14a10 10 0 0 0 0 20h14',hr='M270 150h14a10 10 0 0 1 0 20h-14';o+=ln(hl,O,9)+ln(hl,'#3E5C8A',4)+ln(hr,O,9)+ln(hr,'#3E5C8A',4);
+ o+=sh('M70 132C70 210 100 236 170 236S270 210 270 132Z','#3E5C8A')+ln('M92 150c2 28 14 50 34 62','#fff',6,' stroke-opacity=".3"')+el(170,132,102,28,'#5174A6')+el(170,134,88,20,'#3a1d3d',0);
+ o+=sh('M96 136C104 108 140 96 172 98S240 110 246 136C220 150 120 150 96 136Z','#8E3E86');
+ for(let k=0;k<9;k++){const x=110+k*15,y=118+((k*7)%10);o+=ln(`M${x} ${y}q8-8 16 0`,'#C47BC4',3)}
+ [[130,126],[168,114],[204,124],[188,136],[150,136]].forEach(([x,y])=>o+=`<rect x="${x-5}" y="${y-5}" width="10" height="10" rx="2" fill="#F2E3A6" stroke="${O}" stroke-width="1.6"/>`);
+ [[146,118],[214,132]].forEach(([x,y])=>o+=ln(`M${x-4} ${y}h8M${x} ${y-4}v8`,'#5A3A22',2.5));
+ o+=ln('M208 122L258 64',O,9)+ln('M208 122L258 64','#C99260',5)+el(263,58,10,16,'#C99260',2.5,' transform="rotate(40 263 58)"');
+ o+=wisp('M140 88c-8-10 4-18-4-28')+steamH(176,64,11);return o})();
+PIC.kn=(()=>{let o=blob('#F3E6C1')+spark(62,62,9)+spark(348,52,8)+spark(368,198,6)+el(196,214,156,36,'#FBF3E4')+el(196,208,128,24,'#F0E1C3',0)+'<path d="M106 212c20-18 160-18 180 0c-20 14-160 14-180 0z" fill="#9A5A2E"/>';
+ const dump=(x,y,r)=>ci(x,y,r,'#F4E9CF')+`<ellipse cx="${f1(x-r*.35)}" cy="${f1(y-r*.4)}" rx="${f1(r*.35)}" ry="${f1(r*.2)}" fill="#fff" opacity=".75"/>`+ln(`M${f1(x-r*.6)} ${f1(y+r*.5)}q${f1(r*.6)} ${f1(r*.3)} ${f1(r*1.2)} 0`,'#E2CFA4',3);
+ o+=dump(146,182,40)+dump(246,182,40)+dump(196,162,44);
+ [[136,152],[192,130],[226,148],[258,164],[172,172],[210,178],[116,184]].forEach(([x,y],i)=>o+=el(x,y,3,5,'#5E8A55',0,` transform="rotate(${i*40} ${x} ${y})"`));
+ o+=ln('M326 240L356 156',O,7)+ln('M326 240L356 156','#E6E1D6',3)+ln('M350 160l12-30M357 162l12-30M364 164l12-30',O,2.5);
+ o+=wisp('M180 110c-8-10 4-18-4-28')+steamH(218,98,10);return o})();
+PIC.st=(()=>{let o=blob('#F2E1CC')+spark(60,60,9)+spark(350,50,8)+spark(40,204,6)+sh('M44 200h292a14 14 0 0 1 0 28H44a14 14 0 0 1 0-28z','#C99260')+ln('M70 214h120M220 214h90','#B07C4F',2.5);
+ o+=sh('M78 132h196c22 0 34 16 34 34s-12 34-34 34H78c-22 0-34-16-34-34s12-34 34-34z','#E3AC5E');
+ for(let k=0;k<8;k++){const x=88+k*26;o+=ln(`M${x} 138c-6 18-6 40 0 58`,'#C98B45',2.5)}
+ for(let k=0;k<28;k++){const x=62+((k*37)%236),y=138+((k*13)%22);o+=ci(x,y,1.7,'#fff',0)}
+ o+=el(306,166,18,30,'#F3E2B0')+ln('M306 142c12 4 12 44 0 48c-9-2-9-36 0-38c5 2 5 26 0 28','#C98B45',3);
+ o+=sh('M232 226h62l-8 24h-46z','#E3AC5E',2.5)+sh('M238 226h50l-4 12h-42z','#F3E2B0',0)+ci(252,232,3,'#D9A35A',0)+ci(270,233,3,'#C88B45',0);
+ o+=sh('M96 228c-14-2-18-14-8-20-2-12 14-16 20-8 8-8 22-2 18 10 8 6 2 18-10 18z','#FFFDF5');
+ o+=sh('M326 236l40-10a5 5 0 0 1 2 10l-40 10a5 5 0 0 1-2-10z','#A8653A',2.5);
+ o+=wisp('M150 120c-8-10 4-18-4-28')+steamH(196,98,11);return o})();
+PIC.rt=(()=>{let o=blob('#F5E6C8')+spark(62,62,9)+spark(346,52,8)+spark(368,204,6);
+ o+=sh('M40 192q0-14 14-14h270q14 0 14 14v22q0 14-14 14H54q-14 0-14-14z','#C99260')+ln('M70 212h110M214 212h86','#B07C4F',2.5)+sh('M334 194h26a11 11 0 0 1 0 22h-26z','#C99260')+ci(353,205,4,'#F5E6C8',2);
+ const toast=(x,y,r)=>`<g transform="rotate(${r} ${x} ${y})">`+sh(`M${x-46} ${y-16}q0-10 10-10h72q10 0 10 10v26q0 10-10 10h-72q-10 0-10-10z`,'#D9963F')+sh(`M${x-40} ${y-12}q0-6 6-6h68q6 0 6 6v18q0 6-6 6h-68q-6 0-6-6z`,'#F2C886',0)
+  +sh(`M${x-38} ${y-2}c4-14 20-14 28-8c8-10 26-8 30 4c10 0 14 10 6 16c-14 6-56 6-66 0c-6-4-6-10 2-12z`,'#FFFDF6',2.5)+ln(`M${x-22} ${y-1}q8-6 16 0`,'#E9E0CD',2)
+  +ln(`M${x-30} ${y+6}q10-9 20 0t20 0t18-2`,'#E7A93A',3.2)+ci(x-12,y-6,2.2,'#5E8A55',0)+ci(x+6,y-9,2.2,'#5E8A55',0)+ci(x+22,y-3,2.2,'#5E8A55',0)+el(x-2,y+1,3.4,2.2,'#F3E0A8',1.2)+el(x+15,y+5,3.4,2.2,'#F3E0A8',1.2)+'</g>';
+ o+=toast(112,176,-8)+toast(202,164,4)+toast(292,178,-5);
+ o+=sh('M296 84h48v42a14 14 0 0 1-14 14h-20a14 14 0 0 1-14-14z','#F2B84B')+sh('M291 78h58v10h-58z','#C99260')+ln('M334 76l22-36',O,7)+ln('M334 76l22-36','#B07C4F',4)+el(359,34,9,11,'#C99260',2.5)+ln('M308 104q12 8 24 0','#FFF4C4',3)+heart(140,92,9,'#F4A6A0')+spark(236,98,8,'#FFE08A');
+ return o})();
+PIC.vp=(()=>{let o=blob('#F6D9D2')+spark(60,64,9)+spark(350,50,8)+spark(368,198,6)+el(200,226,152,28,'#FBF3E4')+el(200,220,126,18,'#F0E1C3',0);
+ o+=sh('M76 148C80 210 128 238 200 238S320 210 324 148Z','#FBF7EE')+ln('M98 168c10 30 40 50 80 54','#E9DFCC',4)+el(200,148,124,30,'#F7EEDD')+el(200,149,108,22,'#DE7458',0);
+ const pen=(x,y,r)=>`<g transform="rotate(${r} ${x} ${y})"><rect x="${x-17}" y="${y-7}" width="34" height="14" rx="5" fill="#F28E68" stroke="${O}" stroke-width="2.4"/>${ln(`M${x-9} ${y-6}v12M${x} ${y-6}v12M${x+9} ${y-6}v12`,'#D3684B',1.6)}<ellipse cx="${x+17}" cy="${y}" rx="3" ry="6" fill="#B8503A" stroke="${O}" stroke-width="2"/></g>`;
+ [[136,148,-30],[168,136,20],[204,142,-10],[240,134,35],[266,150,-25],[150,162,15],[190,158,-40],[230,160,10],[116,154,40],[204,124,62],[282,138,50]].forEach(([x,y,r])=>o+=pen(x,y,r));
+ [[160,141],[214,151],[250,143],[182,165],[134,157],[262,158]].forEach(([x,y])=>o+=`<path d="M${x} ${y}l7-4 4 7-8 2z" fill="#FFF3C9"/>`);
+ o+=el(204,122,10,5,'#5E8A55',2,' transform="rotate(-20 204 122)"')+el(218,118,9,4.5,'#7FA05A',2,' transform="rotate(30 218 118)"');
+ o+=ln('M332 238L360 152',O,7)+ln('M332 238L360 152','#E6E1D6',3)+ln('M354 156l12-30M361 158l12-30M368 160l12-30',O,2.5);
+ o+=wisp('M168 104c-8-10 4-18-4-28')+wisp('M232 104c8-10-4-18 4-28')+steamH(200,80,12);
+ return o})();
+PIC.cut=(()=>{let o=blob('#F3E3C4')+spark(60,62,9)+spark(352,50,8)+spark(370,200,6)+el(196,198,162,52,'#FBF3E4')+el(196,192,134,38,'#F0E1C3',0);
+ const cutlet=(x,y,rx,ry,r,s)=>{let g=`<g transform="rotate(${r} ${x} ${y})">`+sh(`M${x-rx} ${y}C${x-rx} ${y-ry*1.25} ${x+rx*.6} ${y-ry*1.35} ${x+rx} ${y-ry*.3}C${x+rx*1.1} ${y+ry*.85} ${x-rx*.4} ${y+ry*1.3} ${x-rx} ${y}Z`,'#D9963F');
+  for(let k=0;k<16;k++){const a=k*2.4+s,q=((k*7)%4+1)/5;g+=ci(x+Math.cos(a)*rx*q*.85,y+Math.sin(a)*ry*q*.75,1.9,k%2?'#B06B27':'#F4C67E',0)}
+  g+=ln(`M${x-rx*.6} ${y-ry*.55}q${rx*.4} ${-ry*.3} ${rx*.8} ${-ry*.2}`,'#F8D9A2',4.5,' stroke-opacity=".75"');return g+'</g>'};
+ o+=cutlet(150,188,64,30,-8,0)+cutlet(234,174,66,32,10,1);
+ const wedge=(x,y,r)=>`<g transform="rotate(${r} ${x} ${y})">`+sh(`M${x-22} ${y}a22 22 0 0 0 44 0z`,'#F7D44C')+sh(`M${x-16} ${y}a16 16 0 0 0 32 0z`,'#FFF0A6',0)+ln(`M${x} ${y}v14M${x} ${y}l-10 10M${x} ${y}l10 10`,'#F7D44C',1.6)+'</g>';
+ o+=wedge(300,212,-20)+wedge(98,220,15);
+ [[182,166],[212,192],[252,162],[140,178],[268,184],[120,196]].forEach(([x,y],i)=>o+=el(x,y,2.7,4.6,'#5E8A55',0,` transform="rotate(${i*40} ${x} ${y})"`));
+ o+=wisp('M176 118c-8-10 4-18-4-28')+steamH(204,98,11);
+ return o})();
+PIC.ar=(()=>{let o=blob('#DDEBD2')+spark(62,60,9)+spark(348,52,8)+spark(40,204,6);
+ o+=sh('M70 150C74 214 124 240 200 240S326 214 330 150Z','#C99260')+ln('M92 170c12 32 46 52 92 56','#B07C4F',3)+el(200,150,130,30,'#D9A86F');
+ const leaf=(x,y,r,c)=>`<path transform="rotate(${r} ${x} ${y})" d="M${x-26} ${y}c4-8 10-6 12-12c4 4 8 2 10-6c4 6 10 4 12-2c4 6 8 8 14 6c-4 10-14 14-24 14c-8 4-18 4-24 0z" fill="${c}" stroke="${O}" stroke-width="2.2" stroke-linejoin="round"/>`;
+ [[132,140,-20,'#6E9B4E'],[172,124,10,'#7FA95A'],[214,130,-10,'#5E8A45'],[254,122,25,'#6E9B4E'],[280,144,-30,'#7FA95A'],[150,156,30,'#5E8A45'],[200,148,-5,'#6E9B4E'],[242,154,15,'#5E8A45'],[110,152,-40,'#7FA95A'],[192,110,40,'#7FA95A'],[232,106,-35,'#6E9B4E']].forEach(a=>o+=leaf(...a));
+ [[160,130,-15],[222,120,20],[258,138,-25],[188,144,10],[136,146,30],[208,104,-10]].forEach(([x,y,r])=>o+=`<path transform="rotate(${r} ${x} ${y})" d="M${x-13} ${y}q13-9 26 0q-13 6-26 0z" fill="#FFF3C9" stroke="${O}" stroke-width="1.8"/>`);
+ o+=ci(334,214,26,'#F7D44C')+ci(334,214,19,'#FFF0A6',0)+ln('M334 196v36M316 214h36M321 201l26 26M347 201l-26 26','#F7D44C',1.8);
+ o+=ln('M58 238L94 118',O,7)+ln('M58 238L94 118','#E6C79A',3)+el(98,106,10,16,'#E6C79A',2.5,' transform="rotate(18 98 106)"')+heart(300,92,9,'#F4A6A0');
+ return o})();
+document.body.insertAdjacentHTML('afterbegin',`<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">${Object.entries(PIC).map(([k,v])=>`<symbol id="p-${k}" viewBox="0 0 400 280">${v}</symbol>`).join('')}</svg>`);
+for(const k of Object.keys(PIC))PIC[k]=`<svg viewBox="0 0 400 280" aria-hidden="true" focusable="false"><use href="#p-${k}" xlink:href="#p-${k}"/></svg>`;
+const HERO={
+redsauce:(()=>{let o=`<defs><clipPath id="rc"><rect x="96" y="26" width="448" height="236" rx="22"/></clipPath><radialGradient id="gr"><stop offset="0" stop-color="#FFD98A" stop-opacity=".85"/><stop offset="1" stop-color="#FFD98A" stop-opacity="0"/></radialGradient><linearGradient id="sk3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#13202a"/><stop offset="1" stop-color="#2b4a50"/></linearGradient><pattern id="chk" width="44" height="44" patternUnits="userSpaceOnUse"><rect width="44" height="44" fill="#FBF3E4"/><rect width="22" height="22" fill="#C8443C"/><rect x="22" y="22" width="22" height="22" fill="#C8443C"/><rect x="22" width="22" height="22" fill="#E8A49C"/><rect y="22" width="22" height="22" fill="#E8A49C"/></pattern></defs><rect x="96" y="26" width="448" height="236" rx="22" fill="url(#sk3)"/><g clip-path="url(#rc)">`;
+ o+=ci(470,76,24,'#FFF1C9',0)+ci(481,68,21,'#15232c',0);
+ [[140,54],[210,84],[270,48],[372,66],[420,110],[520,56],[300,100]].forEach(([x,y],i)=>o+=ci(x,y,1.8,'#FFF1C9',0,` class="tw" style="animation-delay:-${f1(i*.4)}s"`));
+ o+='<path d="M96 210Q180 176 270 202T450 192T560 202V270H96Z" fill="#C9D8D1"/><path d="M96 232Q210 202 310 226T560 222V270H96Z" fill="#EEF3F0"/>'+pine(150,218,.95)+pine(198,228,.7)+pine(484,214,1.05)+pine(526,224,.65);
+ for(let i=0;i<24;i++)o+=`<circle cx="${106+((i*67)%432)}" cy="${18+(i*29)%40}" r="${f1(1.4+(i%3)*.7)}" fill="#fff" opacity=".85" class="fl" style="animation-duration:${7+(i*13)%8}s;animation-delay:-${f1((i*1.7)%9)}s"/>`;
+ o+=`</g><rect x="96" y="26" width="448" height="236" rx="22" fill="none" stroke="#F3E7CF" stroke-width="16"/><path d="M320 26v236M96 146h448" stroke="#F3E7CF" stroke-width="10"/><rect x="86" y="16" width="468" height="256" rx="31" fill="none" stroke="${O}" stroke-width="3"/>`;
+ o+=sh('M320 40c-14-14-34-12-32 0s20 12 32 0zM320 40c14-14 34-12 32 0s-20 12-32 0z','#C8443C',2.5)+ci(320,40,6,'#D9574F',2.5)+ln('M300 46l-8 14M340 46l8 14','#3E6B52',4);
+ o+=`<rect x="6" y="292" width="628" height="132" rx="20" fill="url(#chk)" opacity=".92" stroke="${O}" stroke-width="3"/>`;
+ o+=ci(150,236,74,'url(#gr)',0,' class="flk"');
+ o+=sh('M126 300c-16-8-24-26-22-46c2-24 18-40 46-40s44 16 46 40c2 20-6 38-22 46z','#D9B26A')+ln('M112 236c24 8 54 8 78 0M108 258c28 8 60 8 86 0M112 280c24 8 54 8 78 0','#B8893F',2.5)+ln('M122 226l20 72M150 216v84M178 226l-20 72','#B8893F',2)
+  +sh('M140 216c0-28 2-46 2-62h16c0 16 2 34 2 62z','#3E7A55')+sh('M140 156h20v-14h-20z','#2c5a3f')+sh('M141 142c-1-14 1-22 3-26h12c2 4 4 12 3 26z','#FBF3E4')+ln('M146 132q-2 8 2 10',O,1.8)+ln('M150 116v-8',O,2.5)
+  +`<path d="M150 82C140 98 142 108 150 108S160 98 150 82Z" fill="#FFC94D" stroke="#E8A93A" stroke-width="1.5" class="flk"/><path d="M150 92C146 100 147 104 150 104S154 100 150 92Z" fill="#FFF4C4"/>`;
+ o+=el(320,352,118,26,O,0,' fill-opacity=".12"')+sh('M214 312C218 360 260 380 320 380S422 360 426 312Z','#FBF7EE')+el(320,312,106,24,'#F7EEDD')+el(320,313,92,18,'#DE7458',0);
+ const pen=(x,y,r)=>`<g transform="rotate(${r} ${x} ${y})"><rect x="${x-15}" y="${y-6}" width="30" height="12" rx="4.5" fill="#F28E68" stroke="${O}" stroke-width="2.2"/>${ln(`M${x-7} ${y-5}v10M${x+2} ${y-5}v10`,'#D3684B',1.5)}</g>`;
+ [[276,312,-25],[304,302,18],[336,308,-12],[364,300,30],[384,314,-20],[292,322,12],[326,322,-38],[356,322,8],[318,292,60]].forEach(([x,y,r])=>o+=pen(x,y,r));
+ o+=el(330,290,9,4.5,'#5E8A55',2,' transform="rotate(-20 330 290)"')+wisp('M296 266c-6-10 4-16-2-26')+wisp('M344 266c6-10-4-16 2-26')+steamH(320,240,11);
+ o+=el(512,350,84,22,O,0,' fill-opacity=".12"')+el(512,340,86,26,'#FBF3E4')+el(512,336,70,18,'#F0E1C3',0);
+ const cl=(x,y,rx,ry,r)=>{let g=`<g transform="rotate(${r} ${x} ${y})">`+sh(`M${x-rx} ${y}C${x-rx} ${y-ry*1.2} ${x+rx*.6} ${y-ry*1.3} ${x+rx} ${y-ry*.3}C${x+rx*1.1} ${y+ry*.8} ${x-rx*.4} ${y+ry*1.3} ${x-rx} ${y}Z`,'#D9963F');for(let k=0;k<10;k++){const a=k*2.4,q=((k*7)%4+1)/5;g+=ci(x+Math.cos(a)*rx*q*.8,y+Math.sin(a)*ry*q*.7,1.7,k%2?'#B06B27':'#F4C67E',0)}return g+'</g>'};
+ o+=cl(492,334,40,17,-6)+cl(536,328,38,16,12)+sh('M548 344a16 16 0 0 0 32 0z','#F7D44C',2.5)+sh('M552 344a12 12 0 0 0 24 0z','#FFF0A6',0);
+ o+=spark(240,200,10,'#FFE08A')+spark(222,182,6,'#FFE08A')+heart(258,176,8,'#F4A6A0')+ginger(20,300,.95);
+ return SVG('0 0 640 430',o)})(),
+sunday:(()=>{let o=`<defs><clipPath id="wc"><rect x="86" y="30" width="468" height="262" rx="22"/></clipPath><radialGradient id="gl"><stop offset="0" stop-color="#FFD98A" stop-opacity=".8"/><stop offset="1" stop-color="#FFD98A" stop-opacity="0"/></radialGradient><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#13241d"/><stop offset="1" stop-color="#2E5246"/></linearGradient></defs><rect x="86" y="30" width="468" height="262" rx="22" fill="url(#sk)"/><g clip-path="url(#wc)">`;
+ o+=ci(468,84,28,'#FFF1C9',0)+ci(481,75,25,'#152820',0);
+ [[130,60],[200,90],[260,52],[380,70],[420,120],[540,60],[300,110],[160,130]].forEach(([x,y],i)=>o+=ci(x,y,1.8,'#FFF1C9',0,` class="tw" style="animation-delay:-${f1(i*.4)}s"`));
+ o+='<path d="M86 236Q170 196 262 226T440 214T560 224V300H86Z" fill="#C9D8D1"/><path d="M86 256Q200 222 300 248T560 244V300H86Z" fill="#EEF3F0"/>'+pine(150,240,1)+pine(204,250,.75)+pine(476,236,1.1)+pine(520,246,.7);
+ for(let i=0;i<26;i++)o+=`<circle cx="${96+((i*67)%452)}" cy="${20+(i*29)%40}" r="${f1(1.4+(i%3)*.7)}" fill="#fff" opacity=".85" class="fl" style="animation-duration:${7+(i*13)%8}s;animation-delay:-${f1((i*1.7)%9)}s"/>`;
+ o+=`</g><rect x="86" y="30" width="468" height="262" rx="22" fill="none" stroke="#F3E7CF" stroke-width="16"/><path d="M320 30v262M86 166h468" stroke="#F3E7CF" stroke-width="10"/><rect x="76" y="20" width="488" height="282" rx="31" fill="none" stroke="${O}" stroke-width="3"/>`;
+ const g='M64 30Q160 74 250 40Q320 76 390 40Q480 74 576 30';o+=ln(g,'#25402f',22)+ln(g,'#3E6B52',16)+ln(g,'#6E9B7B',3,' stroke-dasharray="2 9"');
+ [[96,42],[136,56],[180,60],[222,50],[262,48],[300,60],[340,60],[380,48],[420,52],[462,60],[506,54],[548,40]].forEach(([x,y],i)=>o+=ci(x,y+12,14,'url(#gl)',0,` class="tw" style="animation-delay:-${f1(i*.37)}s"`)+`<rect x="${x-2.5}" y="${y+2}" width="5" height="5" fill="#6b5a3a"/>`+el(x,y+12,5.5,7.5,['#FFD36E','#F4A6A0','#FFF1C9','#9FD0A2'][i%4],2));
+ o+=sh('M320 52c-14-14-34-12-32 0s20 12 32 0zM320 52c14-14 34-12 32 0s-20 12-32 0z','#C8443C',2.5)+sh('M314 56l-10 26 10-6 4 8 2-28zM326 56l10 26-10-6-4 8-2-28z','#B23A35',2.5)+ci(320,52,6,'#D9574F',2.5);
+ o+=`<rect x="0" y="300" width="640" height="130" fill="#B9814F"/><rect x="0" y="300" width="640" height="9" fill="#D19D68"/>`+ln('M0 300H640',O,3)+ln('M30 350h120M470 372h140M60 398h90','#a06d40',3)+'<path d="M206 300h228v130H206z" fill="#A8433F"/>'+ln('M218 312v118M422 312v118','#F3E7CF',2.5,' stroke-dasharray="7 6"');
+ o+=ci(140,226,70,'url(#gl)',0,' class="flk"');
+ const candle=(x,y,h)=>sh(`M${x} ${y+8}q0-8 8-8h12q8 0 8 8v${h}h-28z`,'#FBF3E4')+ln(`M${x+6} ${y+2}q0 10 4 12`,O,2)+ln(`M${x+14} ${y}v-8`,O,2.5)+`<path d="M${x+14} ${y-34}C${x+4} ${y-18} ${x+6} ${y-8} ${x+14} ${y-8}S${x+24} ${y-18} ${x+14} ${y-34}Z" fill="#FFC94D" stroke="#E8A93A" stroke-width="1.5" class="flk"/><path d="M${x+14} ${y-24}C${x+10} ${y-16} ${x+11} ${y-11} ${x+14} ${y-11}S${x+18} ${y-16} ${x+14} ${y-24}Z" fill="#FFF4C4"/>`;
+ o+=candle(112,236,74)+candle(156,262,48);
+ const hl='M254 318h-12a8 8 0 0 0 0 16h12',hr='M386 318h12a8 8 0 0 1 0 16h-12';o+=ln(hl,O,9)+ln(hl,'#A8433F',4)+ln(hr,O,9)+ln(hr,'#A8433F',4);
+ o+=sh('M252 302C252 352 272 374 320 374S388 352 388 302Z','#A8433F')+ln('M266 316c0 20 8 36 22 44','#fff',5,' stroke-opacity=".3"')+el(320,302,74,17,'#C0504A')+el(320,288,13,7,'#F3E7CF',2.5)+ln('M312 294v6M328 294v6',O,2.5);
+ o+=wisp('M296 262c-6-10 4-16-2-28')+wisp('M344 262c6-10-4-16 2-28')+steamH(320,236,12);
+ const glass=(x,rot)=>`<g transform="rotate(${rot} ${x} 300)">`+sh(`M${x-22} 222C${x-24} 254 ${x-14} 266 ${x} 266S${x+24} 254 ${x+22} 222Z`,'#ffffff',3,' fill-opacity=".38"')+`<path d="M${x-21} 240C${x-20} 256 ${x-12} 264 ${x} 264S${x+20} 256 ${x+21} 240Z" fill="#7B1E3A"/>`+ln(`M${x-10} 232q-3 10 0 18`,'#fff',3,' stroke-opacity=".7"')+ln(`M${x} 266V296`,O,5)+ln(`M${x} 266V296`,'#F3EEE6',2)+el(x,298,17,4.5,'#F3EEE6',2.5)+'</g>';
+ o+=glass(464,6)+glass(528,-6)+spark(496,206,11,'#FFE08A')+spark(476,188,6,'#FFE08A')+spark(518,184,7,'#FFE08A')+heart(497,164,9,'#F4A6A0')+ginger(22,292,1);
+ return SVG('0 0 640 430',o)})(),
+alpine:(()=>{let o=`<defs><clipPath id="ac"><rect x="20" y="16" width="600" height="398" rx="34"/></clipPath><linearGradient id="sk2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#10232f"/><stop offset="1" stop-color="#355a66"/></linearGradient><radialGradient id="gw"><stop offset="0" stop-color="#FFD98A" stop-opacity=".9"/><stop offset="1" stop-color="#FFD98A" stop-opacity="0"/></radialGradient></defs><rect x="20" y="16" width="600" height="398" rx="34" fill="url(#sk2)"/><g clip-path="url(#ac)">`;
+ o+=ci(522,82,30,'#FFF1C9',0)+ci(536,72,27,'#142838',0);
+ [[80,60],[150,40],[230,70],[300,36],[380,60],[450,110],[590,150],[110,120]].forEach(([x,y],i)=>o+=ci(x,y,1.8,'#FFF1C9',0,` class="tw" style="animation-delay:-${f1(i*.45)}s"`));
+ o+='<path d="M20 250L110 150L170 200L250 110L330 190L400 130L470 200L540 140L620 220V414H20Z" fill="#4c7183"/><path d="M110 150l-22 24 14-4 8 10 10-12 12 8zM250 110l-28 30 16-6 12 12 10-14 16 8zM400 130l-24 26 14-4 10 10 10-12 14 6zM540 140l-22 24 12-4 10 10 10-12 12 6z" fill="#EEF3F0"/><path d="M20 300Q160 240 300 286T620 270V414H20Z" fill="#cfdde0"/>';
+ o+=pine(70,312,1)+pine(112,326,.8)+pine(566,306,1.1)+pine(604,322,.75)+pine(478,298,.7);
+ o+=ci(276,290,62,'url(#gw)',0,' class="flk"')+ci(376,290,62,'url(#gw)',0,' class="flk"');
+ o+=sh('M232 232h176v116H232z','#8B5A33')+ln('M232 256h176M232 280h176M232 304h176M232 328h176','#74482a',2);
+ o+=sh('M206 242L320 160L434 242Z','#6B3E22');
+ o+=sh('M200 246L320 154L440 246L426 252L320 174L214 252Z','#FBFDFC',2.5);
+ o+=sh('M378 176h24v40h-24z','#7a4a2a',2.5)+sh('M374 170h32v10h-32z','#FBFDFC',2.5)+wisp('M392 160c-10-12 6-18-2-32')+steamH(398,112,10);
+ const win=(x,y)=>sh(`M${x} ${y}h46v40h-46z`,'#FFD36E',2.5)+ln(`M${x+23} ${y}v40M${x} ${y+20}h46`,'#8B5A33',3)+sh(`M${x-4} ${y+40}h54v6h-54z`,'#FBFDFC',2);
+ o+=win(250,264)+win(344,264)+sh('M302 286h36v62h-36z','#5a3a22',2.5)+ci(330,318,2.5,'#FFD36E',0)+ci(320,300,8,'none',0)+`<circle cx="320" cy="300" r="7" fill="none" stroke="#3E6B52" stroke-width="4"/>`+ci(320,293,2.5,'#C8443C',0);
+ for(let k=0;k<11;k++){const t=k/10,x=214+t*106,y=250-t*76;o+=ci(x,y+6,3.5,['#FFD36E','#F4A6A0','#9FD0A2','#FFF1C9'][k%4],0,` class="tw" style="animation-delay:-${f1(k*.3)}s"`)}
+ for(let k=1;k<11;k++){const t=k/10,x=320+t*106,y=174+t*76;o+=ci(x,y+6,3.5,['#9FD0A2','#FFF1C9','#FFD36E','#F4A6A0'][k%4],0,` class="tw" style="animation-delay:-${f1(k*.27)}s"`)}
+ o+='<path d="M20 334Q200 300 360 330T620 322V414H20Z" fill="#F4F7F3"/>';
+ for(let i=0;i<28;i++)o+=`<circle cx="${30+((i*61)%590)}" cy="${16+(i*29)%40}" r="${f1(1.4+(i%3)*.7)}" fill="#fff" opacity=".85" class="fl" style="animation-duration:${8+(i*13)%8}s;animation-delay:-${f1((i*1.9)%9)}s"/>`;
+ o+=`</g><rect x="20" y="16" width="600" height="398" rx="34" fill="none" stroke="#F3E7CF" stroke-width="10"/><rect x="12" y="8" width="616" height="414" rx="40" fill="none" stroke="${O}" stroke-width="3"/>`+ginger(118,302,.95);
+ return SVG('0 0 640 430',o)})()};
+const IC64={meat:sh('M12 34C8 18 26 8 42 13S60 32 51 44 28 58 18 51 13 40 12 34Z','#D9675E',2.5)+ln('M17 45c9 6 24 5 31-3','#FBE3D6',4)+ln('M26 27c4-3 9-1 13-3M24 36c5-1 9 1 14-1','#F2A7A0',2.5),
+milk:sh('M24 9h16v9c6 4 8 8 8 14v21a4 4 0 0 1-4 4H20a4 4 0 0 1-4-4V32c0-6 2-10 8-14z','#FBF7EE',2.5)+sh('M23 6h18v6H23z','#8FAED3',2.5)+heart(32,40,5,'#F4A6A0'),
+carrot:sh('M18 48L42 20c4-4 10 2 6 6L22 52c-3 3-7-1-4-4z','#EE8A3A',2.5)+ln('M27 40l4 3M33 33l4 3M38 27l3 3',O,2)+sh('M45 21c-1-7 3-12 8-12-1 5-3 9-8 12zM46 22c5-3 11-2 13 2-5 2-9 1-13-2z','#7FA05A',2.2),
+herb:ln('M16 52C24 40 34 27 48 12','#4F7A4A',3)+[[22,42,-40],[28,34,-40],[34,26,-45],[40,20,-50],[26,46,40],[33,38,40],[39,30,40],[45,22,40]].map(([x,y,r])=>el(x,y,3.6,7.5,'#7FA05A',2,` transform="rotate(${r} ${x} ${y})"`)).join(''),
+flour:sh('M17 24c4-7 26-7 30 0l4 25a6 6 0 0 1-6 7H19a6 6 0 0 1-6-7z','#F3EAD8',2.5)+ln('M19 24c6 4 20 4 26 0','#A78B57',3)+ln('M32 33v14M32 37l-4-3M32 37l4-3M32 42l-4-3M32 42l4-3','#C9A45E',2),
+jar:sh('M20 24h24v26a6 6 0 0 1-6 6H26a6 6 0 0 1-6-6z','#FBF7EE',2.5)+'<path d="M21.5 36h21v14a4.5 4.5 0 0 1-4.5 4.5H26a4.5 4.5 0 0 1-4.5-4.5z" fill="#B5651D"/>'+sh('M18 16h28v8H18z','#8C5A33',2.5),
+oil:sh('M28 8h8v8c6 4 10 10 10 18v19a4 4 0 0 1-4 4H22a4 4 0 0 1-4-4V34c0-8 4-14 10-18z','#E7C45A',2.5)+sh('M22 34h20v12H22z','#FBF7EE',2)+el(32,40,4,3,'#7FA05A',0),
+carton:sh('M18 22l6-12h16l6 12v32a2 2 0 0 1-2 2H20a2 2 0 0 1-2-2z','#E9D7B5',2.5)+ln('M18 22h28M30 10l-4 12',O,2)+sh('M24 32h16v14H24z','#A8433F',2),
+cone:sh('M21 30l11 27 11-27z','#D9A35A',2.5)+ln('M25 36l12 10M29 32l10 10M39 34l-10 12',O,1.8)+ci(32,24,12,'#FFF8EA',2.5)+heart(32,22,4,'#F4A6A0'),
+bread:sh('M10 34c0-14 10-22 22-22s22 8 22 22v12a4 4 0 0 1-4 4H14a4 4 0 0 1-4-4z','#D9A35A',2.5)+ln('M22 22l-4 8M32 20l-3 9M42 22l-3 8','#B07C4F',2.5),
+kit:sh('M14 40l26-26a5 5 0 0 1 7 7L21 47z','#C9D3DC',2.5)+sh('M10 44l11 11-4 2-9-9z','#8C5A33',2.5)+ci(46,46,9,'none',3)+ln('M40 52l-8 6','#8C5A33',3)};
+const CATI={'Meat':'meat','Dairy':'milk','Produce':'carrot','Fresh herbs':'herb','Baking':'flour','Spices':'jar','Pantry':'oil','Stocks and sauces':'carton','Frozen':'cone','Bakery':'bread','Kitchen kit':'kit'};
+const FLAKES=Array.from({length:22},(_,i)=>`<i style="left:${f1(i*4.6+Math.random()*3)}%;width:${f1(.25+Math.random()*.3)}rem;height:${f1(.25+Math.random()*.3)}rem;animation-duration:${f1(9+Math.random()*9)}s;animation-delay:-${f1(Math.random()*12)}s"></i>`).join('');
+
+/* ================= PLANNER =================
+ Every step is planned for the cooks from right now. A cook is busy for a step's hands-on minutes; after that the step can carry on by itself (resting, chilling, baking).
+ Hands-on minutes scale with experience and with the pace the cooks actually show. The oven holds one temperature at a time, with time to heat up or cool down between dishes.
+ Steps tied to dinner (rewarming, dessert in the oven, dumplings) are placed relative to when the main course can be ready, and prep marked "just in time" is moved as late as it can go.
+ Nothing is a fixed clock time: finishing a step, early or late, re-plans everything that is left. */
+const trans=(a,b)=>!a||!b||a===b?0:b>a?Math.max(10,Math.ceil((b-a)/25)*5):10;
+function paceF(){const a=(S.pace||[]).slice(-12);if(a.length<3)return 1;const s=[...a].sort((x,y)=>x-y);return Math.min(1.6,Math.max(.7,s[s.length>>1]))}
+for(const r of RCP)r.steps.forEach((s,i)=>{if(s.c!=null)r.steps[s.c].from=i});
+function plan(mid=S.menu){
+ const M=MENU[mid],st=msFor(mid),N=S.chefs===2?2:1,mult=LEVELS[S.level].f*paceF(),now=Date.now(),pk=new Set(st.pick.filter(Boolean)),cm={};
+ for(const k in st.rel)cm[k]=Math.max(0,(st.rel[k]-now)/60000);
+ const steps=[],K=new Map();
+ for(const rid of M.recipes){if(st.skip[rid])continue;REC[rid].steps.forEach((s,i)=>{const x={key:rid+':'+i,r:rid,i,s};steps.push(x);K.set(x.key,x)})}
+ for(const x of steps){const d=x.s.d!==undefined?x.s.d.map(v=>typeof v==='number'?x.r+':'+v:v):(x.i>0?[x.r+':'+(x.i-1)]:[]);x.deps=d.filter(k=>K.has(k));
+  const base=x.s.a>0?x.s.a*mult:0;x.a1=base?Math.max(1,Math.round(base*(x.s.b?1.5:1))):0;x.a=x.s.b&&N===2?Math.max(1,Math.round(base)):x.a1;
+  x.p=x.s.p||0;x.succ=[];
+  if(st.done[x.key]){const t=tByKey(x.key);x.dn=true;x.rem=t?tLeft(t)/60:st.wait[x.key]?Math.max(0,(st.wait[x.key]-now)/60000):0;x.fe=x.rem>0?x.rem:((st.wait[x.key]||st.done[x.key])-now)/60000}
+  x.auto=!x.dn&&x.s.from!=null&&!!tByKey(x.r+':'+x.s.from)}
+ for(const x of steps)for(const d of x.deps)K.get(d).succ.push(x.key);
+ const pr={},lp=k=>{if(pr[k]!=null)return pr[k];const x=K.get(k);let m=0;for(const s of x.succ)m=Math.max(m,lp(s));return pr[k]=(x.dn?0:x.a+x.p)+m};steps.forEach(x=>lp(x.key));
+ const crit=new Set(),up=k=>{if(crit.has(k))return;crit.add(k);K.get(k).deps.forEach(up)};steps.forEach(x=>{if(x.s.mn||x.s.ap)up(x.key)});
+ const rank=k=>(crit.has(k)?1e5:0)+pr[k];
+ const anch=new Set(),mark=k=>{if(anch.has(k))return;anch.add(k);K.get(k).succ.forEach(mark)};
+ steps.forEach(x=>{if(x.s.an!=null&&!x.dn&&!pk.has(x.key))mark(x.key)});
+ let fin,start,who,cal,oven,last,ad,rel={},critFirst=false,soloB=false;
+ const ovl=(s1,e1,s2,e2)=>s1<e2-1e-6&&s2<e1-1e-6;
+ const chefsOf=c=>c===2?[0,1]:c>=0?[c]:[];
+ const free=(c,t,d)=>d<=0||chefsOf(c).every(cc=>cal[cc].every(v=>!ovl(t,t+d,v.s,v.e)));
+ const heatedBy=(T,from,at)=>oven.some(u=>u.t===T&&u.s>=from-1e-6&&u.s<=at+1e-6);
+ const gapAfter=(v,T,t)=>heatedBy(T,v.e,t)?0:trans(v.t,T);
+ const ovenOk=(x,t,a)=>!(x.s.o&&x.p>0)||oven.every(v=>v.r===x.r||v.t===x.s.o||!ovl(t+a,t+a+x.p,v.s-trans(x.s.o,v.t),v.e+gapAfter(v,x.s.o,t+a)));
+ const fit=(c,t,d)=>{if(d<=0)return t;const iv=cal[c].slice().sort((a,b)=>a.s-b.s);for(const v of iv){if(t+d<=v.s+1e-6)return t;if(t<v.e)t=v.e}return t};
+ function earliest(x,t,c,a){
+  for(let g=0;g<300;g++){
+   if(c===2){const t0=fit(0,t,a),t1=fit(1,t0,a);if(Math.abs(t1-t0)>1e-6){t=t1;continue}t=t0}else if(c>=0&&a>0)t=fit(c,t,a);
+   if(x.s.o&&x.p>0){let mv=false;for(const v of oven){if(v.r===x.r||v.t===x.s.o)continue;const lo=v.s-trans(x.s.o,v.t),hi=v.e+gapAfter(v,x.s.o,t+a);if(ovl(t+a,t+a+x.p,lo,hi)){const j=oven.filter(u=>u.t===x.s.o&&u.s>=v.e-1e-6&&u.s>t+a).map(u=>u.s);t=Math.min(v.e+trans(v.t,x.s.o),...j)-a;mv=true}}if(mv)continue}
+   return t}
+  return t}
+ /* ways a step can be done: by either cook (or the one it's pinned to); a two-person step by both together, or by one cook taking longer */
+ const opts=x=>{const pin=st.by[x.key],pinned=(pin===0||pin===1)&&pin<N;
+  if(x.a<=0)return [{c:N===2?2:0,a:0}];
+  if(x.s.b&&N===2){const pp=[0,1].filter(c=>st.pick[c]===x.key);if(pp.length===2)return [{c:2,a:x.a}];if(pp.length===1)return [{c:pp[0],a:x.a1}];
+   return [...(soloB?[]:[{c:2,a:x.a}]),...(pinned?[pin]:[0,1]).map(c=>({c,a:x.a1}))]}
+  return (pinned?[pin]:[...Array(N).keys()]).map(c=>({c,a:x.a}))};
+ function place(x,sv){let est=0;for(const d of x.deps)est=Math.max(est,fin[d]);
+  /* a main-course step with an anchor is timed to finish right at dinner; other anchors set a start relative to dinner */
+  if(x.s.an!=null&&sv&&!pk.has(x.key))est=Math.max(est,x.s.mn?sv.fin-x.a-x.p:(x.s.an>=-30?sv.fin:sv.main)+x.s.an);
+  if(rel[x.key]!=null)est=Math.max(est,rel[x.key]);if(cm[x.key]!=null&&!pk.has(x.key))est=Math.max(est,cm[x.key]);
+  let best=null;for(const o of opts(x)){const t=earliest(x,est,o.c,o.a),sc=t+o.a-(o.a>0&&last[x.r]===o.c?4:0)-(o.c===2?6:0);if(!best||sc<best.sc-1e-6)best={t,c:o.c,a:o.a,sc}}
+  return best}
+ function book(x,pl){const a=pl.a!=null?pl.a:x.a;ad[x.key]=a;start[x.key]=pl.t;fin[x.key]=pl.t+a+x.p;who[x.key]=pl.c;
+  if(a>0)for(const cc of chefsOf(pl.c))cal[cc].push({s:pl.t,e:pl.t+a,k:x.key});
+  if(a>0&&pl.c>=0&&pl.c<2)last[x.r]=pl.c;
+  if(x.s.o&&x.p>0)oven.push({s:pl.t+a,e:pl.t+a+x.p,t:x.s.o,r:x.r,k:x.key})}
+ const unbook=x=>{cal=cal.map(a=>a.filter(v=>v.k!==x.key));oven=oven.filter(v=>v.k!==x.key)};
+ function run(sel,sv){let pend=steps.filter(x=>!x.dn&&start[x.key]==null&&sel(x));
+  for(let g=0;g<600&&pend.length;g++){let bx=null,bp=null;
+   for(const x of pend){if(!x.deps.every(d=>fin[d]!=null))continue;const pl=place(x,sv);
+    if(!bx){bx=x;bp=pl;continue}const d=pl.t-bp.t,px=pk.has(x.key),pb=pk.has(bx.key);
+    if(d<-1e-6||(d<=1e-6&&((px&&!pb)||(px===pb&&rank(x.key)>rank(bx.key))))){bx=x;bp=pl}}
+   if(!bx)break;book(bx,bp);pend=pend.filter(x=>x!==bx)}}
+ const mx=a=>a.reduce((m,x)=>fin[x.key]==null?m:Math.max(m,fin[x.key]),-Infinity);
+ /* when dishes are already finished, dinner time is when they actually finished, which can be in the past */
+ const mxS=a=>a.reduce((m,x)=>x.dn?Math.max(m,x.fe):fin[x.key]==null?m:Math.max(m,fin[x.key]),-Infinity);
+ /* "not before" anchors (long offsets) count from when the main course can be ready; finishing anchors (rewarm, serve, dessert into the oven) from when everything is */
+ function build(guess){fin={};start={};who={};ad={};cal=Array.from({length:N},()=>[]);oven=[];last={};
+  for(const x of steps)if(x.dn){fin[x.key]=x.rem;start[x.key]=-1;if(x.s.o&&x.rem>0)oven.push({s:0,e:x.rem,t:x.s.o,r:x.r,k:x.key})}
+  run(x=>!anch.has(x.key),null);
+  let s0=mxS(steps.filter(x=>x.s.mn&&!anch.has(x.key)));if(!isFinite(s0))s0=mx(steps.filter(x=>!anch.has(x.key)));
+  if(!isFinite(s0))s0=0;const f=guess!=null?Math.max(s0,guess):s0,ref={main:s0,fin:f};if(critFirst)run(x=>anch.has(x.key)&&crit.has(x.key),ref);run(x=>anch.has(x.key),ref);
+  const sv=mxS(steps.filter(x=>x.s.mn));return {s0:f,sv:isFinite(sv)?sv:f}}
+ /* just in time: walk back from the end and slide each marked step as late as its next step allows */
+ function latest(x,c,lo,hi,a){const cand=new Set([hi]);for(const cc of chefsOf(c))for(const v of cal[cc])cand.add(v.s-a);
+  if(x.s.o&&x.p>0)for(const v of oven)if(v.r!==x.r&&v.t!==x.s.o)cand.add(v.s-trans(x.s.o,v.t)-x.p-a);
+  for(const t of [...cand].filter(t=>t>=lo-1e-6&&t<=hi+1e-6).sort((p,q)=>q-p))if(free(c,t,a)&&ovenOk(x,t,a))return t;return null}
+ function jit(){for(const x of steps.filter(x=>!x.dn&&x.s.j&&!pk.has(x.key)&&cm[x.key]==null&&start[x.key]!=null).sort((a,b)=>start[b.key]-start[a.key])){
+  const su=x.succ.map(k=>K.get(k)).filter(y=>!y.dn&&start[y.key]!=null);if(!su.length)continue;
+  const a0=ad[x.key],c0=who[x.key],lo=start[x.key],end=Math.min(...su.map(y=>start[y.key]))-x.p;if(end-a0<=lo+.5)continue;
+  unbook(x);let best=null;
+  for(const o of opts(x)){const t=latest(x,o.c,lo,end-o.a,o.a);if(t==null)continue;const sc=t+(o.c===2?6:0)+(o.c===c0?.01:0);if(!best||sc>best.sc+1e-6)best={t,c:o.c,a:o.a,sc}}
+  book(x,best||{t:lo,c:c0,a:a0})}}
+ /* a few ways of ordering the work are tried, and the plan that gets dinner and dessert out soonest,
+    with the least prepared food sitting around, wins. The second pass of each lets just-in-time prep
+    wait for its slot so other work can fill the early gaps. */
+ function solve(){let B=build(null);for(let k=0;k<3&&B.sv>B.s0+1;k++)B=build(B.sv);jit();
+  const v=mxS(steps.filter(x=>x.s.mn)),sv=isFinite(v)?v:B.s0,e=Math.max(0,mx(steps));
+  let wait=0;for(const x of steps)if(!x.dn&&x.s.j&&start[x.key]!=null){const su=x.succ.filter(k=>start[k]!=null&&!K.get(k).dn).map(k=>start[k]);if(su.length)wait+=Math.max(0,Math.min(...su)-fin[x.key]-10)}
+  let held=0,apl=0;for(const x of steps)if(!x.dn&&fin[x.key]!=null){if(x.s.mn)held+=Math.max(0,sv-fin[x.key]-10);if(x.s.ap)apl+=Math.max(0,fin[x.key]-(sv-10))}
+  const score=sv+Math.max(0,e-sv-60)+.15*wait+.3*held+apl;
+  if(globalThis.PLAN_DEBUG)globalThis.PLAN_DEBUG.push({cf:critFirst,rel:Object.keys(rel).length>0,sv:Math.round(sv),end:Math.round(e),wait:Math.round(wait),held:Math.round(held),score:Math.round(score)});
+  return {sv,end:e,score,fin,start,who,cal,oven,ad}}
+ let R=null;
+ for(const [cf,sb] of [[false,false],[true,false],[false,true],[true,true]]){if(sb&&!(N===2&&steps.some(x=>x.s.b&&!x.dn)))continue;critFirst=cf;soloB=sb;rel={};let r=solve();
+  const js=steps.filter(x=>!x.dn&&x.s.j&&!pk.has(x.key)&&start[x.key]!=null);
+  if(js.length){rel={};for(const x of js)rel[x.key]=start[x.key];const r2=solve();if(r2.score<=r.score+.5)r=r2}
+  if(!R||r.score<R.score-.5)R=r}
+ ({fin,start,who,cal,oven,ad}=R);
+ const serve=R.sv,end=Math.max(R.end,serve),started=steps.some(x=>x.dn),dinnerDone=steps.some(x=>x.s.mn)&&steps.filter(x=>x.s.mn).every(x=>x.dn),allDone=steps.every(x=>x.dn);
+ /* once cooking has started, remember when just-in-time prep was planned, so later re-plans don't pull it earlier */
+ if(started||pk.size)for(const x of steps)if(!x.dn&&x.s.j&&!pk.has(x.key)&&start[x.key]!=null&&st.rel[x.key]==null)st.rel[x.key]=now+start[x.key]*60000;
+ let off=0,late=0,early=0;
+ if(S.target!=null){let tgt=((S.target-nowM())%1440+1440)%1440;if(tgt>1200)tgt-=1440;
+  if(!started){off=Math.max(0,tgt-serve);late=Math.max(0,serve-tgt)}else{late=Math.max(0,serve-tgt);early=Math.max(0,tgt-serve)}}
+ const queue=[[],[]];
+ for(const x of steps){if(x.dn||x.auto||start[x.key]==null)continue;const w=who[x.key];if(w===2){queue[0].push(x);if(N===2)queue[1].push(x)}else queue[w===1&&N===2?1:0].push(x)}
+ queue.forEach(q=>q.sort((a,b)=>start[a.key]-start[b.key]||pr[b.key]-pr[a.key]));
+ return {mid,steps,K,start,fin,who,ad,serve,end,off,late,early,queue,oven,N,started,pk,dinnerDone,allDone}}
+const clk=(P,t)=>fmt(nowM()+P.off+t);
+const relT=t=>t<=1?'now':`in ${dur(t)}`;
+const relP=(P,t)=>relT(t+P.off);
+
+/* what each cook is on: the step they chose or are already doing, else the earliest step the plan gives them.
+   If that step isn't due for a while, they're free until then. */
+const FREE_MIN=10;
+const markAt=(P,st,k)=>{if(!st.at[k]&&P.K.get(k).deps.every(d=>{const y=P.K.get(d);return y.dn&&!(y.rem>.05)}))st.at[k]=Date.now()};
+function curStep(c,P){const st=msFor(P.mid);let k=st.pick[c];
+ if(k&&(st.done[k]||!P.K.has(k)))k=st.pick[c]=null;
+ if(k){markAt(P,st,k);return {k}}
+ const q=P.queue[c].filter(x=>!(st.pick[1-c]===x.key&&P.who[x.key]!==2));if(!q.length)return {k:null};
+ const x=q[0];if(P.start[x.key]+P.off>FREE_MIN){if(P.who[x.key]!==2&&x.a>0&&st.by[x.key]==null)st.by[x.key]=c;return {k:null,next:x.key}}
+ st.pick[c]=x.key;if(P.who[x.key]!==2&&x.a>0)st.by[x.key]=c;markAt(P,st,x.key);return {k:x.key}}
+function stepLabel(k){const [r,i]=k.split(':');return `${REC[r].short} · step ${+i+1} of ${REC[r].steps.length}`}
+
+/* ================= SOUND, TIMERS, ALARM ================= */
+let AC=null;
+function sndUI(){const on=AC&&AC.state==='running',b=$('#snd');b.classList.toggle('on',!on);b.innerHTML=on?`${I('vol')}<span>Sound on</span>`:`${I('mute')}<span>Sound off</span>`;b.title=on?'Play a test chime':'Turn on timer sounds'}
+function unlock(){try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();if(AC.state!=='running'){AC.resume().then(sndUI,()=>{});const b=AC.createBuffer(1,1,22050),s=AC.createBufferSource();s.buffer=b;s.connect(AC.destination);s.start(0)}sndUI()}catch(e){}wake()}
+document.addEventListener('pointerdown',unlock,{passive:true});document.addEventListener('touchend',unlock,{passive:true});
+/* keep the screen awake while cooking, where the browser allows it */
+let WL=null,WLno=false;
+function wake(){try{const pol=document.permissionsPolicy||document.featurePolicy;if(pol&&pol.allowsFeature&&!pol.allowsFeature('screen-wake-lock'))WLno=true;
+ if(!WLno&&view==='cook'&&!WL&&navigator.wakeLock&&document.visibilityState==='visible'){WL={};navigator.wakeLock.request('screen').then(l=>{WL=l;l.addEventListener('release',()=>{WL=null})},()=>{WL=null;WLno=true})}}catch(e){WL=null;WLno=true}}
+document.addEventListener('visibilitychange',wake);
+function chime(){try{if(AC&&AC.state==='running'){const t=AC.currentTime;[880,1108.7,1318.5,1760].forEach((f,i)=>{const o=AC.createOscillator(),g=AC.createGain(),d=t+i*.28;o.frequency.value=f;g.gain.setValueAtTime(.0001,d);g.gain.exponentialRampToValueAtTime(.3,d+.02);g.gain.exponentialRampToValueAtTime(.0001,d+1.4);o.connect(g).connect(AC.destination);o.start(d);o.stop(d+1.5)})}}catch(e){}try{navigator.vibrate&&navigator.vibrate([300,150,300])}catch(e){}}
+const tLeft=t=>t.run?Math.max(0,Math.ceil((t.end-Date.now())/1000)):t.left;
+const tByKey=k=>S.timers.find(x=>x.key===k&&!x.done);
+const newId=()=>'t'+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+function addTimer(key,name,min,msg,chain){S.timers.push({id:newId(),key,name,total:Math.round(min*60),left:Math.round(min*60),end:Date.now()+min*60000,run:true,done:false,ack:false,msg:msg||'',chain:chain||null})}
+function startTimer(key,name,min,msg,chain,quiet){const t=key&&tByKey(key);if(t){if(!t.run){t.end=Date.now()+t.left*1000;t.run=true}}else addTimer(key,name,min,msg,chain);if(!quiet){save();strip();render()}}
+const stepName=k=>{const [r,i]=k.split(':');return `${REC[r].short}: ${nod(REC[r].steps[+i].t)}`};
+function stepTimer(k){const [r,i]=k.split(':'),s=REC[r].steps[+i];startTimer(k,stepName(k),s.tm,s.m,s.c!=null?[r,s.c]:null)}
+const tBtns=t=>t.done?`<button class="ib" data-a="ack" data-v="${t.id}" aria-label="Dismiss ${esc(t.name)}">${I('check')}</button>`:`<button class="ib" data-a="tpp" data-v="${t.id}" aria-label="${t.run?'Pause':'Resume'} ${esc(t.name)}">${I(t.run?'pause':'play')}</button><button class="ib wide" data-a="trs" data-v="${t.id}" aria-label="Reset ${esc(t.name)}">${I('reset')}</button><button class="ib" data-a="tdl" data-v="${t.id}" aria-label="Remove ${esc(t.name)}">${I('x')}</button>`;
+const tPc=t=>f1(t.total?(1-tLeft(t)/t.total)*100:0);
+const tCard=t=>`<div class="tm ${t.done?'done':t.run?'':'paused'}"><div class="tx"><span class="nm">${esc(t.name)}</span><b data-tl="${t.id}">${t.done?'Done!':fmtT(tLeft(t))}</b></div>${tBtns(t)}<i class="pg" data-tp="${t.id}" style="width:${tPc(t)}%"></i></div>`;
+function strip(){const ts=[...S.timers].sort((a,b)=>(b.done-a.done)||(tLeft(a)-tLeft(b)));$('#strip').innerHTML=ts.map(tCard).join('')}
+let ringT=null,ringN=0;
+function alarm(){const t=S.timers.find(x=>x.done&&!x.ack),el=$('#alarm');
+ if(!t){el.hidden=true;if(ringT){clearInterval(ringT);ringT=null}return}
+ const nx=t.chain?tByKey(t.chain[0]+':'+t.chain[1]):null,r=t.key&&t.key.includes(':')?t.key.split(':')[0]:null;
+ el.innerHTML=`<div class="acard" role="alertdialog" aria-labelledby="alh">${I('bell','bellb')}<p class="hand">Ding ding!</p><h2 id="alh">${esc(t.name)}</h2><p>${esc(t.msg||'Time’s up.')}</p>${nx?`<p class="meta1">The next timer started on its own: ${esc(nx.name)}.</p>`:''}<div class="acts c">${r&&REC[r]?`<button class="btn p xl" data-a="ackGo" data-v="${t.id}">${I('right')} Got it, show me</button>`:`<button class="btn p xl" data-a="ack" data-v="${t.id}">${I('check')} Got it</button>`}<button class="btn xl" data-a="snooze" data-v="${t.id}">${I('plus')} 5 more min</button></div></div>`;
+ el.hidden=false;if(!ringT){ringN=0;chime();ringT=setInterval(()=>{if(++ringN>14){clearInterval(ringT);ringT=null;return}chime()},4000)}}
+let toastT=null;
+function toast(msg,undoChef){$('#toasts').innerHTML='';const el=document.createElement('div');el.className='toast';el.innerHTML=`${I('check')}<span></span>${undoChef!=null?`<button class="btn s" data-a="undo" data-v="${undoChef}">${I('undo')} Undo</button>`:''}<button class="ib" aria-label="Dismiss">${I('x')}</button>`;el.querySelector('span').textContent=msg;el.querySelector('.ib').onclick=()=>el.remove();$('#toasts').append(el);clearTimeout(toastT);toastT=setTimeout(()=>el.remove(),undoChef!=null?7000:4500)}
+
+/* ================= SHARED BITS ================= */
+const VIEWS=['home','cook','plan','recipes','shop'];
+let view='home',resetArm=0,NT={name:'Kitchen timer',min:10};
+const greet=()=>{const h=new Date().getHours(),n=[0,1].slice(0,S.chefs).map(c=>(S.names[c]||'').trim()).filter(Boolean);return (h<12?'Good morning':h<17?'Good afternoon':'Good evening')+(n.length?', '+n.map(esc).join(' and '):'')};
+const ckRow=(c,v,on,html)=>`<label class="ck ${on?'on':''}"><input class="sr" type="checkbox" data-c="${c}" data-v="${v}" ${on?'checked':''}><span class="cb">${I('check')}</span><span class="txt">${html}</span></label>`;
+const ingCk=i=>ckRow('ing',i.id,MS().ing[i.id],`<b>${i.q}</b> ${i.n}${i.mod?'<span class="mk">adapted</span>':''}`);
+const prepCk=(r,k)=>ckRow('prep',r.id+':'+k,MS().prep[r.id+':'+k],r.before[k]);
+const stepIngs=(r,s)=>s.ings.length?`<div class="fsl">${s.ings.map(id=>{const g=r.ing[id];return `<span><b>${g.q}</b> ${g.n}</span>`}).join('')}</div>`:'';
+const foot=()=>{const M=menu();return `<footer>Recipe sources: ${M.recipes.map(id=>`<a href="${REC[id].src}">${REC[id].srcName}</a>`).join(' · ')}. Methods are paraphrased, and each recipe page lists what changed. Pictures are original drawings made for this page. Progress is saved in this browser.</footer>`};
+const doneCount=(st,rid)=>REC[rid].steps.filter((_,i)=>st.done[rid+':'+i]).length;
+
+/* ================= HOME ================= */
+let PL=null;
+const curPlan=()=>PL&&PL.mid===S.menu&&PL.N===(S.chefs===2?2:1)?PL:(PL=plan());
+const lastAct=st=>Math.max(0,...Object.values(st.done).filter(v=>typeof v==='number'));
+const isStale=st=>{const l=lastAct(st);return l>0&&Date.now()-l>12*3600e3&&!((st.keep||0)>l)};
+const staleCard=()=>{const st=MS();if(!isStale(st))return '';const d=new Date(lastAct(st));return `<div class="banner">${I('fresh')}<span>Welcome back. This dinner has progress saved from ${d.toLocaleDateString(undefined,{weekday:'long',month:'short',day:'numeric'})}.</span><button class="btn p s" data-a="fresh">Start fresh</button><button class="btn s" data-a="keep">Keep going</button></div>`};
+const estFact=P=>P.allDone?'All done. Enjoy!':P.dinnerDone?`Dinner is served${P.end>1?`, dessert around <b>${clk(P,P.end)}</b>`:''}`:P.started?`Dinner around <b>${clk(P,P.serve)}</b>`:S.target!=null&&!P.late?`Start by <b>${fmt(nowM()+P.off)}</b> to eat at ${fmt(S.target)}`:`About <b>${dur(P.serve)}</b> to dinner`;
+function vHome(){const M=menu(),st=MS(),P=curPlan();
+ const setup=S.setup?'':`<section class="card setup"><p class="lbl">Welcome in</p><h2>Two quick questions, then let’s cook</h2>
+ <div class="q"><span class="lbl2">Who’s cooking?</span><div class="seg big">${[[1,'Just me','one cook'],[2,'Two of us','the app shares out the steps']].map(([v,l,s])=>`<button data-a="setChefs" data-v="${v}" aria-pressed="${S.chefs===v}">${l}<small>${s}</small></button>`).join('')}</div></div>
+ <div class="q"><span class="lbl2">How much cooking experience?</span><div class="seg big">${Object.entries(LEVELS).map(([k,o])=>`<button data-a="setLevel" data-v="${k}" aria-pressed="${S.level===k}">${o.l}</button>`).join('')}</div><p class="meta1" style="margin-top:.45rem">${LEVELS[S.level].d}</p></div>
+ <div class="acts"><button class="btn p xl" data-a="setupDone">${I('chef')} Let’s cook</button><span class="meta1">You can change these any time in settings.</span></div></section>`;
+ const sb=staleCard();
+ return `${sb?`<div style="margin-bottom:1rem">${sb}</div>`:''}${setup}<section class="hero"><div class="snow">${FLAKES}</div><div class="htx"><p class="hi">${greet()} ${I('heart')}</p><h1>${M.name}</h1><p class="tg">${M.sub}</p>
+ <div class="facts"><span class="fact">${I('clock')} ${estFact(P)}</span><span class="fact">${I('users')} <b>${S.chefs===2?'Two cooks':'One cook'}</b></span><span class="fact">${I('chef')} ${LEVELS[S.level].l}</span></div>
+ <div class="acts"><button class="btn g xl" data-a="go" data-v="cook">${I('chef')} ${P.started?'Keep cooking':'Start cooking'}</button><button class="btn ghost xl" data-a="go" data-v="plan">${I('clock')} See the plan</button></div></div><div class="pic">${HERO[M.id]}</div></section>
+ <div class="sh"><h2>Pick your dinner</h2><span class="hand">from a weeknight feast to a holiday showpiece</span></div>
+ <div class="menus">${MENUS.map(m=>{const s2=msFor(m.id),n=m.recipes.reduce((a,r)=>a+doneCount(s2,r),0);return `<button class="mcard" data-a="setMenu" data-v="${m.id}" ${m.id===S.menu?'aria-current="true"':''}><span class="pic">${PIC[m.pic]}</span><span><span class="badge">${m.id===S.menu?'Cooking now':n?'In progress':m.serves}</span><span class="t3">${m.name}</span><span class="sub">${m.sub}</span><span class="sub" style="margin-top:.3rem;font-weight:800">${m.day}</span></span></button>`}).join('')}</div>
+ <div class="sh"><h2>On the menu</h2><span class="hand">untick anything you’re skipping</span></div>
+ <div class="recs">${M.recipes.map(id=>{const r=REC[id],n=doneCount(st,id),off=!!st.skip[id];return `<div class="rcard" style="--c:var(--${id})"><button data-a="openR" data-v="${id}" aria-label="Open ${r.title}"><span class="pic">${PIC[id]}</span></button><div class="bd"><span class="course">${r.course}</span><span class="t3">${r.title}</span><span class="meta1">${n?n+' of '+r.steps.length+' steps done':r.prep+' prep · '+r.cook}</span><span class="bar2"><i style="width:${Math.round(n/r.steps.length*100)}%"></i></span><label class="inc"><input class="sr" type="checkbox" data-c="inc" data-v="${id}" ${off?'':'checked'}><span class="cb">${I('check')}</span>In today’s cook</label></div></div>`}).join('')}</div>${foot()}`}
+
+/* ================= COOK ================= */
+function isWide(){return innerWidth>=1000&&innerWidth>=innerHeight*1.05}
+const sumLine=(cs,P)=>cs.k?nod(P.K.get(cs.k).s.t):cs.next?`Free for about ${dur(P.start[cs.next]+P.off)}`:P.steps.some(x=>!x.dn)?'Nothing right now':'All done';
+function vCook(){const P=curPlan(),N=P.N,cur=[0,1].slice(0,N).map(c=>curStep(c,P));save();
+ const sb=staleCard(),hb=sb?' hasb':'';
+ if(N===2&&isWide())return `<section class="cw split${hb}">${sb}${panel(0,cur[0],P)}${panel(1,cur[1],P)}</section>`;
+ if(N===2){const a=S.active===1?1:0;return `<section class="cw narrow">${sb}<div class="csw" role="group" aria-label="Whose steps to show">${[0,1].map(c=>`<button class="cs" data-a="chef" data-v="${c}" aria-pressed="${a===c}" style="--ch:${chefCol(c)}"><span class="av">${esc(initial(c))}</span><span><b>${esc(chefName(c))}</b><small>${esc(sumLine(cur[c],P))}</small></span></button>`).join('')}</div>${panel(a,cur[a],P)}${upNext(P)}</section>`}
+ return isWide()?`<section class="cw solo${hb}">${sb}${panel(0,cur[0],P)}<aside class="cside">${upNext(P)}</aside></section>`:`<section class="cw narrow">${sb}${panel(0,cur[0],P)}${upNext(P)}</section>`}
+function panel(c,cs,P){const st=MS(),N=P.N,k=cs.k,me=N===2?chefName(c):'Your steps',left=P.steps.some(x=>!x.dn);
+ const sub=k?stepLabel(k):cs.next?'Free for now':left?'Waiting on a timer or the oven':'All done';
+ const head=`<header class="cph"><span class="av">${esc(initial(c))}</span><div class="who"><b>${esc(me)}</b><small>${esc(sub)}</small></div><div class="cpt">${k?`<button class="btn s" data-a="stepsSheet" data-v="${c}" title="All the steps of this dish">${I('list')}<span>Steps</span></button>`:''}<button class="btn s" data-a="pickSheet" data-v="${c}" title="Choose what to work on">${I('swap')}<span>Switch</span></button></div></header>`;
+ const undo=(st.last[c]||[]).length?`<button class="btn l sqb" data-a="undo" data-v="${c}" aria-label="Undo the last step" title="Undo the last step">${I('undo')}</button>`:'';
+ const wrap=(body,k2)=>`<article class="cp ${S.active===c?'act':''}" data-chef="${c}"${k2?` data-k="${k2}"`:''} style="--ch:${chefCol(c)}${k2?`;--c:var(--${k2.split(':')[0]})`:''}">${head}${body}</article>`;
+ const kid=SVG('0 0 100 120',ginger(0,4,1));
+ if(!k){
+  if(cs.next){const x=P.K.get(cs.next),t=P.start[x.key]+P.off;
+   return wrap(`<div class="cpb idle">${kid}<h2>Free for about ${dur(t)}</h2><div class="nx"><span class="lbl2">Next for ${N===2?esc(chefName(c)):'you'}, around ${clk(P,P.start[x.key])}</span><b>${esc(nod(x.s.t))}</b>${tag(x.r)}</div><div class="acts c" style="margin-top:0"><button class="btn p l" data-a="pickR" data-v="${c}|${x.key}">${I('right')} Start it now</button>${undo}</div></div>`)}
+  return wrap(`<div class="cpb idle">${kid}<h2>${left?'Nothing for you right now':'Everything’s done!'}</h2><p class="mute">${left?(N===2?`${esc(chefName(1-c))} has the next steps, or a timer is running. Lend a hand or take a breather.`:'The rest is waiting on a timer. Take a breather.'):'Pour something nice and enjoy it.'}</p><div class="acts c" style="margin-top:0">${left?`<button class="btn l" data-a="pickSheet" data-v="${c}">${I('swap')} Pick something to do</button>`:''}${undo}</div></div>`)}
+ const x=P.K.get(k),r=REC[x.r],s=x.s,tm=s.tm?tByKey(k):null;
+ let note='';
+ if(s.b)note+=`<div class="note tog">${I('heart')} ${P.who[k]===2?'Together: this one takes both of you.':N===2?`Easier with two. Grab ${esc(chefName(1-c))} if they’re free, or go slowly on your own.`:'Easier with a helper, but you can do it alone. Go slowly.'}</div>`;
+ const open=x.deps.map(d=>P.K.get(d)).filter(d=>!d.dn).sort((a,b)=>(P.fin[b.key]||0)-(P.fin[a.key]||0));
+ if(open.length){const b=open[0],bw=P.who[b.key];note+=`<div class="note first">${I('alert')} First: ${esc(lc(nod(b.s.t)))} (${REC[b.r].short})${N===2&&(bw===0||bw===1)&&bw!==c?`, ${esc(chefName(bw))} is on it`:''}.</div>`}
+ else{const w=x.deps.map(d=>P.K.get(d)).filter(d=>d.dn&&d.rem>.5).sort((a,b)=>b.rem-a.rem)[0];if(w)note+=`<div class="note wait">${I('timer')} Ready in about ${dur(w.rem)}, when “${esc(lc(nod(w.s.t)))}” is done.</div>`}
+ const tip=s.tip&&S.level!=='pro'?`<div class="tip"><b>Tip</b>${s.tip}</div>`:'';
+ const pd=r.before.filter((_,j)=>st.prep[r.id+':'+j]).length;
+ const prep=x.i===0&&r.before.length?`<details class="getr"${pd<r.before.length?' open':''}><summary>Get ready first · ${pd} of ${r.before.length}</summary>${r.before.map((_,j)=>prepCk(r,j)).join('')}</details>`:'';
+ const go=`<button class="btn p xl go" data-a="done" data-v="${c}">${I('check')}<span>Done${s.w&&s.tm?`<small>starts the ${dur(s.tm)} timer</small>`:''}</span></button>`;
+ const tb=!s.w&&s.tm?(tm?`<button class="btn g l" data-a="tpp" data-v="${tm.id}" aria-label="${tm.run?'Pause':'Resume'} the timer">${I(tm.run?'pause':'play')} <b data-tl="${tm.id}">${fmtT(tLeft(tm))}</b></button>`:`<button class="btn g l" data-a="stepT" data-v="${k}" aria-label="Start a ${s.tm} minute timer">${I('timer')} ${s.tm}m</button>`):'';
+ const hand=N===2&&P.who[k]!==2?`<button class="btn l" data-a="hand" data-v="${c}" aria-label="Give this step to ${esc(chefName(1-c))}" title="Give this step to ${esc(chefName(1-c))}">${I('swap')}${esc(initial(1-c))}</button>`:'';
+ const q=P.queue[c].filter(y=>y.key!==k).slice(0,2);
+ const then=`<p class="then">${q.length?`Then: ${q.map(y=>`${esc(nod(y.s.t))} (${REC[y.r].short}${P.who[y.key]===2?', together':''})`).join(' · ')}`:'That’s your last planned step.'}</p>`;
+ return wrap(`<div class="cpb">${note}<div class="rk"><span class="mini">${PIC[x.r]}</span><div><b>${r.title}</b><small>Step ${x.i+1} of ${r.steps.length}</small></div></div><h2>${s.t}</h2><p class="sx">${s.x}</p>${stepIngs(r,s)}${tip}${prep}</div><footer class="cpf"><div class="sacts">${undo}${hand}${tb}${go}</div>${then}</footer>`,k)}
+function upNext(P){const rows=P.steps.filter(x=>!x.dn&&!x.auto&&P.start[x.key]!=null).sort((a,b)=>P.start[a.key]-P.start[b.key]).slice(0,6);
+ return `<div class="card upn"><div style="display:flex;justify-content:space-between;align-items:center;gap:.5rem"><p class="lbl" style="margin:0">Coming up</p><button class="btn s" data-a="go" data-v="plan">${I('clock')} Plan</button></div>
+ <p class="meta1" style="margin:.3rem 0 .4rem">${estFact(P)}</p>
+ ${rows.map(x=>{const w=P.who[x.key];return `<div class="ur"><span class="mini">${PIC[x.r]}</span><div><span class="t">${esc(nod(x.s.t))}</span><small>${relP(P,P.start[x.key])} · ${REC[x.r].short}</small></div>${P.N===2?(w===2?`<span class="av" style="--ch:var(--brass)" title="Together">${I('heart')}</span>`:`<span class="av" style="--ch:${chefCol(w)}">${esc(initial(w))}</span>`):''}</div>`}).join('')||'<p class="meta1">Nothing left. Enjoy!</p>'}</div>`}
+
+/* ================= PLAN ================= */
+function vPlan(){const P=curPlan(),M=menu(),st=MS(),N=P.N,ds=P.end>P.serve+5?` Dessert around ${clk(P,P.end)}.`:'';
+ let head;
+ if(!P.started)head=S.target!=null?(P.late>0?`<p class="hl late">${fmt(S.target)} is too soon</p><p>Starting now, dinner lands around <b>${clk(P,P.serve)}</b>. Pick a later time, or skip a dish.</p>`:`<p class="hl">Start by ${fmt(nowM()+P.off)}</p><p>to eat at <b>${fmt(S.target)}</b>, about ${dur(P.serve)} of cooking. Starting earlier is fine.${ds}</p>`):`<p class="hl">Dinner around ${clk(P,P.serve)}</p><p>if you start now, about ${dur(P.serve)} of cooking.${ds}</p>`;
+ else if(P.allDone)head=`<p class="hl">All done</p><p>Every step is finished. Enjoy the meal.</p>`;
+ else if(P.dinnerDone)head=`<p class="hl">Dinner is served</p><p>${P.end>1?`Dessert around ${clk(P,P.end)}.`:'Dessert is ready.'}</p>`;
+ else head=`<p class="hl${P.late>0?' late':''}">Dinner around ${clk(P,P.serve)}</p><p>${S.target!=null?(P.late>0?`About ${dur(P.late)} after ${fmt(S.target)}. No need to rush: the plan adjusts as you go.`:P.early>10?`About ${dur(P.early)} ahead of ${fmt(S.target)}. Take your time.`:`On track for ${fmt(S.target)}.`):'The plan adjusts every time you finish a step.'}${ds}</p>`;
+ const pf=paceF(),pace=(S.pace||[]).length>=3&&Math.abs(pf-1)>=.08?`<p class="meta1">You’re working about ${Math.round(Math.abs(pf-1)*100)}% ${pf>1?'slower':'faster'} than the estimate, so the timings have adjusted to match.</p>`:'';
+ const tgt=`<span class="lbl2">Eat at</span><div class="stp"><div class="seg"><button data-a="target" data-v="asap" aria-pressed="${S.target==null}">When it’s ready</button><button data-a="target" data-v="set" aria-pressed="${S.target!=null}">A set time</button></div>${S.target!=null?`<button class="ib big" data-a="tgtAdj" data-v="-15" aria-label="15 minutes earlier">${I('minus')}</button><b>${fmt(S.target)}</b><button class="ib big" data-a="tgtAdj" data-v="15" aria-label="15 minutes later">${I('plus')}</button>`:''}</div>`;
+ const span=Math.max(30,P.end),pc=t=>f1(Math.max(0,Math.min(100,t/span*100))),base=nowM()+P.off;
+ const lane=(lab,arr)=>`<div class="lane"><span>${lab}</span><div class="track">${arr.join('')}<div class="vl" style="left:${pc(P.serve)}%" title="Dinner"></div><div class="vl now" style="left:0%" title="${P.started?'Now':'Start'}"></div></div></div>`;
+ const blocks=c=>P.steps.filter(x=>!x.dn&&P.start[x.key]!=null&&(P.who[x.key]===c||P.who[x.key]===2)&&P.ad[x.key]>0).map(x=>`<div class="blk" style="left:${pc(P.start[x.key])}%;width:${f1(P.ad[x.key]/span*100)}%;--c:var(--${x.r})" title="${esc(nod(x.s.t))}, ${clk(P,P.start[x.key])}">${P.ad[x.key]/span>.05?REC[x.r].short:''}</div>`);
+ const ovenB=P.oven.map(o=>`<div class="blk" style="left:${pc(o.s)}%;width:${f1((o.e-o.s)/span*100)}%;--c:var(--${o.r})" title="${o.t}°F, ${REC[o.r].short}">${(o.e-o.s)/span>.06?o.t+'°':''}</div>`);
+ const nar=innerWidth<700,stp=nar?(span>300?120:span>120?60:30):(span>360?60:span>150?30:15);let ticks='';
+ for(let t=Math.ceil(base/stp)*stp-base;t<=span+.1;t+=stp){const m=Math.round(base+t),h=Math.floor(((m%1440)+1440)%1440/60),mm=((m%60)+60)%60;ticks+=`<span style="left:${pc(t)}%">${mm?`${h%12||12}:${pad(mm)}`:`${h%12||12} ${h<12?'AM':'PM'}`}</span>`}
+ const lanes=[...[0,1].slice(0,N).map(c=>lane(`<span class="av" style="--ch:${chefCol(c)}">${esc(initial(c))}</span>${N===2?esc(chefName(c)):'You'}`,blocks(c))),lane(`${I('flame')} Oven`,ovenB)].join('');
+ const col=c=>{const rows=P.steps.filter(x=>!x.dn&&!x.auto&&P.start[x.key]!=null&&(P.who[x.key]===c||P.who[x.key]===2)).sort((a,b)=>P.start[a.key]-P.start[b.key]);let dm=false,out='';
+  for(const x of rows){if(!dm&&!P.dinnerDone&&P.start[x.key]>=P.serve-1){out+=`<div class="dmark"><span>Dinner is served</span><b>${clk(P,P.serve)}</b></div>`;dm=true}
+   out+=`<div class="row ${P.who[x.key]===2?'both':''}"><time>${clk(P,P.start[x.key])}<small>${relP(P,P.start[x.key])}</small></time><div><b>${esc(nod(x.s.t))}</b><span class="dt">${tag(x.r)} · ${P.ad[x.key]?dur(P.ad[x.key]):'hands-off'}${x.p?` + ${dur(x.p)} on its own`:''}</span></div></div>`}
+  return `<div class="card col"><h3>${N===2?`<span class="av" style="--ch:${chefCol(c)}">${esc(initial(c))}</span>${esc(chefName(c))}`:'Your steps'}</h3>${out||'<p class="meta1">Nothing left here.</p>'}</div>`};
+ return `<div class="phead"><div><p class="lbl">${M.name}</p><h1>The plan</h1></div><div><span class="lbl2">Cooking today (tap to skip a dish)</span><div class="chips">${M.recipes.map(id=>`<button class="chip ${st.skip[id]?'off':''}" data-a="skipR" data-v="${id}" aria-pressed="${!st.skip[id]}" title="${st.skip[id]?'Add back':'Skip'} ${REC[id].title}">${st.skip[id]?'':I('check')}${REC[id].short}</button>`).join('')}</div></div></div>
+ <div class="sum"><div class="card">${head}${pace}</div><div class="card">${tgt}<p class="meta1" style="margin-top:.8rem">${N===2?'Two cooks':'One cook'} · ${LEVELS[S.level].l} · <button class="lk" data-a="settings">${I('gear')} Change</button></p></div></div>
+ <div class="sh"><h2>Who’s doing what</h2><span class="hand">a guide, not a stopwatch</span></div>
+ <div class="card gantt">${lanes}<div class="ticks">${ticks}</div></div>
+ <div class="cols" style="margin-top:1rem">${[0,1].slice(0,N).map(col).join('')}</div>
+ <details class="card" style="margin-top:1rem"><summary class="lbl" style="cursor:pointer;margin:0">How the plan works</summary><p style="margin-top:.6rem">The plan starts from right now and redraws itself every time anyone taps Done, so running late or early never breaks it. It shares the steps between the cooks, keeps the oven at one temperature at a time (with time to heat up or cool down between dishes), and times the last dishes so they land together. Prep that’s best done fresh is planned as late as it can go. Hands-on times stretch or shrink with the experience you chose, and then with the pace you actually cook at.</p></details>
+ <div class="acts"><button class="btn" data-a="restart">${I('fresh')} <span>Start this dinner over</span></button></div>${foot()}`}
+
+/* ================= RECIPES ================= */
+function vRecipes(){const M=menu(),st=MS();let lid=S.lib[M.id];if(!M.recipes.includes(lid))lid=S.lib[M.id]=M.recipes[0];const r=REC[lid];
+ return `<section class="rlib"><nav class="rrail" aria-label="Recipes">${M.recipes.map(id=>{const x=REC[id];return `<button class="rtab" data-a="lib" data-v="${id}" style="--c:var(--${id})" ${id===lid?'aria-current="true"':''}><span class="mini">${PIC[id]}</span><span><small>${x.course}</small>${x.title}</span></button>`}).join('')}</nav>
+ <article class="rsheet" style="--c:var(--${r.id})"><div class="rtop"><div class="pic">${PIC[r.id]}</div><div><p class="lbl" style="color:var(--c)">${r.course}</p><h2>${r.title}</h2><p class="sub">${r.sub}</p>
+ <dl class="meta"><div><dt>Prep</dt><dd>${r.prep}</dd></div><div><dt>Cook</dt><dd>${r.cook}</dd></div><div><dt>Yield</dt><dd>${r.yield}</dd></div><div><dt>Heat</dt><dd>${r.oven}</dd></div></dl>
+ <div class="acts"><button class="btn p xl" data-a="cookR" data-v="${r.id}">${I('chef')} Cook this now</button><label class="inc"><input class="sr" type="checkbox" data-c="inc" data-v="${r.id}" ${st.skip[r.id]?'':'checked'}><span class="cb">${I('check')}</span>In today’s cook</label></div></div></div>
+ <p class="intro">${r.intro}</p>${r.kit?`<p class="kit">${I('list')} You’ll need: ${r.kit}</p>`:''}
+ <div class="rcols"><div><h3>Before you start</h3>${r.before.map((_,k)=>prepCk(r,k)).join('')}<h3 style="margin-top:1.4rem">Ingredients</h3>${r.groups.map(g=>`<h4>${g[0]}</h4>${g[1].map(i=>ingCk(r.ing[i[0]])).join('')}`).join('')}</div>
+ <div><h3>Method</h3><ol class="meth">${r.steps.map((s,i)=>{const d=!!st.done[r.id+':'+i];return `<li class="${d?'d':''}"><span class="no">${d?I('check'):i+1}</span><div><b>${s.t}</b>${s.x}${s.tm?` <span class="tmn">${I('timer')} ${s.tm} min</span>`:''}${s.b?` <span class="tmn">${I('heart')} two people</span>`:''}</div></li>`}).join('')}</ol></div></div>
+ <aside class="mods"><h3>From the source, and what changed</h3><p>Based on <a href="${r.src}">${r.srcName}</a>. Ingredients marked <span class="mk">adapted</span> are additions or changes for this menu.</p><ul>${r.mods.map(m=>`<li>${m}</li>`).join('')}</ul></aside></article></section>${foot()}`}
+
+/* ================= SHOP ================= */
+function vShop(){const M=menu(),st=MS(),L=SHOP[M.id],all=L.flatMap(c=>c[1]),left=all.filter(i=>!st.shop[i[0]]).length;
+ return `<div class="phead"><div><p class="lbl">${M.name}</p><h1>Shopping list</h1><p class="left">${left?`${left} of ${all.length} still to gather`:'Everything is in the kitchen!'}</p></div>
+ <div class="acts"><button class="btn p" data-a="copy">${I('copy')} Copy list</button><button class="btn" data-a="left">${I(st.left?'eye':'eyeoff')} ${st.left?'Show everything':'Hide gathered'}</button><button class="btn" data-a="shopReset">${I('reset')} Uncheck all</button></div></div>
+ <p class="meta1" style="margin-bottom:1rem">Duplicates are combined and totaled, and each line notes where it’s used.</p>
+ <div class="pgrid">${L.map(([cat,items])=>{const vis=items.filter(i=>!st.left||!st.shop[i[0]]);if(!vis.length)return '';return `<div class="card pcat"><div class="ph">${SVG('0 0 64 64',IC64[CATI[cat]]||'')}<h2>${cat}</h2><small>${items.filter(i=>!st.shop[i[0]]).length} left</small></div>${vis.map(i=>ckRow('shop',i[0],st.shop[i[0]],`${i[1]}${i[2]?` <span class="pq">${i[2]}</span>`:''}<span class="pw">${i[3]}</span>`)).join('')}</div>`}).join('')}</div>${foot()}`}
+const shopText=()=>{const M=menu(),st=MS();return `${M.name}: shopping list\n`+SHOP[M.id].map(([c,it])=>`\n${c}\n`+it.map(i=>`${st.shop[i[0]]?'[x]':'[ ]'} ${i[1]}${i[2]?': '+i[2]:''} (${i[3]})`).join('\n')).join('\n')};
+
+/* ================= SHEETS ================= */
+const sheet=h=>{$('#sheetIn').innerHTML=h;$('#sheet').hidden=false};
+const closeSheet=()=>{$('#sheet').hidden=true};
+const shd=t=>`<div class="shd"><h2>${t}</h2><button class="ib big" data-a="close" aria-label="Close">${I('x')}</button></div>`;
+function settingsSheet(){sheet(`${shd('Settings')}
+ <div class="sq"><span class="lbl2">Who’s cooking?</span><div class="seg big">${[[1,'Just me'],[2,'Two of us']].map(([v,l])=>`<button data-a="setChefs" data-v="${v}" aria-pressed="${S.chefs===v}">${l}</button>`).join('')}</div></div>
+ ${S.chefs===2?`<div class="sq two"><label class="field">First cook<input id="n0" maxlength="16" placeholder="Chef A" value="${esc(S.names[0]||'')}"></label><label class="field">Second cook<input id="n1" maxlength="16" placeholder="Chef B" value="${esc(S.names[1]||'')}"></label></div>`:`<div class="sq"><label class="field">Your name (optional)<input id="n0" maxlength="16" placeholder="Chef A" value="${esc(S.names[0]||'')}"></label></div>`}
+ <div class="sq"><span class="lbl2">Experience</span><div class="seg big">${Object.entries(LEVELS).map(([k,o])=>`<button data-a="setLevel" data-v="${k}" aria-pressed="${S.level===k}">${o.l}</button>`).join('')}</div><p class="meta1" style="margin-top:.4rem">${LEVELS[S.level].d}</p></div>
+ <div class="sq"><span class="lbl2">Dinner</span>${MENUS.map(m=>`<button class="opt ${m.id===S.menu?'on':''}" data-a="setMenu" data-v="${m.id}"><span class="mini">${PIC[m.pic]}</span><span><b>${m.name}</b><small>${m.serves}</small></span>${m.id===S.menu?I('check'):''}</button>`).join('')}</div>
+ <div class="acts"><button class="btn" data-a="sound">${I('vol')} Test sound</button><button class="btn" data-a="fs">${I('full')} Full screen</button><button class="btn" data-a="restart">${I('fresh')} <span>Start this dinner over</span></button></div>
+ <div class="acts"><button class="btn p xl" data-a="saveNames">${I('check')} Done</button></div>`)}
+function menuSheet(){sheet(`${shd('Choose a dinner')}${MENUS.map(m=>`<button class="opt ${m.id===S.menu?'on':''}" data-a="setMenu" data-v="${m.id}"><span class="mini">${PIC[m.pic]}</span><span><b>${m.name}</b><small>${m.sub}</small></span>${m.id===S.menu?I('check'):''}</button>`).join('')}`)}
+let SHC=0,SHR=null;
+function pickSheet(c){SHC=c;const P=plan(),st=MS(),M=menu(),cur=st.pick[c];
+ const items=M.recipes.filter(id=>!st.skip[id]).map(id=>{const r=REC[id],i=r.steps.findIndex((_,j)=>!st.done[id+':'+j]&&!(P.K.get(id+':'+j)||{}).auto);
+  if(i<0)return `<div class="opt"><span class="mini">${PIC[id]}</span><span><b>${r.title}</b><small>${r.steps.every((_,j)=>st.done[id+':'+j])?'All done':'Waiting on a timer'}</small></span>${I('check')}</div>`;
+  const k=id+':'+i,x=P.K.get(k),blk=x&&x.deps.some(d=>!P.K.get(d).dn),oth=P.N===2&&st.pick[1-c]===k&&!x.s.b;
+  return `<button class="opt${k===cur?' on':''}" data-a="pickR" data-v="${c}|${k}"><span class="mini">${PIC[id]}</span><span><b>${r.title}</b><small>Next: ${esc(nod(r.steps[i].t))}${oth?` (${esc(chefName(1-c))} is on it)`:blk?' (after an earlier step)':''}</small></span>${I('right')}</button>`}).join('');
+ sheet(`${shd(P.N===2?`What should ${esc(chefName(c))} do?`:'Work on something else')}<button class="opt" data-a="pickR" data-v="${c}|"><span class="mini" style="display:grid;place-items:center">${I('clock')}</span><span><b>Follow the plan</b><small>Let the app choose the next step</small></span>${I('right')}</button>${items}`)}
+function stepsSheet(c,rid){SHC=c;const st=MS(),k=st.pick[c];rid=rid||(k?k.split(':')[0]:SHR);if(!rid||!REC[rid])return;SHR=rid;const r=REC[rid];
+ sheet(`${shd(r.title)}<p class="meta1" style="margin:-.2rem 0 .8rem">Tick off anything that’s already done, or jump to any step.</p>${r.steps.map((s,i)=>{const kk=rid+':'+i,d=!!st.done[kk];return `<div class="opt ${kk===k?'on':''}"><label style="display:inline-grid;cursor:pointer"><input class="sr" type="checkbox" data-c="step" data-v="${kk}" ${d?'checked':''} aria-label="Done: ${esc(s.t)}"><span class="cb">${I('check')}</span></label><span><b>${i+1}. ${s.t}</b><small>${s.ings.length?esc(s.ings.map(id=>r.ing[id].q+' '+r.ing[id].n).join(', ')):s.tm?dur(s.tm):''}</small></span>${d||kk===k?'':`<button class="btn s" data-a="pickR" data-v="${c}|${kk}">Do now</button>`}</div>`}).join('')}`)}
+function tnewSheet(){const names=['Kitchen timer','Oven','Stovetop','Resting','Coffee'];
+ sheet(`${shd('New timer')}<span class="lbl2">Name</span><div class="chips" style="margin-bottom:1rem">${names.map(n=>`<button class="chip ${NT.name===n?'on':''}" data-a="ntName" data-v="${n}">${n}</button>`).join('')}</div>
+ <span class="lbl2">Minutes</span><div class="mins"><button class="ib big" data-a="ntAdd" data-v="-5" aria-label="5 minutes less">−5</button><button class="ib big" data-a="ntAdd" data-v="-1" aria-label="1 minute less">−1</button><b>${NT.min}</b><button class="ib big" data-a="ntAdd" data-v="1" aria-label="1 minute more">+1</button><button class="ib big" data-a="ntAdd" data-v="5" aria-label="5 minutes more">+5</button></div>
+ <div class="chips" style="margin-bottom:1rem">${[1,3,5,10,15,20,30,45,60].map(m=>`<button class="chip ${NT.min===m?'on':''}" data-a="ntMin" data-v="${m}">${m} min</button>`).join('')}</div>
+ <div class="acts"><button class="btn p xl" data-a="ntGo">${I('play')} Start ${NT.min}-minute timer</button></div>`)}
+
+/* ================= RENDER ================= */
+function render(){PL=null;document.body.dataset.view=view;$('#mname').textContent=menu().name;
+ const sc={};document.querySelectorAll('.cp[data-k]').forEach(p=>{const b=p.querySelector('.cpb');if(b)sc[p.dataset.chef+'|'+p.dataset.k]=b.scrollTop});
+ $('#app').innerHTML={home:vHome,cook:vCook,plan:vPlan,recipes:vRecipes,shop:vShop}[view]();
+ document.querySelectorAll('.cp[data-k]').forEach(p=>{const v=sc[p.dataset.chef+'|'+p.dataset.k],b=p.querySelector('.cpb');if(v&&b)b.scrollTop=v});
+ document.querySelectorAll('.tab').forEach(a=>a.dataset.v===view?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))}
+function go(v){view=VIEWS.includes(v)?v:'home';S.view=view;save();closeSheet();render();window.scrollTo(0,0);wake()}
+window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(VIEWS.includes(h)&&h!==view)go(h)});
+$('#sheet').addEventListener('click',e=>{if(e.target.id==='sheet')closeSheet()});
+function finishStep(c){const P=plan(),k=curStep(c,P).k;if(!k)return;const x=P.K.get(k),s=x.s,st=MS(),now=Date.now();
+ st.done[k]=now;st.last[c]=(st.last[c]||[]).concat(k).slice(-25);st.pick=st.pick.map(p=>p===k?null:p);
+ if(s.w&&s.tm){st.wait[k]=now+s.tm*60000;startTimer(k,stepName(k),s.tm,s.m,s.c!=null?[x.r,s.c]:null,true)}
+ else{const t=tByKey(k);if(t)S.timers=S.timers.filter(y=>y!==t)}
+ const at=st.at[k];if(at&&s.a>=4&&!s.b){const q=(now-at)/60000/(s.a*LEVELS[S.level].f);if(q>=.5&&q<=2.2)S.pace=(S.pace||[]).concat(+q.toFixed(3)).slice(-12)}
+ S.active=c;save();strip();render();toast(`Done: ${nod(s.t)}`,c)}
+function undoStep(c){const st=MS(),k=(st.last[c]||[]).pop();if(!k)return;delete st.done[k];delete st.wait[k];const t=tByKey(k);if(t)S.timers=S.timers.filter(y=>y!==t);
+ st.pick=st.pick.map((p,i)=>i===c?k:p===k?null:p);st.by[k]=c;st.at[k]=Date.now();S.active=c;save();strip();render();toast(`Back to: ${nod(REC[k.split(':')[0]].steps[+k.split(':')[1]].t)}`)}
+const resetRel=()=>MENUS.forEach(m=>{msFor(m.id).rel={}});
+function freshStart(){const st=MS();Object.assign(st,{done:{},wait:{},by:{},at:{},rel:{},pick:[null,null],last:[[],[]],ing:{},prep:{},keep:0});const ids=menu().recipes;S.timers=S.timers.filter(t=>!(t.key&&ids.includes(t.key.split(':')[0])));save();closeSheet();strip();alarm();render();toast('A fresh start. Shopping checks were kept.')}
+const A={
+ go(v){go(v)},
+ settings(){settingsSheet()},menuSheet(){menuSheet()},
+ setChefs(v){S.chefs=+v;if(S.active>=S.chefs)S.active=0;resetRel();save();if(!$('#sheet').hidden)settingsSheet();render()},
+ setLevel(v){S.level=v;resetRel();save();if(!$('#sheet').hidden)settingsSheet();render()},
+ setupDone(){S.setup=true;save();go('cook')},
+ saveNames(){const a=$('#n0'),b=$('#n1');if(a)S.names[0]=a.value.trim().slice(0,16);if(b)S.names[1]=b.value.trim().slice(0,16);save();closeSheet();render()},
+ setMenu(v){if(!MENU[v])return;S.menu=v;save();closeSheet();render();toast(`${MENU[v].name} is on`)},
+ openR(v){S.lib[S.menu]=v;go('recipes')},
+ lib(v){S.lib[S.menu]=v;save();render();window.scrollTo(0,0)},
+ cookR(v){const st=MS();if(st.skip[v])delete st.skip[v];const P=plan(),i=REC[v].steps.findIndex((_,j)=>!st.done[v+':'+j]&&!(P.K.get(v+':'+j)||{}).auto);if(i>=0)A.pickR(S.active+'|'+v+':'+i);else go('cook')},
+ chef(v){S.active=+v;save();render()},
+ done(v){finishStep(+v)},
+ undo(v){undoStep(+v)},
+ hand(v){const c=+v,P=plan(),k=curStep(c,P).k;if(!k)return;const st=MS(),o=1-c;st.by[k]=o;st.pick[c]=null;delete st.at[k];S.active=c;save();render();toast(`Handed to ${chefName(o)}: ${nod(P.K.get(k).s.t)}`)},
+ stepsSheet(v){stepsSheet(+v)},pickSheet(v){pickSheet(+v)},
+ pickR(v){const [cs,k]=v.split('|'),c=+cs,st=MS();
+  if(k){const s=REC[k.split(':')[0]].steps[+k.split(':')[1]];st.pick=st.pick.map((p,i)=>i===c?k:(p===k&&!s.b?null:p));if(!s.b)st.by[k]=c;st.at[k]=Date.now()}
+  else{const o=st.pick[c];if(o)delete st.by[o];st.pick[c]=null}
+  S.active=c;save();closeSheet();if(view!=='cook')go('cook');else render()},
+ fresh(){freshStart()},
+ keep(){MS().keep=Date.now();save();render()},
+ stepT(v){stepTimer(v)},
+ close:closeSheet,
+ tnew(){NT={name:'Kitchen timer',min:10};tnewSheet()},
+ ntName(v){NT.name=v;tnewSheet()},ntMin(v){NT.min=+v;tnewSheet()},ntAdd(v){NT.min=Math.max(1,Math.min(600,NT.min+(+v)));tnewSheet()},
+ ntGo(){closeSheet();startTimer('c'+Date.now(),NT.name,NT.min,'')},
+ tpp(v){const t=S.timers.find(x=>x.id===v);if(!t)return;if(t.run){t.left=tLeft(t);t.run=false;t.end=null}else{t.end=Date.now()+t.left*1000;t.run=true}save();strip();render()},
+ trs(v){const t=S.timers.find(x=>x.id===v);if(!t)return;Object.assign(t,{left:t.total,run:false,done:false,ack:false,end:null});save();strip();render()},
+ tdl(v){S.timers=S.timers.filter(x=>x.id!==v);save();strip();render()},
+ ack(v){S.timers=S.timers.filter(x=>x.id!==v);save();strip();alarm();render()},
+ ackGo(v){const t=S.timers.find(x=>x.id===v);S.timers=S.timers.filter(x=>x.id!==v);if(t&&t.key&&t.key.includes(':')){const r=t.key.split(':')[0],m=menuOf(r);if(m&&m.id!==S.menu)S.menu=m.id;const P=plan(),nx=P.steps.filter(x=>x.r===r&&!x.dn&&!x.auto&&P.start[x.key]!=null).sort((a,b)=>P.start[a.key]-P.start[b.key])[0];if(nx){const w=P.who[nx.key];if(w===0||w===1)S.active=w}}save();strip();alarm();go('cook')},
+ snooze(v){const t=S.timers.find(x=>x.id===v);if(t)Object.assign(t,{total:300,left:300,end:Date.now()+300000,run:true,done:false,ack:false,chain:null});save();strip();alarm();render()},
+ skipR(v){const st=MS();st.skip[v]?delete st.skip[v]:st.skip[v]=1;st.rel={};save();render()},
+ target(v){if(v==='asap')S.target=null;else if(S.target==null){const P=plan();S.target=Math.round((nowM()+P.serve+30)/15)*15%1440}save();render()},
+ tgtAdj(v){S.target=((S.target+(+v))%1440+1440)%1440;save();render()},
+ restart(v,b){if(Date.now()-resetArm>4000){resetArm=Date.now();const sp=b.querySelector('span');if(sp)sp.textContent='Tap again to clear this dinner’s progress';return}freshStart()},
+ copy(){const txt=shopText(),fb=()=>sheet(`${shd('Copy your list')}<textarea readonly style="width:100%;height:50vh;font:.9rem var(--ui);padding:.8rem;background:var(--bg);color:var(--ink);border:1px solid var(--stone);border-radius:1rem">${esc(txt)}</textarea>`);
+  try{navigator.clipboard.writeText(txt).then(()=>toast('Shopping list copied.'),fb)}catch(e){fb()}},
+ left(){const st=MS();st.left=!st.left;save();render()},
+ shopReset(){MS().shop={};save();render()},
+ sound(){unlock();setTimeout(chime,60)},
+ fs(){const d=document,el=d.documentElement,fail=()=>toast('Full screen isn’t allowed in this view. Use your browser’s own full screen option.');
+  try{if(d.fullscreenElement||d.webkitFullscreenElement){(d.exitFullscreen||d.webkitExitFullscreen).call(d)}else{const rq=el.requestFullscreen||el.webkitRequestFullscreen;if(!rq)return fail();const pr=rq.call(el);if(pr&&pr.catch)pr.catch(fail)}}catch(e){fail()}}
+};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b||b.disabled)return;const a=b.dataset.a;if(!A[a])return;e.preventDefault();A[a](b.dataset.v,b)});
+document.addEventListener('click',e=>{if(view!=='cook')return;const p=e.target.closest('.cp');if(p&&!e.target.closest('[data-a]')){const c=+p.dataset.chef;if(S.active!==c){S.active=c;save();document.querySelectorAll('.cp').forEach(x=>x.classList.toggle('act',+x.dataset.chef===c))}}});
+document.addEventListener('change',e=>{const el=e.target,c=el.dataset.c,v=el.dataset.v;if(!c)return;const st=MS();
+ if(c==='ing'||c==='prep'){const store=st[c];el.checked?store[v]=1:delete store[v];document.querySelectorAll(`input[data-c=${c}][data-v="${v}"]`).forEach(x=>{x.checked=el.checked;x.closest('.ck').classList.toggle('on',el.checked)});save();
+  if(c==='prep'){const d=el.closest('details');if(d){const r=REC[v.split(':')[0]],n=r.before.filter((_,j)=>st.prep[r.id+':'+j]).length,sm=d.querySelector('summary');if(sm)sm.textContent=`Get ready first · ${n} of ${r.before.length}`}}return}
+ if(c==='shop'){el.checked?st.shop[v]=1:delete st.shop[v];save();render();return}
+ if(c==='inc'){el.checked?delete st.skip[v]:st.skip[v]=1;st.rel={};save();render();return}
+ if(c==='step'){if(el.checked){st.done[v]=Date.now();st.pick=st.pick.map(p=>p===v?null:p)}else{delete st.done[v];delete st.wait[v]}save();render();if(!$('#sheet').hidden)stepsSheet(SHC,SHR)}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeSheet();return}if(e.target.matches&&e.target.matches('input,textarea'))return;if(view!=='cook'||!$('#sheet').hidden||!$('#alarm').hidden)return;
+ if(e.key==='ArrowRight'||e.key===' '&&!e.target.closest('button')){e.preventDefault();finishStep(S.active)}else if(e.key==='ArrowLeft')undoStep(S.active);else if(e.key==='1'||e.key==='2'){if(S.chefs===2){S.active=+e.key-1;save();render()}}});
+/* on a phone or tablet with two cooks, swipe sideways on the step to switch cooks */
+let sw=null;
+document.addEventListener('touchstart',e=>{const p=e.target.closest&&e.target.closest('.cw.narrow .cp');sw=p&&e.touches.length===1&&S.chefs===2?{x:e.touches[0].clientX,y:e.touches[0].clientY,t:Date.now()}:null},{passive:true});
+document.addEventListener('touchend',e=>{if(!sw)return;const t=e.changedTouches[0],dx=t.clientX-sw.x,dy=t.clientY-sw.y,dt=Date.now()-sw.t;sw=null;if(view==='cook'&&Math.abs(dx)>70&&Math.abs(dy)<Math.abs(dx)*.5&&dt<800){S.active=S.active?0:1;save();render();window.scrollTo(0,0)}},{passive:true});
+document.addEventListener('fullscreenchange',()=>{const b=$('#fsb'),on=!!document.fullscreenElement;b.setAttribute('aria-label',on?'Exit full screen':'Full screen');b.title=on?'Exit full screen':'Full screen'});
+let rz=null,lastW=innerWidth>=1000&&innerWidth>=innerHeight*1.05;window.addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(()=>{const w=isWide();if(view==='cook'&&$('#sheet').hidden&&w!==lastW)render();lastW=w},250)});
+
+/* ================= CLOCK + TICK ================= */
+function clock(){const d=new Date(),h=d.getHours();$('#clk').innerHTML=`${h%12||12}:${pad(d.getMinutes())}<small>${h<12?'AM':'PM'}</small>`}
+setInterval(()=>{let ch=false;
+ for(const t of [...S.timers]){if(t.run&&!t.done&&Date.now()>=t.end){Object.assign(t,{run:false,left:0,done:true,ack:false,end:null,fin:Date.now()});ch=true;
+  if(t.chain){const [r,i]=t.chain,k=r+':'+i,s=REC[r]&&REC[r].steps[i],m=menuOf(r);if(s&&m){const st=msFor(m.id);if(!st.done[k]){st.done[k]=Date.now();st.pick=st.pick.map(p=>p===k?null:p);if(s.tm)st.wait[k]=Date.now()+s.tm*60000}if(!tByKey(k)&&s.tm)addTimer(k,stepName(k),s.tm,s.m,s.c!=null?[r,s.c]:null)}}}}
+ if(ch){save();strip();render();alarm()}
+ document.querySelectorAll('[data-tl]').forEach(el=>{const t=S.timers.find(x=>x.id===el.dataset.tl);if(t&&!t.done)el.textContent=fmtT(tLeft(t))});
+ document.querySelectorAll('[data-tp]').forEach(el=>{const t=S.timers.find(x=>x.id===el.dataset.tp);if(t&&t.total&&!t.done)el.style.width=tPc(t)+'%'})},500);
+let lastMin=Math.floor(nowM());setInterval(()=>{clock();const m=Math.floor(nowM());if(m!==lastMin){lastMin=m;if((view==='cook'||view==='plan'||view==='home')&&$('#sheet').hidden&&$('#alarm').hidden&&!(document.activeElement&&document.activeElement.matches&&document.activeElement.matches('input')))render()}},5000);
+
+/* ================= START ================= */
+const hdr=$('#top'),setHH=()=>document.documentElement.style.setProperty('--hh',hdr.offsetHeight+'px');
+try{new ResizeObserver(setHH).observe(hdr)}catch(e){window.addEventListener('resize',setHH)}
+$('#fsb').innerHTML=I('full');$('#tnb').innerHTML=I('timer');$('#gear').innerHTML=I('gear');
+{const n=Date.now();S.timers=S.timers.filter(t=>!(t.run&&t.end&&n-t.end>30*60000)&&!(t.done&&n-(t.fin||0)>30*60000))}
+clock();sndUI();strip();{const h=location.hash.slice(1);go(VIEWS.includes(h)?h:(S.setup?(S.view||'home'):'home'))}setHH();alarm();
+}
+</script>
+</body>
+</html>
