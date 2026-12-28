@@ -23,6 +23,15 @@ p{margin:0 0 .7rem}a{color:var(--green)}button,input{font:inherit;color:inherit}
 :focus-visible{outline:.18rem solid var(--gold);outline-offset:.15rem}
 .i{width:1.15em;height:1.15em;flex:none;vertical-align:-.2em}.sr{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}.mute{color:var(--mute)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Dinner ideas use the existing card palette and type. */
+.idea-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,25rem),1fr));gap:1rem}
+.idea-card{border-top:.2rem solid var(--brass);align-self:start}
+.idea-card h3{font-size:1.45rem;margin-bottom:.45rem}
+.idea-card details{margin:.75rem 0;border-top:1px solid var(--stone);border-bottom:1px solid var(--stone)}
+.idea-card summary{cursor:pointer;font-weight:800;color:var(--green);padding:.65rem 0}
+.idea-method{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:.8rem}
+.idea-method h4{font-size:1.05rem}.idea-method ul,.idea-method ol{padding-left:1.4rem;margin:.4rem 0 .8rem}.idea-method li{margin-bottom:.25rem}
+.idea-source{font-weight:700;font-size:.9rem;text-underline-offset:.15em;overflow-wrap:anywhere}
 </style>
 </head>
 <body>
@@ -968,6 +977,45 @@ const lastAct=st=>Math.max(0,...Object.values(st.done).filter(v=>typeof v==='num
 const isStale=st=>{const l=lastAct(st);return l>0&&Date.now()-l>12*3600e3&&!((st.keep||0)>l)};
 const staleCard=()=>{const st=MS();if(!isStale(st))return '';const d=new Date(lastAct(st));return `<div class="banner">${I('fresh')}<span>Welcome back. This dinner has progress saved from ${d.toLocaleDateString(undefined,{weekday:'long',month:'short',day:'numeric'})}.</span><button class="btn p s" data-a="fresh">Start fresh</button><button class="btn s" data-a="keep">Keep going</button></div>`};
 const estFact=P=>P.allDone?'All done. Enjoy!':P.dinnerDone?`Dinner is served${P.end>1?`, dessert around <b>${clk(P,P.end)}</b>`:''}`:P.started?`Dinner around <b>${clk(P,P.serve)}</b>`:S.target!=null&&!P.late?`Start by <b>${fmt(nowM()+P.off)}</b> to eat at ${fmt(S.target)}`:`About <b>${dur(P.serve)}</b> to dinner`;
+/* ================= DINNER IDEAS ================= */
+const DINNER_IDEAS=[
+ {
+  "id": "smoky-tortilla-soup",
+  "title": "Smoky tortilla soup",
+  "season": "Winter",
+  "summary": "A warming black-bean and fire-roasted tomato soup with crisp tortillas, avocado and an optional skillet-cooked chicken topping.",
+  "prep": "10 min",
+  "cook": "20 min",
+  "serves": 2,
+  "src": "https://www.budgetbytes.com/slow-cooker-chicken-tortilla-soup/",
+  "srcName": "Budget Bytes · Slow Cooker Chicken Tortilla Soup",
+  "ingredients": [
+   "½ small onion and ½ bell pepper, diced",
+   "1 Tbsp olive oil, plus 1 tsp for the tortilla strips",
+   "1 tsp mild chili powder; ½ tsp each cumin and smoked paprika",
+   "1 can (15 oz) black beans, drained and rinsed",
+   "1 can (14.5 oz) fire-roasted diced tomatoes, with juices",
+   "1½ cups low-sodium vegetable broth",
+   "½ cup frozen corn",
+   "2 corn tortillas, cut into strips (or tortilla chips)",
+   "Optional: 6 oz diced chicken breast per chicken serving; ½ avocado, sliced; fresh cilantro",
+   "Salt and pepper, to taste"
+  ],
+  "steps": [
+   "Cook the onion and pepper in 1 Tbsp oil over medium heat until tender, about 5 minutes. Stir in the spices for 30 seconds.",
+   "Add the beans, tomatoes, broth and corn; simmer gently for 15 minutes. Taste and season. Add a splash of water if the soup is thicker than you like.",
+   "While the soup cooks, lightly oil the tortilla strips and toast them in a skillet, turning until crisp. If adding chicken, cook the diced pieces in a separate skillet with a little olive oil until their centers reach 165°F (74°C).",
+   "Divide the soup between two bowls. Add chicken to one or both, as desired. Finish with the crisp tortillas and optional avocado and cilantro."
+  ],
+  "mods": "Stovetop adaptation for two: beans and vegetables form the base, chicken is cooked separately, and the soup stays broth-based without sour cream."
+ }
+];
+function dinnerIdeas(){
+ const open=new Set(Array.from(document.querySelectorAll('#dinner-ideas details[open]'),d=>d.dataset.idea));
+ const season=['Winter','Winter','Spring','Spring','Spring','Summer','Summer','Summer','Autumn','Autumn','Autumn','Winter'][new Date().getMonth()];
+ return `<section id="dinner-ideas" aria-labelledby="dinner-ideas-heading"><div class="sh"><h2 id="dinner-ideas-heading">Dinner Ideas</h2><span class="hand">${season} suppers for two</span></div><div class="idea-grid">${DINNER_IDEAS.slice().reverse().map(r=>{let url;try{url=new URL(r.src)}catch{}return `<article class="card idea-card" id="idea-${esc(r.id)}"><p class="lbl">${esc(r.season)} · ${esc(r.prep)} prep · ${esc(r.cook)} cook · Serves ${esc(r.serves)}</p><h3>${esc(r.title)}</h3><p>${esc(r.summary)}</p><details data-idea="${esc(r.id)}"${open.has(r.id)?' open':''}><summary>Ingredients &amp; method</summary><div class="idea-method"><div><h4>Ingredients</h4><ul>${r.ingredients.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div><div><h4>Method</h4><ol>${r.steps.map(x=>`<li>${esc(x)}</li>`).join('')}</ol></div></div><p class="meta1">${esc(r.mods)}</p></details>${url?.protocol==='https:'?`<a class="idea-source" href="${esc(url.href)}" target="_blank" rel="noopener noreferrer">${esc(r.srcName)} ↗</a>`:''}</article>`}).join('')}</div></section>`
+}
+
 function vHome(){const M=menu(),st=MS(),P=curPlan();
  const setup=S.setup?'':`<section class="card setup"><p class="lbl">Welcome in</p><h2>Two quick questions, then let’s cook</h2>
  <div class="q"><span class="lbl2">Who’s cooking?</span><div class="seg big">${[[1,'Just me','one cook'],[2,'Two of us','the app shares out the steps']].map(([v,l,s])=>`<button data-a="setChefs" data-v="${v}" aria-pressed="${S.chefs===v}">${l}<small>${s}</small></button>`).join('')}</div></div>
@@ -980,7 +1028,7 @@ function vHome(){const M=menu(),st=MS(),P=curPlan();
  <div class="sh"><h2>Pick your dinner</h2><span class="hand">from a weeknight feast to a holiday showpiece</span></div>
  <div class="menus">${MENUS.map(m=>{const s2=msFor(m.id),n=m.recipes.reduce((a,r)=>a+doneCount(s2,r),0);return `<button class="mcard" data-a="setMenu" data-v="${m.id}" ${m.id===S.menu?'aria-current="true"':''}><span class="pic">${PIC[m.pic]}</span><span><span class="badge">${m.id===S.menu?'Cooking now':n?'In progress':m.serves}</span><span class="t3">${m.name}</span><span class="sub">${m.sub}</span><span class="sub" style="margin-top:.3rem;font-weight:800">${m.day}</span></span></button>`}).join('')}</div>
  <div class="sh"><h2>On the menu</h2><span class="hand">untick anything you’re skipping</span></div>
- <div class="recs">${M.recipes.map(id=>{const r=REC[id],n=doneCount(st,id),off=!!st.skip[id];return `<div class="rcard" style="--c:var(--${id})"><button data-a="openR" data-v="${id}" aria-label="Open ${r.title}"><span class="pic">${PIC[id]}</span></button><div class="bd"><span class="course">${r.course}</span><span class="t3">${r.title}</span><span class="meta1">${n?n+' of '+r.steps.length+' steps done':r.prep+' prep · '+r.cook}</span><span class="bar2"><i style="width:${Math.round(n/r.steps.length*100)}%"></i></span><label class="inc"><input class="sr" type="checkbox" data-c="inc" data-v="${id}" ${off?'':'checked'}><span class="cb">${I('check')}</span>In today’s cook</label></div></div>`}).join('')}</div>${foot()}`}
+ <div class="recs">${M.recipes.map(id=>{const r=REC[id],n=doneCount(st,id),off=!!st.skip[id];return `<div class="rcard" style="--c:var(--${id})"><button data-a="openR" data-v="${id}" aria-label="Open ${r.title}"><span class="pic">${PIC[id]}</span></button><div class="bd"><span class="course">${r.course}</span><span class="t3">${r.title}</span><span class="meta1">${n?n+' of '+r.steps.length+' steps done':r.prep+' prep · '+r.cook}</span><span class="bar2"><i style="width:${Math.round(n/r.steps.length*100)}%"></i></span><label class="inc"><input class="sr" type="checkbox" data-c="inc" data-v="${id}" ${off?'':'checked'}><span class="cb">${I('check')}</span>In today’s cook</label></div></div>`}).join('')}</div>${dinnerIdeas()}${foot()}`}
 
 /* ================= COOK ================= */
 function isWide(){return innerWidth>=1000&&innerWidth>=innerHeight*1.05}
