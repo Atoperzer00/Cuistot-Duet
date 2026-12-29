@@ -1054,7 +1054,7 @@ function vHome(){const M=menu(),st=MS(),P=curPlan();
  return `${sb?`<div style="margin-bottom:1rem">${sb}</div>`:''}${setup}<section class="hero"><div class="snow">${FLAKES}</div><div class="htx"><p class="hi">${greet()} ${I('heart')}</p><h1>${M.name}</h1><p class="tg">${M.sub}</p>
  <div class="facts"><span class="fact">${I('clock')} ${estFact(P)}</span><span class="fact">${I('users')} <b>${S.chefs===2?'Two cooks':'One cook'}</b></span><span class="fact">${I('chef')} ${LEVELS[S.level].l}</span></div>
  <div class="acts"><button class="btn g xl" data-a="go" data-v="cook">${I('chef')} ${P.started?'Keep cooking':'Start cooking'}</button><button class="btn ghost xl" data-a="go" data-v="plan">${I('clock')} See the plan</button></div></div><div class="pic">${HERO[M.id]}</div></section>
- <div class="card" style="padding:1rem;margin:1rem 0"><p class="lbl">Holiday shopping · serves 6</p><h2>Christmas dinner</h2><p class="meta1">Apple-Gruyère tart, braised beef, Yukon Gold mash, green beans, apple crisp, muffins and festive drinks.</p><div class="acts"><button class="btn p" data-a="go" data-v="shop">Open Christmas shopping list</button></div></div>
+ <div class="card" style="padding:1rem;margin:1rem 0"><p class="lbl">Holiday shopping · serves 6</p><h2>Christmas dinner</h2><p class="meta1">Mushroom-Gruyère palmiers, braised beef, Yukon Gold mash, green beans, apple crisp, muffins and festive drinks.</p><div class="acts"><button class="btn p" data-a="go" data-v="shop">Open Christmas shopping list</button></div></div>
  <div class="sh"><h2>Pick your dinner</h2><span class="hand">from a weeknight feast to a holiday showpiece</span></div>
  <div class="menus">${MENUS.map(m=>{const s2=msFor(m.id),n=m.recipes.reduce((a,r)=>a+doneCount(s2,r),0);return `<button class="mcard" data-a="setMenu" data-v="${m.id}" ${m.id===S.menu?'aria-current="true"':''}><span class="pic">${PIC[m.pic]}</span><span><span class="badge">${m.id===S.menu?'Cooking now':n?'In progress':m.serves}</span><span class="t3">${m.name}</span><span class="sub">${m.sub}</span><span class="sub" style="margin-top:.3rem;font-weight:800">${m.day}</span></span></button>`}).join('')}</div>
  <div class="sh"><h2>On the menu</h2><span class="hand">untick anything you’re skipping</span></div>
@@ -1174,8 +1174,20 @@ const CHRISTMAS_SHOP=[
    [
     "c-onion",
     "Yellow onions",
-    "5 medium",
-    "3 for beef, 2 for tart"
+    "3 medium",
+    "Braise"
+   ],
+   [
+    "c-mushrooms",
+    "Wild or mixed mushrooms",
+    "8–10 oz",
+    "Palmiers"
+   ],
+   [
+    "c-shallot",
+    "Shallot",
+    "1",
+    "Palmiers"
    ],
    [
     "c-celery",
@@ -1192,8 +1204,8 @@ const CHRISTMAS_SHOP=[
    [
     "c-apples",
     "Granny Smith and Honeycrisp apples",
-    "4 lb total",
-    "3 lb crisp, 1 lb tart"
+    "3 lb total",
+    "Apple crisp"
    ],
    [
     "c-oranges",
@@ -1216,7 +1228,7 @@ const CHRISTMAS_SHOP=[
     "c-thyme",
     "Thyme",
     "1 bunch",
-    "Braise, tart"
+    "Braise, palmiers"
    ],
    [
     "c-rosemary",
@@ -1245,7 +1257,7 @@ const CHRISTMAS_SHOP=[
     "c-butter",
     "Unsalted butter",
     "1 lb",
-    "Tart, mash, beans, crisp, streusel"
+    "Palmiers, mash, beans, crisp, streusel"
    ],
    [
     "c-milk",
@@ -1256,14 +1268,14 @@ const CHRISTMAS_SHOP=[
    [
     "c-eggs",
     "Large eggs",
-    "3 (2 muffins, 1 tartlet egg wash)",
+    "3 (2 muffins, 1 palmier egg wash)",
     "Baking"
    ],
    [
     "c-gruyere",
     "Gruyère",
     "6 oz",
-    "Tart"
+    "Palmiers"
    ]
   ]
  ],
@@ -1274,7 +1286,7 @@ const CHRISTMAS_SHOP=[
     "c-pastry",
     "Puff pastry",
     "1 box, about 17 oz",
-    "Tart"
+    "Palmiers"
    ],
    [
     "c-icecream",
@@ -1373,7 +1385,7 @@ const CHRISTMAS_SHOP=[
     "c-olive",
     "Olive oil",
     "Check pantry",
-    "Tart, beans"
+    "Palmiers, beans"
    ],
    [
     "c-coffee",
@@ -1493,7 +1505,7 @@ const christmasState=()=>msFor('family-christmas-shop');
 const christmasShopText=()=>{const st=christmasState();return 'Christmas dinner for six — shopping list\n'+CHRISTMAS_SHOP.map(([cat,items])=>'\n'+cat+'\n'+items.map(i=>(st.shop[i[0]]?'[x]':'[ ]')+' '+i[1]+(i[2]?': '+i[2]:'')+' ('+i[3]+')').join('\n')).join('\n')};
 function christmasShop(){const st=christmasState(),all=CHRISTMAS_SHOP.flatMap(c=>c[1]),left=all.filter(i=>!st.shop[i[0]]).length;
  return `<section id="christmas-shopping" aria-labelledby="christmas-shopping-title" style="margin-bottom:2rem"><div class="phead"><div><p class="lbl">A cozy holiday meal · serves 6</p><h1 id="christmas-shopping-title">Christmas shopping list</h1><p class="left">${left?left+' of '+all.length+' still to gather':'Everything is in the kitchen!'}</p></div><div class="acts"><button class="btn p" data-a="christmasCopy">${I('copy')} Copy Christmas list</button><button class="btn" data-a="christmasLeft">${I(st.left?'eye':'eyeoff')} ${st.left?'Show everything':'Hide gathered'}</button><button class="btn" data-a="christmasReset">${I('reset')} Uncheck all</button></div></div>
- <div class="card" style="padding:1rem;margin-bottom:1rem"><p class="lbl">On the table</p><h2>Christmas dinner for six</h2><p>Caramelized onion, apple &amp; Gruyère tart · red-wine-braised beef · Yukon Gold mash · browned-butter green beans almondine · apple crisp &amp; vanilla ice cream · pumpkin streusel muffins.</p><p class="meta1">Welcome cranberry-orange rosemary spritz (sparkling wine or sparkling water), Cabernet with dinner, coffee with dessert. For six spritzes, mix 2 oz cranberry juice and 1 oz orange juice per glass, top with 3 oz sparkling wine or sparkling water, add ice and rosemary.</p><p class="meta1">Day before: braise the beef and bake muffins; caramelize the onions and bake the apple crisp. Cool and refrigerate perishables promptly in shallow containers. On serving day, make mash and blanch green beans; bake the tart and cool it on a rack. Transport perishables at 40°F or colder in a cooler with ice packs. At the destination, crisp the tart in the oven first while the beef reheats gently in its sauce on the stove. Reheat the mash separately; finish the beans last and toss with browned butter and toasted almonds. Check cooked, chilled dishes reach 165°F with an instant-read thermometer. Warm the crisp during dinner. Keep ice cream frozen separately (confirm freezer space or get it near the destination), and pour the spritz on arrival.</p></div>
+ <div class="card" style="padding:1rem;margin-bottom:1rem"><p class="lbl">On the table</p><h2>Christmas dinner for six</h2><p>Wild mushroom, Gruyère &amp; thyme palmiers · red-wine-braised beef · Yukon Gold mash · browned-butter green beans almondine · apple crisp &amp; vanilla ice cream · pumpkin streusel muffins.</p><p class="meta1"><b>Appetizer, makes about 16–20:</b> Finely chop 8–10 oz mixed mushrooms and 1 shallot. Sauté in 1 Tbsp butter with thyme until the moisture is gone; cool. Spread the mixture and about ¾ cup grated Gruyère on a thawed sheet of puff pastry, roll both long sides inward to meet, chill 20 minutes, slice ½-inch thick and brush lightly with beaten egg. Bake following the pastry package temperature (typically 400°F) until golden and fully cooked, about 15–20 minutes. Cool on a rack, refrigerate for transport and refresh in the oven.</p><p class="meta1">Welcome cranberry-orange rosemary spritz (sparkling wine or sparkling water), Cabernet with dinner, coffee with dessert. For six spritzes, mix 2 oz cranberry juice and 1 oz orange juice per glass, top with 3 oz sparkling wine or sparkling water, add ice and rosemary.</p><p class="meta1">Day before: braise the beef and bake muffins; cook the mushroom filling and bake the apple crisp. Cool and refrigerate perishables promptly in shallow containers. On serving day, make mash and blanch green beans; bake the palmiers and cool them on a rack. Transport perishables at 40°F or colder in a cooler with ice packs. At the destination, refresh the palmiers in the oven first while the beef reheats gently in its sauce on the stove. Reheat the mash separately; finish the beans last and toss with browned butter and toasted almonds. Check cooked, chilled dishes reach 165°F with an instant-read thermometer. Warm the crisp during dinner. Keep ice cream frozen separately (confirm freezer space or get it near the destination), and pour the spritz on arrival.</p></div>
  <div class="pgrid">${CHRISTMAS_SHOP.map(([cat,items])=>{const vis=items.filter(i=>!st.left||!st.shop[i[0]]);if(!vis.length)return '';return `<div class="card pcat"><div class="ph">${SVG('0 0 64 64',IC64[CATI[cat]||'carton']||'')}<h2>${esc(cat)}</h2><small>${items.filter(i=>!st.shop[i[0]]).length} left</small></div>${vis.map(i=>ckRow('christmasShop',i[0],st.shop[i[0]],esc(i[1])+(i[2]?' <span class="pq">'+esc(i[2])+'</span>':'')+'<span class="pw">'+esc(i[3])+'</span>')).join('')}</div>`}).join('')}</div></section>`}
 function vShop(){const M=menu(),st=MS(),L=SHOP[M.id],all=L.flatMap(c=>c[1]),left=all.filter(i=>!st.shop[i[0]]).length;
  return `${christmasShop()}<div class="phead"><div><p class="lbl">${M.name}</p><h1>Shopping list</h1><p class="left">${left?`${left} of ${all.length} still to gather`:'Everything is in the kitchen!'}</p></div>
