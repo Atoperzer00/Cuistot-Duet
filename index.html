@@ -1054,6 +1054,7 @@ function vHome(){const M=menu(),st=MS(),P=curPlan();
  return `${sb?`<div style="margin-bottom:1rem">${sb}</div>`:''}${setup}<section class="hero"><div class="snow">${FLAKES}</div><div class="htx"><p class="hi">${greet()} ${I('heart')}</p><h1>${M.name}</h1><p class="tg">${M.sub}</p>
  <div class="facts"><span class="fact">${I('clock')} ${estFact(P)}</span><span class="fact">${I('users')} <b>${S.chefs===2?'Two cooks':'One cook'}</b></span><span class="fact">${I('chef')} ${LEVELS[S.level].l}</span></div>
  <div class="acts"><button class="btn g xl" data-a="go" data-v="cook">${I('chef')} ${P.started?'Keep cooking':'Start cooking'}</button><button class="btn ghost xl" data-a="go" data-v="plan">${I('clock')} See the plan</button></div></div><div class="pic">${HERO[M.id]}</div></section>
+ <div class="card" style="padding:1rem;margin:1rem 0"><p class="lbl">Holiday shopping · serves 6</p><h2>Christmas dinner</h2><p class="meta1">Apple-Gruyère tart, braised beef, Yukon Gold mash, green beans, apple crisp, muffins and festive drinks.</p><div class="acts"><button class="btn p" data-a="go" data-v="shop">Open Christmas shopping list</button></div></div>
  <div class="sh"><h2>Pick your dinner</h2><span class="hand">from a weeknight feast to a holiday showpiece</span></div>
  <div class="menus">${MENUS.map(m=>{const s2=msFor(m.id),n=m.recipes.reduce((a,r)=>a+doneCount(s2,r),0);return `<button class="mcard" data-a="setMenu" data-v="${m.id}" ${m.id===S.menu?'aria-current="true"':''}><span class="pic">${PIC[m.pic]}</span><span><span class="badge">${m.id===S.menu?'Cooking now':n?'In progress':m.serves}</span><span class="t3">${m.name}</span><span class="sub">${m.sub}</span><span class="sub" style="margin-top:.3rem;font-weight:800">${m.day}</span></span></button>`}).join('')}</div>
  <div class="sh"><h2>On the menu</h2><span class="hand">untick anything you’re skipping</span></div>
@@ -1137,8 +1138,359 @@ function vRecipes(){const M=menu(),st=MS();let lid=S.lib[M.id];if(!M.recipes.inc
  <aside class="mods"><h3>From the source, and what changed</h3><p>Based on <a href="${r.src}">${r.srcName}</a>. Ingredients marked <span class="mk">adapted</span> are additions or changes for this menu.</p><ul>${r.mods.map(m=>`<li>${m}</li>`).join('')}</ul></aside></article></section>${foot()}`}
 
 /* ================= SHOP ================= */
+const CHRISTMAS_SHOP=[
+ [
+  "Meat",
+  [
+   [
+    "c-beef",
+    "Bone-in English-cut beef short ribs",
+    "5 lb, or 3½ lb boneless chuck roast",
+    "Red-wine braise"
+   ]
+  ]
+ ],
+ [
+  "Produce",
+  [
+   [
+    "c-potatoes",
+    "Yukon Gold potatoes",
+    "3 lb",
+    "Mash"
+   ],
+   [
+    "c-beans",
+    "Fresh green beans",
+    "1½ lb",
+    "Almondine"
+   ],
+   [
+    "c-carrots",
+    "Carrots",
+    "3 medium",
+    "Braising aromatics only"
+   ],
+   [
+    "c-onion",
+    "Yellow onions",
+    "5 medium",
+    "3 for beef, 2 for tart"
+   ],
+   [
+    "c-celery",
+    "Celery",
+    "1 bunch",
+    "Braise"
+   ],
+   [
+    "c-garlic",
+    "Garlic",
+    "1 head",
+    "Braise"
+   ],
+   [
+    "c-apples",
+    "Granny Smith and Honeycrisp apples",
+    "4 lb total",
+    "3 lb crisp, 1 lb tart"
+   ],
+   [
+    "c-oranges",
+    "Oranges",
+    "2",
+    "Cocktail garnish"
+   ],
+   [
+    "c-lemon",
+    "Lemon",
+    "1",
+    "Apple crisp"
+   ]
+  ]
+ ],
+ [
+  "Fresh herbs",
+  [
+   [
+    "c-thyme",
+    "Thyme",
+    "1 bunch",
+    "Braise, tart"
+   ],
+   [
+    "c-rosemary",
+    "Rosemary",
+    "1 bunch",
+    "Braise, spritz"
+   ],
+   [
+    "c-parsley",
+    "Parsley",
+    "1 bunch",
+    "Braise and garnish"
+   ],
+   [
+    "c-oregano",
+    "Oregano",
+    "1 small bunch",
+    "Braise"
+   ]
+  ]
+ ],
+ [
+  "Dairy",
+  [
+   [
+    "c-butter",
+    "Unsalted butter",
+    "1 lb",
+    "Tart, mash, beans, crisp, streusel"
+   ],
+   [
+    "c-milk",
+    "Whole milk",
+    "1 quart",
+    "Mash and muffins"
+   ],
+   [
+    "c-eggs",
+    "Large eggs",
+    "3 (2 muffins, 1 tartlet egg wash)",
+    "Baking"
+   ],
+   [
+    "c-gruyere",
+    "Gruyère",
+    "6 oz",
+    "Tart"
+   ]
+  ]
+ ],
+ [
+  "Frozen",
+  [
+   [
+    "c-pastry",
+    "Puff pastry",
+    "1 box, about 17 oz",
+    "Tart"
+   ],
+   [
+    "c-icecream",
+    "Vanilla ice cream",
+    "1 pint or more",
+    "Apple crisp"
+   ]
+  ]
+ ],
+ [
+  "Stocks and sauces",
+  [
+   [
+    "c-stock",
+    "Low-sodium beef broth",
+    "32 fl oz",
+    "Braise"
+   ],
+   [
+    "c-paste",
+    "Tomato paste",
+    "1 small can",
+    "Braise"
+   ]
+  ]
+ ],
+ [
+  "Baking",
+  [
+   [
+    "c-pumpkin",
+    "Plain pumpkin purée",
+    "15 oz can",
+    "Muffins"
+   ],
+   [
+    "c-flour",
+    "All-purpose flour",
+    "1 bag (check pantry)",
+    "Braise, crisp, muffins, streusel"
+   ],
+   [
+    "c-oats",
+    "Old-fashioned rolled oats",
+    "1 small container",
+    "Apple crisp"
+   ],
+   [
+    "c-granulated",
+    "Granulated sugar",
+    "Check pantry",
+    "Baking"
+   ],
+   [
+    "c-brown",
+    "Brown sugar",
+    "Check pantry",
+    "Streusel and crisp"
+   ],
+   [
+    "c-soda",
+    "Baking soda",
+    "Check pantry",
+    "Muffins"
+   ],
+   [
+    "c-powder",
+    "Baking powder",
+    "Check pantry",
+    "Muffins"
+   ],
+   [
+    "c-vanilla",
+    "Vanilla extract",
+    "Check pantry",
+    "Muffins and crisp"
+   ]
+  ]
+ ],
+ [
+  "Pantry",
+  [
+   [
+    "c-almond",
+    "Sliced almonds",
+    "3 oz",
+    "Green beans"
+   ],
+   [
+    "c-veg-oil",
+    "Neutral vegetable oil",
+    "Check pantry",
+    "Muffins and braise"
+   ],
+   [
+    "c-olive",
+    "Olive oil",
+    "Check pantry",
+    "Tart, beans"
+   ],
+   [
+    "c-coffee",
+    "Coffee",
+    "If running low",
+    "Dessert"
+   ]
+  ]
+ ],
+ [
+  "Spices",
+  [
+   [
+    "c-cinnamon",
+    "Ground cinnamon",
+    "Check pantry",
+    "Muffins, apple crisp"
+   ],
+   [
+    "c-pumpkinspice",
+    "Pumpkin pie spice",
+    "Check pantry",
+    "Muffins"
+   ],
+   [
+    "c-bay",
+    "Bay leaves",
+    "Check pantry",
+    "Braise"
+   ],
+   [
+    "c-salt",
+    "Kosher salt",
+    "Check pantry",
+    "Cooking and baking"
+   ],
+   [
+    "c-pepper",
+    "Black pepper",
+    "Check pantry",
+    "Cooking"
+   ]
+  ]
+ ],
+ [
+  "Drinks",
+  [
+   [
+    "c-cab",
+    "Dry Cabernet Sauvignon",
+    "2 × 750 mL bottles total",
+    "1 to cook, 1 to serve"
+   ],
+   [
+    "c-bubbles",
+    "Dry sparkling wine",
+    "1 × 750 mL bottle",
+    "Welcome spritz"
+   ],
+   [
+    "c-cran",
+    "Cranberry juice",
+    "1 quart",
+    "Spritz"
+   ],
+   [
+    "c-oj",
+    "Orange juice",
+    "1 pint",
+    "Spritz"
+   ],
+   [
+    "c-seltzer",
+    "Sparkling water",
+    "1 liter or 6 cans",
+    "Alcohol-free spritz"
+   ],
+   [
+    "c-ice",
+    "Ice",
+    "As needed",
+    "Drinks"
+   ]
+  ]
+ ],
+ [
+  "Kitchen kit",
+  [
+   [
+    "c-liners",
+    "Muffin liners",
+    "12",
+    "Muffins"
+   ],
+   [
+    "c-foil",
+    "Foil",
+    "",
+    "Cooking/transport"
+   ],
+   [
+    "c-containers",
+    "Travel containers and cooler with ice packs",
+    "",
+    "Cold transport"
+   ]
+  ]
+ ]
+];
+const christmasState=()=>msFor('family-christmas-shop');
+const christmasShopText=()=>{const st=christmasState();return 'Christmas dinner for six — shopping list\n'+CHRISTMAS_SHOP.map(([cat,items])=>'\n'+cat+'\n'+items.map(i=>(st.shop[i[0]]?'[x]':'[ ]')+' '+i[1]+(i[2]?': '+i[2]:'')+' ('+i[3]+')').join('\n')).join('\n')};
+function christmasShop(){const st=christmasState(),all=CHRISTMAS_SHOP.flatMap(c=>c[1]),left=all.filter(i=>!st.shop[i[0]]).length;
+ return `<section id="christmas-shopping" aria-labelledby="christmas-shopping-title" style="margin-bottom:2rem"><div class="phead"><div><p class="lbl">A cozy holiday meal · serves 6</p><h1 id="christmas-shopping-title">Christmas shopping list</h1><p class="left">${left?left+' of '+all.length+' still to gather':'Everything is in the kitchen!'}</p></div><div class="acts"><button class="btn p" data-a="christmasCopy">${I('copy')} Copy Christmas list</button><button class="btn" data-a="christmasLeft">${I(st.left?'eye':'eyeoff')} ${st.left?'Show everything':'Hide gathered'}</button><button class="btn" data-a="christmasReset">${I('reset')} Uncheck all</button></div></div>
+ <div class="card" style="padding:1rem;margin-bottom:1rem"><p class="lbl">On the table</p><h2>Christmas dinner for six</h2><p>Caramelized onion, apple &amp; Gruyère tart · red-wine-braised beef · Yukon Gold mash · browned-butter green beans almondine · apple crisp &amp; vanilla ice cream · pumpkin streusel muffins.</p><p class="meta1">Welcome cranberry-orange rosemary spritz (sparkling wine or sparkling water), Cabernet with dinner, coffee with dessert. For six spritzes, mix 2 oz cranberry juice and 1 oz orange juice per glass, top with 3 oz sparkling wine or sparkling water, add ice and rosemary.</p><p class="meta1">Day before: braise the beef and bake muffins; caramelize the onions and bake the apple crisp. Cool and refrigerate perishables promptly in shallow containers. On serving day, make mash and blanch green beans; bake the tart and cool it on a rack. Transport perishables at 40°F or colder in a cooler with ice packs. At the destination, reheat the beef, mash and beans to 165°F, toss the beans with browned butter and toasted almonds, then refresh the tart in the oven. Warm the crisp during dinner and add ice cream at serving; pour the spritz on arrival.</p></div>
+ <div class="pgrid">${CHRISTMAS_SHOP.map(([cat,items])=>{const vis=items.filter(i=>!st.left||!st.shop[i[0]]);if(!vis.length)return '';return `<div class="card pcat"><div class="ph">${SVG('0 0 64 64',IC64[CATI[cat]||'carton']||'')}<h2>${esc(cat)}</h2><small>${items.filter(i=>!st.shop[i[0]]).length} left</small></div>${vis.map(i=>ckRow('christmasShop',i[0],st.shop[i[0]],esc(i[1])+(i[2]?' <span class="pq">'+esc(i[2])+'</span>':'')+'<span class="pw">'+esc(i[3])+'</span>')).join('')}</div>`}).join('')}</div></section>`}
 function vShop(){const M=menu(),st=MS(),L=SHOP[M.id],all=L.flatMap(c=>c[1]),left=all.filter(i=>!st.shop[i[0]]).length;
- return `<div class="phead"><div><p class="lbl">${M.name}</p><h1>Shopping list</h1><p class="left">${left?`${left} of ${all.length} still to gather`:'Everything is in the kitchen!'}</p></div>
+ return `${christmasShop()}<div class="phead"><div><p class="lbl">${M.name}</p><h1>Shopping list</h1><p class="left">${left?`${left} of ${all.length} still to gather`:'Everything is in the kitchen!'}</p></div>
  <div class="acts"><button class="btn p" data-a="copy">${I('copy')} Copy list</button><button class="btn" data-a="left">${I(st.left?'eye':'eyeoff')} ${st.left?'Show everything':'Hide gathered'}</button><button class="btn" data-a="shopReset">${I('reset')} Uncheck all</button></div></div>
  <p class="meta1" style="margin-bottom:1rem">Duplicates are combined and totaled, and each line notes where it’s used.</p>
  <div class="pgrid">${L.map(([cat,items])=>{const vis=items.filter(i=>!st.left||!st.shop[i[0]]);if(!vis.length)return '';return `<div class="card pcat"><div class="ph">${SVG('0 0 64 64',IC64[CATI[cat]]||'')}<h2>${cat}</h2><small>${items.filter(i=>!st.shop[i[0]]).length} left</small></div>${vis.map(i=>ckRow('shop',i[0],st.shop[i[0]],`${i[1]}${i[2]?` <span class="pq">${i[2]}</span>`:''}<span class="pw">${i[3]}</span>`)).join('')}</div>`}).join('')}</div>${foot()}`}
@@ -1231,6 +1583,9 @@ const A={
   try{navigator.clipboard.writeText(txt).then(()=>toast('Shopping list copied.'),fb)}catch(e){fb()}},
  left(){const st=MS();st.left=!st.left;save();render()},
  shopReset(){MS().shop={};save();render()},
+ christmasCopy(){const txt=christmasShopText(),fb=()=>sheet(`${shd('Copy Christmas list')}<textarea readonly style="width:100%;height:50vh;font:.9rem var(--ui);padding:.8rem;background:var(--bg);color:var(--ink);border:1px solid var(--stone);border-radius:1rem">${esc(txt)}</textarea>`);try{navigator.clipboard.writeText(txt).then(()=>toast('Christmas list copied.'),fb)}catch(e){fb()}},
+ christmasLeft(){const st=christmasState();st.left=!st.left;save();render()},
+ christmasReset(){christmasState().shop={};save();render()},
  sound(){unlock();setTimeout(chime,60)},
  fs(){const d=document,el=d.documentElement,fail=()=>toast('Full screen isn’t allowed in this view. Use your browser’s own full screen option.');
   try{if(d.fullscreenElement||d.webkitFullscreenElement){(d.exitFullscreen||d.webkitExitFullscreen).call(d)}else{const rq=el.requestFullscreen||el.webkitRequestFullscreen;if(!rq)return fail();const pr=rq.call(el);if(pr&&pr.catch)pr.catch(fail)}}catch(e){fail()}}
@@ -1240,6 +1595,7 @@ document.addEventListener('click',e=>{if(view!=='cook')return;const p=e.target.c
 document.addEventListener('change',e=>{const el=e.target,c=el.dataset.c,v=el.dataset.v;if(!c)return;const st=MS();
  if(c==='ing'||c==='prep'){const store=st[c];el.checked?store[v]=1:delete store[v];document.querySelectorAll(`input[data-c=${c}][data-v="${v}"]`).forEach(x=>{x.checked=el.checked;x.closest('.ck').classList.toggle('on',el.checked)});save();
   if(c==='prep'){const d=el.closest('details');if(d){const r=REC[v.split(':')[0]],n=r.before.filter((_,j)=>st.prep[r.id+':'+j]).length,sm=d.querySelector('summary');if(sm)sm.textContent=`Get ready first · ${n} of ${r.before.length}`}}return}
+ if(c==='christmasShop'){const cs=christmasState();el.checked?cs.shop[v]=1:delete cs.shop[v];save();render();return}
  if(c==='shop'){el.checked?st.shop[v]=1:delete st.shop[v];save();render();return}
  if(c==='inc'){el.checked?delete st.skip[v]:st.skip[v]=1;st.rel={};save();render();return}
  if(c==='step'){if(el.checked){st.done[v]=Date.now();st.pick=st.pick.map(p=>p===v?null:p)}else{delete st.done[v];delete st.wait[v]}save();render();if(!$('#sheet').hidden)stepsSheet(SHC,SHR)}});
