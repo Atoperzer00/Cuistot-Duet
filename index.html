@@ -33,6 +33,30 @@ p{margin:0 0 .7rem}a{color:var(--green)}button,input{font:inherit;color:inherit}
 .idea-method h4{font-size:1.05rem}.idea-method ul,.idea-method ol{padding-left:1.4rem;margin:.4rem 0 .8rem}.idea-method li{margin-bottom:.25rem}
 .idea-source{font-weight:700;font-size:.9rem;text-underline-offset:.15em;overflow-wrap:anywhere}
 </style>
+<style id="cooking-usability">
+.pageintro{margin-top:.25rem}.pageintro p{margin:.4rem 0}.meal-shell{max-width:70rem;margin:0 auto}
+.meal-head{display:grid;grid-template-columns:minmax(8rem,15rem) minmax(0,1fr);gap:1.1rem;align-items:center;border-top:.18rem solid var(--meal-accent,var(--gold))}
+.meal-thumb{background:var(--card2);border-radius:1rem;overflow:hidden}.meal-thumb svg,.meal-thumb img{display:block;width:100%;height:auto}
+.meal-info h1{font-size:clamp(1.85rem,4vw,3rem);margin:.2rem 0 .45rem}.meal-info p{margin:.35rem 0}.meal-info .acts{margin-top:.8rem}
+.meal-tools{display:flex;flex-wrap:wrap;gap:.45rem;margin:1rem 0}.meal-tools .btn{padding:.2rem .85rem}
+.dish-list{padding:.5rem 1rem}.dish-row{display:flex;align-items:center;gap:.6rem;padding:.55rem 0;border-bottom:1px solid var(--stone)}.dish-row:last-child{border-bottom:0}
+.dish-open{flex:1;display:flex;align-items:center;gap:.65rem;text-align:left;border:0;background:transparent;padding:.2rem 0;min-height:3rem}.dish-open>span:nth-child(2){flex:1}.dish-open b{display:block;color:var(--green);line-height:1.2}.dish-open small{display:block;font-size:.8rem;color:var(--mute)}
+.dish-row .inc{padding:0;margin:0;min-height:2.8rem}.dish-open .mini,.mini img{width:2.8rem;height:2.8rem;object-fit:cover}.dish-open .mini img{width:100%}
+.select-idea{padding:0;overflow:hidden;border-top-color:var(--idea-accent);align-self:stretch;display:flex;flex-direction:column}.idea-visual{background:var(--idea-bg);aspect-ratio:16/9;overflow:hidden}.idea-art{display:block;width:100%;height:auto;object-fit:cover}
+.idea-visual .idea-art{height:100%;object-fit:cover}.idea-content{padding:1rem 1.15rem;display:flex;flex-direction:column;flex:1}.idea-content .lbl{color:var(--green);font-size:1.2rem}.idea-content .acts{margin-top:auto;padding-top:.5rem}
+.holiday-card{max-width:42rem}.card summary,.tip summary,.upn summary,.gantt summary,.mods summary,.rcols summary{cursor:pointer;font-weight:800;color:var(--green);min-height:2.4rem;line-height:1.5;padding:.2rem 0}
+.step-extra{display:flex;gap:.45rem;flex-wrap:wrap;margin-top:.8rem}.tip p{margin:.4rem 0 0}.tip summary{min-height:0}.cpf{margin-top:0}.cw.narrow .cp{min-height:min(25rem,calc(100dvh - var(--hh,6rem) - 4rem))}
+.cw.narrow .cpb{padding-bottom:1rem}.cpb .sx{overflow-wrap:break-word}.cpf .then{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}.cpt .btn{min-height:2.8rem}
+.rrail .mini img,.rtab .mini img,.rcard .pic img{width:100%;height:100%;object-fit:cover}.rtop .pic img{width:100%;height:auto;max-height:12rem;object-fit:contain}
+.holiday-prep h2{margin:.6rem 0}.phead .meta1{max-width:42rem}.pcat .ck{min-height:3rem}
+body[data-view=cook] .cpb .rk .mini .idea-art{height:100%;object-fit:cover}
+body[data-view=holiday] .tab:not([data-v=meals]){display:none}.recipe-part>summary{font:650 1.5rem/1.2 var(--disp);padding:.55rem 0;color:var(--green);border-bottom:1px solid var(--stone)}
+@media(max-width:760px){.meal-head{grid-template-columns:5.5rem 1fr;gap:.8rem;padding:.9rem;align-items:start}.meal-info h1{font-size:1.8rem}.meal-info>p:not(.meta1):not(.lbl){font-size:.9rem}.meal-info .acts{display:flex;gap:.45rem}.meal-info .btn.xl{min-height:3rem;font-size:1rem;padding:0 .8rem}.meal-tools{gap:.35rem}.meal-tools .btn{min-height:2.9rem;padding:0 .7rem;font-size:.8rem}
+.dish-list{padding:.35rem .65rem}.inc-label{display:none}.dish-open b{font-size:1rem}.sh{margin:1.1rem 0 .55rem}.sh h2{font-size:1.65rem}
+.cw.narrow .cpb h2{font-size:1.8rem}.cw.narrow .cpb .sx{font-size:1.15rem;line-height:1.5}.cpt .btn{min-width:2.8rem}.cw.narrow .cpf{bottom:0;position:sticky}.upn summary{display:flex;align-items:center}.upn summary::before{content:'▸';margin-right:.5rem}.upn[open] summary::before{content:'▾'}
+body[data-view=cook] .main{padding-bottom:max(1rem,env(safe-area-inset-bottom))}.rcols h3{font-size:1.35rem}.rtop .pic{max-height:10rem;overflow:hidden}.rtop .pic svg{max-height:10rem}.phead h1{font-size:2rem}.tab{font-size:.72rem}.top .bar{box-shadow:0 .25rem 1rem rgb(20 30 25/.2)}
+}
+</style>
 </head>
 <body>
 <style>
@@ -105,7 +129,7 @@ footer{margin-top:2.4rem;padding:1rem 0 8rem;border-top:.1rem dashed var(--stone
 <div class="bar">
 <button class="brand" data-a="menuSheet" title="Choose a dinner"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="21" r="12" fill="none" stroke="#3E6B52" stroke-width="7"/><circle cx="20" cy="21" r="12" fill="none" stroke="#7FA86F" stroke-width="3" stroke-dasharray="2 4"/><circle cx="11.5" cy="27" r="2.2" fill="#D9574F"/><circle cx="28.5" cy="14" r="2.2" fill="#D9574F"/><circle cx="30" cy="26" r="1.9" fill="#FFD36E"/><path d="M20 9c-4-4-9-3-8 0s5 2 8 0zM20 9c4-4 9-3 8 0s-5 2-8 0z" fill="#C8443C"/></svg><span><b>Cuistot Duet</b><small id="mname"></small></span></button>
 <nav class="tabs" aria-label="Sections">
-<button class="tab" data-a="go" data-v="home"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Home</span></button>
+<button class="tab" data-a="go" data-v="meals"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Meals</span></button>
 <button class="tab" data-a="go" data-v="cook"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 14a4 4 0 1 1 2.2-7.4 4.5 4.5 0 0 1 7.6 0A4 4 0 1 1 18 14v6H6zM6 17h12"/></svg><span>Cook</span></button>
 <button class="tab" data-a="go" data-v="plan"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Plan</span></button>
 <button class="tab" data-a="go" data-v="recipes"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h6a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2zM22 5h-6a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h7z"/></svg><span>Recipes</span></button>
@@ -575,7 +599,7 @@ alpine:[
 const KEY='cuistot-duet';
 const load=()=>{try{return JSON.parse(localStorage.getItem(KEY)||localStorage.getItem('winter-table-v4'))||{}}catch(e){return{}}};
 const S=Object.assign({v:5,menu:'redsauce',chefs:2,names:['',''],level:'home',target:null,view:'home',active:0,setup:false,timers:[],pace:[],m:{},lib:{}},load());
-if(!Array.isArray(S.timers))S.timers=[];if(!S.m||typeof S.m!=='object')S.m={};if(!MENU[S.menu])S.menu='redsauce';
+if(!Array.isArray(S.timers))S.timers=[];if(!S.m||typeof S.m!=='object')S.m={};if(!MENU[S.menu]&&!String(S.menu).startsWith('idea-'))S.menu='redsauce';
 /* first visit since the weeknight menu arrived: open on it, unless another dinner is mid-cook */
 if(!S.seenRS){const cur=S.m[S.menu],busy=cur&&cur.done&&Object.values(cur.done).some(t=>typeof t==='number'&&Date.now()-t<12*3600e3);if(!busy)S.menu='redsauce';S.seenRS=true}if(!Array.isArray(S.names))S.names=['',''];if(!S.lib)S.lib={};
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
@@ -960,7 +984,7 @@ let toastT=null;
 function toast(msg,undoChef){$('#toasts').innerHTML='';const el=document.createElement('div');el.className='toast';el.innerHTML=`${I('check')}<span></span>${undoChef!=null?`<button class="btn s" data-a="undo" data-v="${undoChef}">${I('undo')} Undo</button>`:''}<button class="ib" aria-label="Dismiss">${I('x')}</button>`;el.querySelector('span').textContent=msg;el.querySelector('.ib').onclick=()=>el.remove();$('#toasts').append(el);clearTimeout(toastT);toastT=setTimeout(()=>el.remove(),undoChef!=null?7000:4500)}
 
 /* ================= SHARED BITS ================= */
-const VIEWS=['home','cook','plan','recipes','shop'];
+const VIEWS=['meals','home','cook','plan','recipes','shop','holiday'];
 let view='home',resetArm=0,NT={name:'Kitchen timer',min:10};
 const greet=()=>{const h=new Date().getHours(),n=[0,1].slice(0,S.chefs).map(c=>(S.names[c]||'').trim()).filter(Boolean);return (h<12?'Good morning':h<17?'Good afternoon':'Good evening')+(n.length?', '+n.map(esc).join(' and '):'')};
 const ckRow=(c,v,on,html)=>`<label class="ck ${on?'on':''}"><input class="sr" type="checkbox" data-c="${c}" data-v="${v}" ${on?'checked':''}><span class="cb">${I('check')}</span><span class="txt">${html}</span></label>`;
@@ -1007,7 +1031,25 @@ const DINNER_IDEAS=[
    "While the soup cooks, lightly oil the tortilla strips and toast them in a skillet, turning until crisp. If adding chicken, cook the diced pieces in a separate skillet with a little olive oil until their centers reach 165°F (74°C).",
    "Divide the soup between two bowls. Add chicken to one or both, as desired. Finish with the crisp tortillas and optional avocado and cilantro."
   ],
-  "mods": "Stovetop adaptation for two: beans and vegetables form the base, chicken is cooked separately, and the soup stays broth-based without sour cream."
+  "mods": "Stovetop adaptation for two: beans and vegetables form the base, chicken is cooked separately, and the soup stays broth-based without sour cream.",
+  "theme": {
+   "name": "Adobe & corn silk",
+   "accent": "#A95335",
+   "background": "#F6E4CD"
+  },
+  "art": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect width=\"320\" height=\"200\" rx=\"18\" fill=\"#F6E4CD\"/><path d=\"M0 153h320v47H0z\" fill=\"#DAA778\"/><ellipse cx=\"160\" cy=\"151\" rx=\"117\" ry=\"17\" fill=\"#936F50\" opacity=\".24\"/><path d=\"M51 88q9 74 109 78t109-78\" fill=\"#D98355\" stroke=\"#4B3A2B\" stroke-width=\"3\"/><ellipse cx=\"160\" cy=\"88\" rx=\"110\" ry=\"45\" fill=\"#F8EBDA\" stroke=\"#4B3A2B\" stroke-width=\"3\"/><ellipse cx=\"160\" cy=\"88\" rx=\"94\" ry=\"34\" fill=\"#BA5036\" stroke=\"#4B3A2B\" stroke-width=\"2\"/><g fill=\"#4D2E24\"><ellipse cx=\"108\" cy=\"80\" rx=\"8\" ry=\"5\"/><ellipse cx=\"139\" cy=\"109\" rx=\"8\" ry=\"5\"/><ellipse cx=\"200\" cy=\"82\" rx=\"8\" ry=\"5\"/><ellipse cx=\"212\" cy=\"100\" rx=\"7\" ry=\"5\"/></g><g fill=\"#F3CA70\" stroke=\"#B86F35\" stroke-width=\"2\"><path d=\"M112 65l63 19-4 7-64-19z\"/><path d=\"M173 62l-25 49-8-4 24-49z\"/><path d=\"M184 79l37 22-4 8-39-23z\"/></g><g fill=\"#8BB35B\" stroke=\"#527645\" stroke-width=\"2\"><path d=\"M92 101q-6-20 13-19 15 6 5 23z\"/><path d=\"M215 71q-5-17 10-17 12 6 3 19z\"/><path d=\"M175 107q6-12 18-6l-3 16z\"/></g><g fill=\"none\" stroke=\"#FFF9E8\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M125 47q-9-10 0-18t0-14\"/><path d=\"M160 44q-9-10 0-18t0-12\"/><path d=\"M195 47q-9-10 0-18\"/></g><g fill=\"#F5D18A\"><path d=\"M42 37l3 8 8 3-8 3-3 8-3-8-8-3 8-3z\"/><path d=\"M278 34l3 8 8 3-8 3-3 8-3-8-8-3 8-3z\"/></g></svg>",
+  "stepTitles": [
+   "Soften the aromatics",
+   "Simmer the soup",
+   "Toast tortillas & cook optional chicken",
+   "Finish the bowls"
+  ],
+  "stepMinutes": [
+   6,
+   15,
+   7,
+   2
+  ]
  },
  {
   "id": "winter-white-bean-kale-skillet",
@@ -1036,30 +1078,48 @@ const DINNER_IDEAS=[
    "Fold in the white beans and tomatoes. Cook for 4–5 minutes over medium heat, stirring gently; crush a spoonful of the beans against the pan if you prefer a creamier texture.",
    "Remove from the heat and pour over the tomato vinaigrette. Adjust the seasoning, divide between plates and finish with Parmesan and the toasted bread."
   ],
-  "mods": "Scaled for two with toast for a complete meal. A small separate portion of browned chicken sausage is an optional protein topping; use spinach if a softer green is preferred."
+  "mods": "Scaled for two with toast for a complete meal. A small separate portion of browned chicken sausage is an optional protein topping; use spinach if a softer green is preferred.",
+  "theme": {
+   "name": "Sage & sourdough",
+   "accent": "#53714B",
+   "background": "#E3E7D7"
+  },
+  "art": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect width=\"320\" height=\"200\" rx=\"18\" fill=\"#E3E7D7\"/><path d=\"M0 153h320v47H0z\" fill=\"#C9B79A\"/><ellipse cx=\"145\" cy=\"158\" rx=\"111\" ry=\"18\" fill=\"#86765C\" opacity=\".22\"/><path d=\"M225 112l48 30 16-16-49-30\" fill=\"#687C59\" stroke=\"#354A35\" stroke-width=\"3\"/><ellipse cx=\"145\" cy=\"108\" rx=\"105\" ry=\"54\" fill=\"#384B3C\" stroke=\"#233326\" stroke-width=\"3\"/><ellipse cx=\"145\" cy=\"102\" rx=\"88\" ry=\"40\" fill=\"#79905E\" stroke=\"#233326\" stroke-width=\"2\"/><g fill=\"#DDE2B0\" stroke=\"#496445\" stroke-width=\"2\"><path d=\"M67 100q-10-20 21-20l17 9-17 18z\"/><path d=\"M119 126q-2-28 24-27l13 13-12 14z\"/><path d=\"M176 82q20-13 32 4l-12 19-20-5z\"/><path d=\"M189 127q0-18 20-17l6 12-14 14z\"/></g><g fill=\"#F5E2AF\" stroke=\"#B09B6C\" stroke-width=\"1.5\"><ellipse cx=\"103\" cy=\"99\" rx=\"11\" ry=\"7\" transform=\"rotate(-20 103 99)\"/><ellipse cx=\"128\" cy=\"83\" rx=\"12\" ry=\"7\" transform=\"rotate(25 128 83)\"/><ellipse cx=\"161\" cy=\"112\" rx=\"11\" ry=\"7\"/><ellipse cx=\"185\" cy=\"103\" rx=\"10\" ry=\"7\"/><ellipse cx=\"152\" cy=\"90\" rx=\"11\" ry=\"7\"/><ellipse cx=\"111\" cy=\"117\" rx=\"9\" ry=\"6\"/><ellipse cx=\"210\" cy=\"96\" rx=\"9\" ry=\"6\"/></g><g fill=\"#AE4D39\" stroke=\"#853D32\" stroke-width=\"1.5\"><path d=\"M84 114l15-8 5 13-16 10z\"/><path d=\"M169 80l14-8 9 8-13 11z\"/><path d=\"M174 127l-13-8 7-8 14 8z\"/></g><g stroke=\"#F5EDCB\" stroke-linecap=\"round\" stroke-width=\"3\"><path d=\"M106 86l9-4m25 22l8-3m26-14l8-3m-40 46l8-3m50-22l8-3\"/></g><g fill=\"#C38D59\" stroke=\"#6D533C\" stroke-width=\"2\"><path d=\"M235 44q-10-12 5-20l23-4q14 4 12 16l-7 22z\"/><path d=\"M240 46l20-7m-7 12l12-7\" fill=\"none\"/></g><g fill=\"none\" stroke=\"#FFF8E9\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M112 50q-8-9 0-17t0-14\"/><path d=\"M150 48q-8-9 0-17t0-10\"/><path d=\"M187 50q-8-9 0-17\"/></g><g fill=\"#B99D5D\"><path d=\"M42 31l3 9 9 3-9 3-3 9-3-9-9-3 9-3z\"/><path d=\"M284 75l3 8 8 3-8 3-3 8-3-8-8-3 8-3z\"/></g></svg>",
+  "stepTitles": [
+   "Set up & toast bread",
+   "Wilt the kale",
+   "Warm the beans",
+   "Dress & serve"
+  ],
+  "stepMinutes": [
+   8,
+   6,
+   7,
+   4
+  ]
  }
 ];
-function dinnerIdeas(){
- const open=new Set(Array.from(document.querySelectorAll('#dinner-ideas details[open]'),d=>d.dataset.idea));
- const season=['Winter','Winter','Spring','Spring','Spring','Summer','Summer','Summer','Autumn','Autumn','Autumn','Winter'][new Date().getMonth()];
- return `<section id="dinner-ideas" aria-labelledby="dinner-ideas-heading"><div class="sh"><h2 id="dinner-ideas-heading">Dinner Ideas</h2><span class="hand">${season} suppers for two</span></div><div class="idea-grid">${DINNER_IDEAS.slice().reverse().map(r=>{let url;try{url=new URL(r.src)}catch{}return `<article class="card idea-card" id="idea-${esc(r.id)}"><p class="lbl">${esc(r.season)} · ${esc(r.prep)} prep · ${esc(r.cook)} cook · Serves ${esc(r.serves)}</p><h3>${esc(r.title)}</h3><p>${esc(r.summary)}</p><details data-idea="${esc(r.id)}"${open.has(r.id)?' open':''}><summary>Ingredients &amp; method</summary><div class="idea-method"><div><h4>Ingredients</h4><ul>${r.ingredients.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div><div><h4>Method</h4><ol>${r.steps.map(x=>`<li>${esc(x)}</li>`).join('')}</ol></div></div><p class="meta1">${esc(r.mods)}</p></details>${url?.protocol==='https:'?`<a class="idea-source" href="${esc(url.href)}" target="_blank" rel="noopener noreferrer">${esc(r.srcName)} ↗</a>`:''}</article>`}).join('')}</div></section>`
-}
-
-function vHome(){const M=menu(),st=MS(),P=curPlan();
- const setup=S.setup?'':`<section class="card setup"><p class="lbl">Welcome in</p><h2>Two quick questions, then let’s cook</h2>
- <div class="q"><span class="lbl2">Who’s cooking?</span><div class="seg big">${[[1,'Just me','one cook'],[2,'Two of us','the app shares out the steps']].map(([v,l,s])=>`<button data-a="setChefs" data-v="${v}" aria-pressed="${S.chefs===v}">${l}<small>${s}</small></button>`).join('')}</div></div>
- <div class="q"><span class="lbl2">How much cooking experience?</span><div class="seg big">${Object.entries(LEVELS).map(([k,o])=>`<button data-a="setLevel" data-v="${k}" aria-pressed="${S.level===k}">${o.l}</button>`).join('')}</div><p class="meta1" style="margin-top:.45rem">${LEVELS[S.level].d}</p></div>
- <div class="acts"><button class="btn p xl" data-a="setupDone">${I('chef')} Let’s cook</button><span class="meta1">You can change these any time in settings.</span></div></section>`;
- const sb=staleCard();
- return `${sb?`<div style="margin-bottom:1rem">${sb}</div>`:''}${setup}<section class="hero"><div class="snow">${FLAKES}</div><div class="htx"><p class="hi">${greet()} ${I('heart')}</p><h1>${M.name}</h1><p class="tg">${M.sub}</p>
- <div class="facts"><span class="fact">${I('clock')} ${estFact(P)}</span><span class="fact">${I('users')} <b>${S.chefs===2?'Two cooks':'One cook'}</b></span><span class="fact">${I('chef')} ${LEVELS[S.level].l}</span></div>
- <div class="acts"><button class="btn g xl" data-a="go" data-v="cook">${I('chef')} ${P.started?'Keep cooking':'Start cooking'}</button><button class="btn ghost xl" data-a="go" data-v="plan">${I('clock')} See the plan</button></div></div><div class="pic">${HERO[M.id]}</div></section>
- <div class="card" style="padding:1rem;margin:1rem 0"><p class="lbl">Holiday shopping · serves 6</p><h2>Christmas dinner</h2><p class="meta1">Mushroom-Gruyère palmiers, braised beef, Yukon Gold mash, green beans, apple crisp, muffins and festive drinks.</p><div class="acts"><button class="btn p" data-a="go" data-v="shop">Open Christmas shopping list</button></div></div>
- <div class="sh"><h2>Pick your dinner</h2><span class="hand">from a weeknight feast to a holiday showpiece</span></div>
- <div class="menus">${MENUS.map(m=>{const s2=msFor(m.id),n=m.recipes.reduce((a,r)=>a+doneCount(s2,r),0);return `<button class="mcard" data-a="setMenu" data-v="${m.id}" ${m.id===S.menu?'aria-current="true"':''}><span class="pic">${PIC[m.pic]}</span><span><span class="badge">${m.id===S.menu?'Cooking now':n?'In progress':m.serves}</span><span class="t3">${m.name}</span><span class="sub">${m.sub}</span><span class="sub" style="margin-top:.3rem;font-weight:800">${m.day}</span></span></button>`}).join('')}</div>
- <div class="sh"><h2>On the menu</h2><span class="hand">untick anything you’re skipping</span></div>
- <div class="recs">${M.recipes.map(id=>{const r=REC[id],n=doneCount(st,id),off=!!st.skip[id];return `<div class="rcard" style="--c:var(--${id})"><button data-a="openR" data-v="${id}" aria-label="Open ${r.title}"><span class="pic">${PIC[id]}</span></button><div class="bd"><span class="course">${r.course}</span><span class="t3">${r.title}</span><span class="meta1">${n?n+' of '+r.steps.length+' steps done':r.prep+' prep · '+r.cook}</span><span class="bar2"><i style="width:${Math.round(n/r.steps.length*100)}%"></i></span><label class="inc"><input class="sr" type="checkbox" data-c="inc" data-v="${id}" ${off?'':'checked'}><span class="cb">${I('check')}</span>In today’s cook</label></div></div>`}).join('')}</div>${dinnerIdeas()}${foot()}`}
-
+function dinnerIdeas(){return `<section id="dinner-ideas" aria-labelledby="dinner-ideas-heading"><div class="sh"><h2 id="dinner-ideas-heading">Dinner ideas</h2><span class="hand">seasonal suppers for two</span></div><div class="idea-grid">${DINNER_IDEAS.slice().reverse().map(r=>{const t=ideaTheme(r),id='idea-'+r.id;return `<article class="card idea-card select-idea" id="idea-${esc(r.id)}" style="--idea-accent:${t.accent};--idea-bg:${t.background}"><div class="idea-visual">${ideaArt(r)}</div><div class="idea-content"><p class="lbl">${esc(r.season)} · ${esc(t.name)}</p><h3>${esc(r.title)}</h3><p class="meta1">${esc(r.prep)} prep · ${esc(r.cook)} cook · Serves ${esc(r.serves)}</p><p>${esc(r.summary)}</p><div class="acts"><button class="btn p" data-a="setMenu" data-v="${esc(id)}">${S.menu===id?'Open current meal':'Choose this meal'}</button></div></div></article>`}).join('')}</div></section>`}
+function ideaTheme(r){const t=r.theme||{};return {accent:/^#[0-9a-f]{6}$/i.test(t.accent||'')?t.accent:'#58715d',background:/^#[0-9a-f]{6}$/i.test(t.background||'')?t.background:'#ece8d9',name:t.name||r.season+' kitchen'}}
+function ideaArt(r){const t=ideaTheme(r),fallback='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200"><rect width="320" height="200" rx="18" fill="'+t.background+'"/><ellipse cx="160" cy="100" rx="100" ry="63" fill="#fff7e4" stroke="'+t.accent+'" stroke-width="5"/><ellipse cx="160" cy="100" rx="70" ry="43" fill="'+t.accent+'" opacity=".35"/></svg>';
+ const art=typeof r.art==='string'&&r.art.startsWith('<svg')?r.art:fallback;return '<img class="idea-art" src="data:image/svg+xml,'+encodeURIComponent(art)+'" alt="" loading="lazy" decoding="async">' }
+// Single-dish ideas are native selectable meals, with estimated activity times rather than invented automatic timers.
+function registerIdeas(){for(const r of DINNER_IDEAS){const id='idea-'+r.id;if(MENU[id])continue;
+ const t=ideaTheme(r),items=r.ingredients.map((n,i)=>[id+'-i'+i,'',n,0]),mins=(parseInt(r.prep,10)||10)+(parseInt(r.cook,10)||15);
+ const rr={id,title:r.title,short:r.title,course:'Dinner',sub:r.summary,prep:r.prep,cook:r.cook,yield:'Serves '+r.serves,oven:'See method',intro:r.summary,kit:'Basic kitchen tools',before:[],groups:[['Ingredients',items]],src:r.src,srcName:r.srcName,mods:[r.mods],ing:{},steps:r.steps.map((x,i)=>({t:r.stepTitles?.[i]||('Step '+(i+1)),x,a:Math.max(1,Number(r.stepMinutes?.[i])||Math.round(mins/r.steps.length)),ings:[],mn:i===r.steps.length-1?1:0}))};
+ for(const a of items)rr.ing[a[0]]={id:a[0],q:a[1],n:a[2],mod:false};REC[id]=rr;PIC[id]=ideaArt(r);HERO[id]=PIC[id];document.documentElement.style.setProperty('--'+id,t.accent);
+ MENU[id]={id,name:r.title,sub:r.summary,recipes:[id],serves:'Serves '+r.serves,pic:id,day:r.prep+' prep · '+r.cook+' cook',idea:true};MENUS.push(MENU[id]);SHOP[id]=[['Ingredients',items.map(a=>[a[0],a[2],'','Recipe ingredients'])]];
+ }if(!MENU[S.menu])S.menu='redsauce';if(!S.setup&&(S.timers.length||Object.values(S.m).some(m=>Object.keys(m.done||{}).length||(m.pick||[]).some(Boolean))))S.setup=true;}
+registerIdeas();
+function vMeals(){const full=MENUS.filter(m=>!m.idea);return `<div class="phead pageintro"><div><p class="lbl">Cuistot Duet</p><h1>Choose your meal</h1><p class="meta1">Pick a dinner first. Then you'll see just that dinner's tools.</p></div>${S.setup?'<button class="btn" data-a="go" data-v="home">Current meal</button>':''}</div>
+<div class="sh"><h2>Complete dinners</h2><span class="hand">shared cooking plans</span></div><div class="menus">${full.map(m=>{const st=msFor(m.id),n=m.recipes.reduce((a,r)=>a+doneCount(st,r),0);return `<button class="mcard" data-a="setMenu" data-v="${m.id}" ${m.id===S.menu?'aria-current="true"':''}><span class="pic">${PIC[m.pic]}</span><span><span class="badge">${m.id===S.menu?'Current meal':n?'Progress saved':m.serves}</span><span class="t3">${m.name}</span><span class="sub">${m.sub}</span><span class="sub">${m.day}</span></span></button>`}).join('')}</div><div class="sh"><h2>Holiday prep</h2></div><button class="mcard holiday-card" data-a="go" data-v="holiday"><span class="pic">${PIC.roast}</span><span><span class="badge">Serves 6</span><span class="t3">Christmas dinner</span><span class="sub">Mushroom–Gruyère palmiers, red-wine beef, mash, green beans, crisp, muffins and spritz.</span><span class="sub">Make-ahead plan &amp; dedicated shopping checklist</span></span></button>${dinnerIdeas()}`}
+ 
+function vHome(){const M=menu(),st=MS(),P=curPlan(),sb=staleCard(),n=M.recipes.filter(id=>!st.skip[id]).length,done=P.steps.filter(x=>x.dn).length;
+ return `<div class="meal-shell">${sb||''}<section class="card meal-head"><div class="meal-thumb">${PIC[M.pic]}</div><div class="meal-info"><p class="lbl">Your dinner${M.idea?' · '+esc(ideaTheme(DINNER_IDEAS.find(r=>'idea-'+r.id===M.id)||{}).name):''}</p><h1>${M.name}</h1><p>${M.sub}</p><p class="meta1">${M.serves} · ${estFact(P)} · ${done} of ${P.steps.length} steps done</p><div class="acts"><button class="btn p xl" data-a="go" data-v="cook" ${n?'':'disabled'}>${I('chef')} ${P.started?'Resume cooking':'Start cooking'}</button><button class="btn" data-a="go" data-v="meals">Change meal</button></div></div></section>
+ <div class="meal-tools"><button class="btn" data-a="go" data-v="recipes">${I('list')} Recipes</button><button class="btn" data-a="go" data-v="shop">${I('copy')} Shopping</button><button class="btn" data-a="go" data-v="plan">${I('clock')} Plan</button><button class="btn" data-a="settings">${I('users')} ${S.chefs===2?'Two cooks':'One cook'} · ${LEVELS[S.level].l}</button></div>
+ <div class="sh"><h2>On your menu</h2><span class="hand">choose what to cook</span></div><div class="card dish-list">${M.recipes.map(id=>{const r=REC[id],count=doneCount(st,id),off=!!st.skip[id];return `<div class="dish-row"><button class="dish-open" data-a="openR" data-v="${id}"><span class="mini">${PIC[id]}</span><span><b>${r.title}</b><small>${r.course} · ${count?count+' of '+r.steps.length+' steps done':r.prep+' prep · '+r.cook}</small></span>${I('right')}</button><label class="inc"><input class="sr" type="checkbox" data-c="inc" data-v="${id}" ${off?'':'checked'} aria-label="Include ${esc(r.title)}"><span class="cb">${I('check')}</span><span class="inc-label">Include</span></label></div>`}).join('')}</div>
+ ${n?'':'<p class="meta1" role="status">Select at least one dish to start.</p>'}<p class="meta1" style="margin-top:1rem">Progress is saved on this device. Change meals without losing your shopping or cooking checks.</p></div>`}
+ 
 /* ================= COOK ================= */
 function isWide(){return innerWidth>=1000&&innerWidth>=innerHeight*1.05}
 const sumLine=(cs,P)=>cs.k?nod(P.K.get(cs.k).s.t):cs.next?`Free for about ${dur(P.start[cs.next]+P.off)}`:P.steps.some(x=>!x.dn)?'Nothing right now':'All done';
@@ -1070,7 +1130,7 @@ function vCook(){const P=curPlan(),N=P.N,cur=[0,1].slice(0,N).map(c=>curStep(c,P
  return isWide()?`<section class="cw solo${hb}">${sb}${panel(0,cur[0],P)}<aside class="cside">${upNext(P)}</aside></section>`:`<section class="cw narrow">${sb}${panel(0,cur[0],P)}${upNext(P)}</section>`}
 function panel(c,cs,P){const st=MS(),N=P.N,k=cs.k,me=N===2?chefName(c):'Your steps',left=P.steps.some(x=>!x.dn);
  const sub=k?stepLabel(k):cs.next?'Free for now':left?'Waiting on a timer or the oven':'All done';
- const head=`<header class="cph"><span class="av">${esc(initial(c))}</span><div class="who"><b>${esc(me)}</b><small>${esc(sub)}</small></div><div class="cpt">${k?`<button class="btn s" data-a="stepsSheet" data-v="${c}" title="All the steps of this dish">${I('list')}<span>Steps</span></button>`:''}<button class="btn s" data-a="pickSheet" data-v="${c}" title="Choose what to work on">${I('swap')}<span>Switch</span></button></div></header>`;
+ const head=`<header class="cph"><span class="av">${esc(initial(c))}</span><div class="who"><b>${esc(me)}</b><small>${esc(sub)}</small></div><div class="cpt">${k?`<button class="btn s" data-a="stepsSheet" data-v="${c}" aria-label="All the steps of this dish" title="All the steps of this dish">${I('list')}<span>Steps</span></button>`:''}<button class="btn s" data-a="pickSheet" data-v="${c}" aria-label="Choose what to work on" title="Choose what to work on">${I('swap')}<span>Switch</span></button></div></header>`;
  const undo=(st.last[c]||[]).length?`<button class="btn l sqb" data-a="undo" data-v="${c}" aria-label="Undo the last step" title="Undo the last step">${I('undo')}</button>`:'';
  const wrap=(body,k2)=>`<article class="cp ${S.active===c?'act':''}" data-chef="${c}"${k2?` data-k="${k2}"`:''} style="--ch:${chefCol(c)}${k2?`;--c:var(--${k2.split(':')[0]})`:''}">${head}${body}</article>`;
  const kid=SVG('0 0 100 120',ginger(0,4,1));
@@ -1084,19 +1144,19 @@ function panel(c,cs,P){const st=MS(),N=P.N,k=cs.k,me=N===2?chefName(c):'Your ste
  const open=x.deps.map(d=>P.K.get(d)).filter(d=>!d.dn).sort((a,b)=>(P.fin[b.key]||0)-(P.fin[a.key]||0));
  if(open.length){const b=open[0],bw=P.who[b.key];note+=`<div class="note first">${I('alert')} First: ${esc(lc(nod(b.s.t)))} (${REC[b.r].short})${N===2&&(bw===0||bw===1)&&bw!==c?`, ${esc(chefName(bw))} is on it`:''}.</div>`}
  else{const w=x.deps.map(d=>P.K.get(d)).filter(d=>d.dn&&d.rem>.5).sort((a,b)=>b.rem-a.rem)[0];if(w)note+=`<div class="note wait">${I('timer')} Ready in about ${dur(w.rem)}, when “${esc(lc(nod(w.s.t)))}” is done.</div>`}
- const tip=s.tip&&S.level!=='pro'?`<div class="tip"><b>Tip</b>${s.tip}</div>`:'';
+ const tip=s.tip&&S.level!=='pro'?`<details class="tip" data-detail="tip-${k}"><summary>Cooking tip</summary><p>${s.tip}</p></details>`:'';
  const pd=r.before.filter((_,j)=>st.prep[r.id+':'+j]).length;
- const prep=x.i===0&&r.before.length?`<details class="getr"${pd<r.before.length?' open':''}><summary>Get ready first · ${pd} of ${r.before.length}</summary>${r.before.map((_,j)=>prepCk(r,j)).join('')}</details>`:'';
- const go=`<button class="btn p xl go" data-a="done" data-v="${c}">${I('check')}<span>Done${s.w&&s.tm?`<small>starts the ${dur(s.tm)} timer</small>`:''}</span></button>`;
+ const prep=x.i===0&&r.before.length?`<details class="getr" data-detail="prep-${r.id}"><summary>Get ready first · ${pd} of ${r.before.length}</summary>${r.before.map((_,j)=>prepCk(r,j)).join('')}</details>`:'';
+ const go=`<button class="btn p xl go" data-a="done" data-v="${c}|${k}">${I('check')}<span>Done${s.w&&s.tm?`<small>starts the ${dur(s.tm)} timer</small>`:''}</span></button>`;
  const tb=!s.w&&s.tm?(tm?`<button class="btn g l" data-a="tpp" data-v="${tm.id}" aria-label="${tm.run?'Pause':'Resume'} the timer">${I(tm.run?'pause':'play')} <b data-tl="${tm.id}">${fmtT(tLeft(tm))}</b></button>`:`<button class="btn g l" data-a="stepT" data-v="${k}" aria-label="Start a ${s.tm} minute timer">${I('timer')} ${s.tm}m</button>`):'';
  const hand=N===2&&P.who[k]!==2?`<button class="btn l" data-a="hand" data-v="${c}" aria-label="Give this step to ${esc(chefName(1-c))}" title="Give this step to ${esc(chefName(1-c))}">${I('swap')}${esc(initial(1-c))}</button>`:'';
  const q=P.queue[c].filter(y=>y.key!==k).slice(0,2);
  const then=`<p class="then">${q.length?`Then: ${q.map(y=>`${esc(nod(y.s.t))} (${REC[y.r].short}${P.who[y.key]===2?', together':''})`).join(' · ')}`:'That’s your last planned step.'}</p>`;
- return wrap(`<div class="cpb">${note}<div class="rk"><span class="mini">${PIC[x.r]}</span><div><b>${r.title}</b><small>Step ${x.i+1} of ${r.steps.length}</small></div></div><h2>${s.t}</h2><p class="sx">${s.x}</p>${stepIngs(r,s)}${tip}${prep}</div><footer class="cpf"><div class="sacts">${undo}${hand}${tb}${go}</div>${then}</footer>`,k)}
+ return wrap(`<div class="cpb">${note}<div class="rk"><span class="mini">${PIC[x.r]}</span><div><b>${r.title}</b><small>Step ${x.i+1} of ${r.steps.length}</small></div></div><h2>${s.t}</h2><p class="sx">${s.x}</p>${stepIngs(r,s)}<div class="step-extra"><button class="btn s" data-a="ingredientsSheet" data-v="${r.id}">${I('list')} All ingredients</button><button class="btn s" data-a="go" data-v="home">Meal overview</button></div>${tip}${prep}</div><footer class="cpf"><div class="sacts">${undo}${hand}${tb}${go}</div>${then}</footer>`,k)}
 function upNext(P){const rows=P.steps.filter(x=>!x.dn&&!x.auto&&P.start[x.key]!=null).sort((a,b)=>P.start[a.key]-P.start[b.key]).slice(0,6);
- return `<div class="card upn"><div style="display:flex;justify-content:space-between;align-items:center;gap:.5rem"><p class="lbl" style="margin:0">Coming up</p><button class="btn s" data-a="go" data-v="plan">${I('clock')} Plan</button></div>
+ return `<details class="card upn" data-detail="upnext"><summary><span class="lbl" style="margin:0">Coming up</span></summary><div class="acts" style="margin:.4rem 0"><button class="btn s" data-a="go" data-v="plan">${I('clock')} Full plan</button></div>
  <p class="meta1" style="margin:.3rem 0 .4rem">${estFact(P)}</p>
- ${rows.map(x=>{const w=P.who[x.key];return `<div class="ur"><span class="mini">${PIC[x.r]}</span><div><span class="t">${esc(nod(x.s.t))}</span><small>${relP(P,P.start[x.key])} · ${REC[x.r].short}</small></div>${P.N===2?(w===2?`<span class="av" style="--ch:var(--brass)" title="Together">${I('heart')}</span>`:`<span class="av" style="--ch:${chefCol(w)}">${esc(initial(w))}</span>`):''}</div>`}).join('')||'<p class="meta1">Nothing left. Enjoy!</p>'}</div>`}
+ ${rows.map(x=>{const w=P.who[x.key];return `<div class="ur"><span class="mini">${PIC[x.r]}</span><div><span class="t">${esc(nod(x.s.t))}</span><small>${relP(P,P.start[x.key])} · ${REC[x.r].short}</small></div>${P.N===2?(w===2?`<span class="av" style="--ch:var(--brass)" title="Together">${I('heart')}</span>`:`<span class="av" style="--ch:${chefCol(w)}">${esc(initial(w))}</span>`):''}</div>`}).join('')||'<p class="meta1">Nothing left. Enjoy!</p>'}</details>`}
 
 /* ================= PLAN ================= */
 function vPlan(){const P=curPlan(),M=menu(),st=MS(),N=P.N,ds=P.end>P.serve+5?` Dessert around ${clk(P,P.end)}.`:'';
@@ -1121,7 +1181,7 @@ function vPlan(){const P=curPlan(),M=menu(),st=MS(),N=P.N,ds=P.end>P.serve+5?` D
  return `<div class="phead"><div><p class="lbl">${M.name}</p><h1>The plan</h1></div><div><span class="lbl2">Cooking today (tap to skip a dish)</span><div class="chips">${M.recipes.map(id=>`<button class="chip ${st.skip[id]?'off':''}" data-a="skipR" data-v="${id}" aria-pressed="${!st.skip[id]}" title="${st.skip[id]?'Add back':'Skip'} ${REC[id].title}">${st.skip[id]?'':I('check')}${REC[id].short}</button>`).join('')}</div></div></div>
  <div class="sum"><div class="card">${head}${pace}</div><div class="card">${tgt}<p class="meta1" style="margin-top:.8rem">${N===2?'Two cooks':'One cook'} · ${LEVELS[S.level].l} · <button class="lk" data-a="settings">${I('gear')} Change</button></p></div></div>
  <div class="sh"><h2>Who’s doing what</h2><span class="hand">a guide, not a stopwatch</span></div>
- <div class="card gantt">${lanes}<div class="ticks">${ticks}</div></div>
+ <details class="card gantt" data-detail="plan-timeline"><summary>Oven &amp; cooking timeline</summary>${lanes}<div class="ticks">${ticks}</div></details>
  <div class="cols" style="margin-top:1rem">${[0,1].slice(0,N).map(col).join('')}</div>
  <details class="card" style="margin-top:1rem"><summary class="lbl" style="cursor:pointer;margin:0">How the plan works</summary><p style="margin-top:.6rem">The plan starts from right now and redraws itself every time anyone taps Done, so running late or early never breaks it. It shares the steps between the cooks, keeps the oven at one temperature at a time (with time to heat up or cool down between dishes), and times the last dishes so they land together. Prep that’s best done fresh is planned as late as it can go. Hands-on times stretch or shrink with the experience you chose, and then with the pace you actually cook at.</p></details>
  <div class="acts"><button class="btn" data-a="restart">${I('fresh')} <span>Start this dinner over</span></button></div>${foot()}`}
@@ -1133,9 +1193,9 @@ function vRecipes(){const M=menu(),st=MS();let lid=S.lib[M.id];if(!M.recipes.inc
  <dl class="meta"><div><dt>Prep</dt><dd>${r.prep}</dd></div><div><dt>Cook</dt><dd>${r.cook}</dd></div><div><dt>Yield</dt><dd>${r.yield}</dd></div><div><dt>Heat</dt><dd>${r.oven}</dd></div></dl>
  <div class="acts"><button class="btn p xl" data-a="cookR" data-v="${r.id}">${I('chef')} Cook this now</button><label class="inc"><input class="sr" type="checkbox" data-c="inc" data-v="${r.id}" ${st.skip[r.id]?'':'checked'}><span class="cb">${I('check')}</span>In today’s cook</label></div></div></div>
  <p class="intro">${r.intro}</p>${r.kit?`<p class="kit">${I('list')} You’ll need: ${r.kit}</p>`:''}
- <div class="rcols"><div><h3>Before you start</h3>${r.before.map((_,k)=>prepCk(r,k)).join('')}<h3 style="margin-top:1.4rem">Ingredients</h3>${r.groups.map(g=>`<h4>${g[0]}</h4>${g[1].map(i=>ingCk(r.ing[i[0]])).join('')}`).join('')}</div>
- <div><h3>Method</h3><ol class="meth">${r.steps.map((s,i)=>{const d=!!st.done[r.id+':'+i];return `<li class="${d?'d':''}"><span class="no">${d?I('check'):i+1}</span><div><b>${s.t}</b>${s.x}${s.tm?` <span class="tmn">${I('timer')} ${s.tm} min</span>`:''}${s.b?` <span class="tmn">${I('heart')} two people</span>`:''}</div></li>`}).join('')}</ol></div></div>
- <aside class="mods"><h3>From the source, and what changed</h3><p>Based on <a href="${r.src}">${r.srcName}</a>. Ingredients marked <span class="mk">adapted</span> are additions or changes for this menu.</p><ul>${r.mods.map(m=>`<li>${m}</li>`).join('')}</ul></aside></article></section>${foot()}`}
+ <div class="rcols"><div>${r.before.length?`<details data-detail="recipe-prep-${r.id}"><summary>Before you start</summary>${r.before.map((_,k)=>prepCk(r,k)).join('')}</details>`:''}<details class="recipe-part" data-detail="recipe-ingredients-${r.id}" open><summary>Ingredients</summary>${r.groups.map(g=>`<h4>${g[0]}</h4>${g[1].map(i=>ingCk(r.ing[i[0]])).join('')}`).join('')}</details></div>
+ <div><details class="recipe-part" data-detail="recipe-method-${r.id}"${innerWidth>760?' open':''}><summary>Method</summary><ol class="meth">${r.steps.map((s,i)=>{const d=!!st.done[r.id+':'+i];return `<li class="${d?'d':''}"><span class="no">${d?I('check'):i+1}</span><div><b>${s.t}</b>${s.x}${s.tm?` <span class="tmn">${I('timer')} ${s.tm} min</span>`:''}${s.b?` <span class="tmn">${I('heart')} two people</span>`:''}</div></li>`}).join('')}</ol></details></div></div>
+ <details class="mods" data-detail="source-${r.id}"><summary>Recipe source &amp; adaptation</summary><p>Based on <a href="${r.src}">${r.srcName}</a>. Ingredients marked <span class="mk">adapted</span> are additions or changes for this menu.</p><ul>${r.mods.map(m=>`<li>${m}</li>`).join('')}</ul></details></article></section>${foot()}`}
 
 /* ================= SHOP ================= */
 const CHRISTMAS_SHOP=[
@@ -1505,10 +1565,11 @@ const christmasState=()=>msFor('family-christmas-shop');
 const christmasShopText=()=>{const st=christmasState();return 'Christmas dinner for six — shopping list\n'+CHRISTMAS_SHOP.map(([cat,items])=>'\n'+cat+'\n'+items.map(i=>(st.shop[i[0]]?'[x]':'[ ]')+' '+i[1]+(i[2]?': '+i[2]:'')+' ('+i[3]+')').join('\n')).join('\n')};
 function christmasShop(){const st=christmasState(),all=CHRISTMAS_SHOP.flatMap(c=>c[1]),left=all.filter(i=>!st.shop[i[0]]).length;
  return `<section id="christmas-shopping" aria-labelledby="christmas-shopping-title" style="margin-bottom:2rem"><div class="phead"><div><p class="lbl">A cozy holiday meal · serves 6</p><h1 id="christmas-shopping-title">Christmas shopping list</h1><p class="left">${left?left+' of '+all.length+' still to gather':'Everything is in the kitchen!'}</p></div><div class="acts"><button class="btn p" data-a="christmasCopy">${I('copy')} Copy Christmas list</button><button class="btn" data-a="christmasLeft">${I(st.left?'eye':'eyeoff')} ${st.left?'Show everything':'Hide gathered'}</button><button class="btn" data-a="christmasReset">${I('reset')} Uncheck all</button></div></div>
- <div class="card" style="padding:1rem;margin-bottom:1rem"><p class="lbl">On the table</p><h2>Christmas dinner for six</h2><p>Wild mushroom, Gruyère &amp; thyme palmiers · red-wine-braised beef · Yukon Gold mash · browned-butter green beans almondine · apple crisp &amp; vanilla ice cream · pumpkin streusel muffins.</p><p class="meta1"><b>Appetizer, makes about 16–20:</b> Finely chop 8–10 oz mixed mushrooms and 1 shallot. Sauté in 1 Tbsp butter with thyme until the moisture is gone; cool. Spread the mixture and about ¾ cup grated Gruyère on a thawed sheet of puff pastry, roll both long sides inward to meet, chill 20 minutes, slice ½-inch thick and brush lightly with beaten egg. Bake following the pastry package temperature (typically 400°F) until golden and fully cooked, about 15–20 minutes. Cool on a rack, refrigerate for transport and refresh in the oven.</p><p class="meta1">Welcome cranberry-orange rosemary spritz (sparkling wine or sparkling water), Cabernet with dinner, coffee with dessert. For six spritzes, mix 2 oz cranberry juice and 1 oz orange juice per glass, top with 3 oz sparkling wine or sparkling water, add ice and rosemary.</p><p class="meta1">Day before: braise the beef and bake muffins; cook the mushroom filling and bake the apple crisp. Cool and refrigerate perishables promptly in shallow containers. On serving day, make mash and blanch green beans; bake the palmiers and cool them on a rack. Transport perishables at 40°F or colder in a cooler with ice packs. At the destination, refresh the palmiers in the oven first while the beef reheats gently in its sauce on the stove. Reheat the mash separately; finish the beans last and toss with browned butter and toasted almonds. Check cooked, chilled dishes reach 165°F with an instant-read thermometer. Warm the crisp during dinner. Keep ice cream frozen separately (confirm freezer space or get it near the destination), and pour the spritz on arrival.</p></div>
+ <details class="card holiday-prep" data-detail="holiday-prep" style="padding:1rem;margin-bottom:1rem"><summary><span class="lbl">Christmas menu &amp; make-ahead plan</span></summary><h2>Christmas dinner for six</h2><p>Wild mushroom, Gruyère &amp; thyme palmiers · red-wine-braised beef · Yukon Gold mash · browned-butter green beans almondine · apple crisp &amp; vanilla ice cream · pumpkin streusel muffins.</p><p class="meta1"><b>Appetizer, makes about 16–20:</b> Finely chop 8–10 oz mixed mushrooms and 1 shallot. Sauté in 1 Tbsp butter with thyme until the moisture is gone; cool. Spread the mixture and about ¾ cup grated Gruyère on a thawed sheet of puff pastry, roll both long sides inward to meet, chill 20 minutes, slice ½-inch thick and brush lightly with beaten egg. Bake following the pastry package temperature (typically 400°F) until golden and fully cooked, about 15–20 minutes. Cool on a rack, refrigerate for transport and refresh in the oven.</p><p class="meta1">Welcome cranberry-orange rosemary spritz (sparkling wine or sparkling water), Cabernet with dinner, coffee with dessert. For six spritzes, mix 2 oz cranberry juice and 1 oz orange juice per glass, top with 3 oz sparkling wine or sparkling water, add ice and rosemary.</p><p class="meta1">Day before: braise the beef and bake muffins; cook the mushroom filling and bake the apple crisp. Cool and refrigerate perishables promptly in shallow containers. On serving day, make mash and blanch green beans; bake the palmiers and cool them on a rack. Transport perishables at 40°F or colder in a cooler with ice packs. At the destination, refresh the palmiers in the oven first while the beef reheats gently in its sauce on the stove. Reheat the mash separately; finish the beans last and toss with browned butter and toasted almonds. Check cooked, chilled dishes reach 165°F with an instant-read thermometer. Warm the crisp during dinner. Keep ice cream frozen separately (confirm freezer space or get it near the destination), and pour the spritz on arrival.</p></details>
  <div class="pgrid">${CHRISTMAS_SHOP.map(([cat,items])=>{const vis=items.filter(i=>!st.left||!st.shop[i[0]]);if(!vis.length)return '';return `<div class="card pcat"><div class="ph">${SVG('0 0 64 64',IC64[CATI[cat]||'carton']||'')}<h2>${esc(cat)}</h2><small>${items.filter(i=>!st.shop[i[0]]).length} left</small></div>${vis.map(i=>ckRow('christmasShop',i[0],st.shop[i[0]],esc(i[1])+(i[2]?' <span class="pq">'+esc(i[2])+'</span>':'')+'<span class="pw">'+esc(i[3])+'</span>')).join('')}</div>`}).join('')}</div></section>`}
+function vHoliday(){return `<div class="acts" style="margin:0 0 1rem"><button class="btn" data-a="go" data-v="meals">Back to meals</button></div>${christmasShop()}`}
 function vShop(){const M=menu(),st=MS(),L=SHOP[M.id],all=L.flatMap(c=>c[1]),left=all.filter(i=>!st.shop[i[0]]).length;
- return `${christmasShop()}<div class="phead"><div><p class="lbl">${M.name}</p><h1>Shopping list</h1><p class="left">${left?`${left} of ${all.length} still to gather`:'Everything is in the kitchen!'}</p></div>
+ return `<div class="phead"><div><p class="lbl">${M.name}</p><h1>Shopping list</h1><p class="left">${left?`${left} of ${all.length} still to gather`:'Everything is in the kitchen!'}</p></div>
  <div class="acts"><button class="btn p" data-a="copy">${I('copy')} Copy list</button><button class="btn" data-a="left">${I(st.left?'eye':'eyeoff')} ${st.left?'Show everything':'Hide gathered'}</button><button class="btn" data-a="shopReset">${I('reset')} Uncheck all</button></div></div>
  <p class="meta1" style="margin-bottom:1rem">Duplicates are combined and totaled, and each line notes where it’s used.</p>
  <div class="pgrid">${L.map(([cat,items])=>{const vis=items.filter(i=>!st.left||!st.shop[i[0]]);if(!vis.length)return '';return `<div class="card pcat"><div class="ph">${SVG('0 0 64 64',IC64[CATI[cat]]||'')}<h2>${cat}</h2><small>${items.filter(i=>!st.shop[i[0]]).length} left</small></div>${vis.map(i=>ckRow('shop',i[0],st.shop[i[0]],`${i[1]}${i[2]?` <span class="pq">${i[2]}</span>`:''}<span class="pw">${i[3]}</span>`)).join('')}</div>`}).join('')}</div>${foot()}`}
@@ -1522,10 +1583,11 @@ function settingsSheet(){sheet(`${shd('Settings')}
  <div class="sq"><span class="lbl2">Who’s cooking?</span><div class="seg big">${[[1,'Just me'],[2,'Two of us']].map(([v,l])=>`<button data-a="setChefs" data-v="${v}" aria-pressed="${S.chefs===v}">${l}</button>`).join('')}</div></div>
  ${S.chefs===2?`<div class="sq two"><label class="field">First cook<input id="n0" maxlength="16" placeholder="Chef A" value="${esc(S.names[0]||'')}"></label><label class="field">Second cook<input id="n1" maxlength="16" placeholder="Chef B" value="${esc(S.names[1]||'')}"></label></div>`:`<div class="sq"><label class="field">Your name (optional)<input id="n0" maxlength="16" placeholder="Chef A" value="${esc(S.names[0]||'')}"></label></div>`}
  <div class="sq"><span class="lbl2">Experience</span><div class="seg big">${Object.entries(LEVELS).map(([k,o])=>`<button data-a="setLevel" data-v="${k}" aria-pressed="${S.level===k}">${o.l}</button>`).join('')}</div><p class="meta1" style="margin-top:.4rem">${LEVELS[S.level].d}</p></div>
- <div class="sq"><span class="lbl2">Dinner</span>${MENUS.map(m=>`<button class="opt ${m.id===S.menu?'on':''}" data-a="setMenu" data-v="${m.id}"><span class="mini">${PIC[m.pic]}</span><span><b>${m.name}</b><small>${m.serves}</small></span>${m.id===S.menu?I('check'):''}</button>`).join('')}</div>
+ <div class="sq"><span class="lbl2">Current dinner</span><p class="meta1">${menu().name}</p><button class="btn s" data-a="go" data-v="meals">Change meal</button></div>
  <div class="acts"><button class="btn" data-a="sound">${I('vol')} Test sound</button><button class="btn" data-a="fs">${I('full')} Full screen</button><button class="btn" data-a="restart">${I('fresh')} <span>Start this dinner over</span></button></div>
  <div class="acts"><button class="btn p xl" data-a="saveNames">${I('check')} Done</button></div>`)}
-function menuSheet(){sheet(`${shd('Choose a dinner')}${MENUS.map(m=>`<button class="opt ${m.id===S.menu?'on':''}" data-a="setMenu" data-v="${m.id}"><span class="mini">${PIC[m.pic]}</span><span><b>${m.name}</b><small>${m.sub}</small></span>${m.id===S.menu?I('check'):''}</button>`).join('')}`)}
+function menuSheet(){go('meals')}
+function ingredientsSheet(id){const r=REC[id];if(!r||!menu().recipes.includes(id))return;sheet(`${shd(r.title)}<p class="meta1">Amounts for this recipe. Check off what you’ve gathered.</p>${r.groups.map(g=>`<h3 style="margin:.8rem 0 .4rem">${g[0]}</h3>${g[1].map(i=>ingCk(r.ing[i[0]])).join('')}`).join('')}`)}
 let SHC=0,SHR=null;
 function pickSheet(c){SHC=c;const P=plan(),st=MS(),M=menu(),cur=st.pick[c];
  const items=M.recipes.filter(id=>!st.skip[id]).map(id=>{const r=REC[id],i=r.steps.findIndex((_,j)=>!st.done[id+':'+j]&&!(P.K.get(id+':'+j)||{}).auto);
@@ -1534,7 +1596,7 @@ function pickSheet(c){SHC=c;const P=plan(),st=MS(),M=menu(),cur=st.pick[c];
   return `<button class="opt${k===cur?' on':''}" data-a="pickR" data-v="${c}|${k}"><span class="mini">${PIC[id]}</span><span><b>${r.title}</b><small>Next: ${esc(nod(r.steps[i].t))}${oth?` (${esc(chefName(1-c))} is on it)`:blk?' (after an earlier step)':''}</small></span>${I('right')}</button>`}).join('');
  sheet(`${shd(P.N===2?`What should ${esc(chefName(c))} do?`:'Work on something else')}<button class="opt" data-a="pickR" data-v="${c}|"><span class="mini" style="display:grid;place-items:center">${I('clock')}</span><span><b>Follow the plan</b><small>Let the app choose the next step</small></span>${I('right')}</button>${items}`)}
 function stepsSheet(c,rid){SHC=c;const st=MS(),k=st.pick[c];rid=rid||(k?k.split(':')[0]:SHR);if(!rid||!REC[rid])return;SHR=rid;const r=REC[rid];
- sheet(`${shd(r.title)}<p class="meta1" style="margin:-.2rem 0 .8rem">Tick off anything that’s already done, or jump to any step.</p>${r.steps.map((s,i)=>{const kk=rid+':'+i,d=!!st.done[kk];return `<div class="opt ${kk===k?'on':''}"><label style="display:inline-grid;cursor:pointer"><input class="sr" type="checkbox" data-c="step" data-v="${kk}" ${d?'checked':''} aria-label="Done: ${esc(s.t)}"><span class="cb">${I('check')}</span></label><span><b>${i+1}. ${s.t}</b><small>${s.ings.length?esc(s.ings.map(id=>r.ing[id].q+' '+r.ing[id].n).join(', ')):s.tm?dur(s.tm):''}</small></span>${d||kk===k?'':`<button class="btn s" data-a="pickR" data-v="${c}|${kk}">Do now</button>`}</div>`}).join('')}`)}
+ sheet(`${shd(r.title)}<p class="meta1" style="margin:-.2rem 0 .8rem">Mark steps already finished, or jump to a step. Manual checks don’t start timers; use the Cook screen for that.</p>${r.steps.map((s,i)=>{const kk=rid+':'+i,d=!!st.done[kk];return `<div class="opt ${kk===k?'on':''}"><label style="display:inline-grid;cursor:pointer"><input class="sr" type="checkbox" data-c="step" data-v="${kk}" ${d?'checked':''} aria-label="Done: ${esc(s.t)}"><span class="cb">${I('check')}</span></label><span><b>${i+1}. ${s.t}</b><small>${s.ings.length?esc(s.ings.map(id=>r.ing[id].q+' '+r.ing[id].n).join(', ')):s.tm?dur(s.tm):''}</small></span>${d||kk===k?'':`<button class="btn s" data-a="pickR" data-v="${c}|${kk}">Do now</button>`}</div>`}).join('')}`)}
 function tnewSheet(){const names=['Kitchen timer','Oven','Stovetop','Resting','Coffee'];
  sheet(`${shd('New timer')}<span class="lbl2">Name</span><div class="chips" style="margin-bottom:1rem">${names.map(n=>`<button class="chip ${NT.name===n?'on':''}" data-a="ntName" data-v="${n}">${n}</button>`).join('')}</div>
  <span class="lbl2">Minutes</span><div class="mins"><button class="ib big" data-a="ntAdd" data-v="-5" aria-label="5 minutes less">−5</button><button class="ib big" data-a="ntAdd" data-v="-1" aria-label="1 minute less">−1</button><b>${NT.min}</b><button class="ib big" data-a="ntAdd" data-v="1" aria-label="1 minute more">+1</button><button class="ib big" data-a="ntAdd" data-v="5" aria-label="5 minutes more">+5</button></div>
@@ -1542,15 +1604,25 @@ function tnewSheet(){const names=['Kitchen timer','Oven','Stovetop','Resting','C
  <div class="acts"><button class="btn p xl" data-a="ntGo">${I('play')} Start ${NT.min}-minute timer</button></div>`)}
 
 /* ================= RENDER ================= */
-function render(){PL=null;document.body.dataset.view=view;$('#mname').textContent=menu().name;
- const sc={};document.querySelectorAll('.cp[data-k]').forEach(p=>{const b=p.querySelector('.cpb');if(b)sc[p.dataset.chef+'|'+p.dataset.k]=b.scrollTop});
- $('#app').innerHTML={home:vHome,cook:vCook,plan:vPlan,recipes:vRecipes,shop:vShop}[view]();
+let lastRenderScope='';
+const disclosureState=new Map();
+function render(){const scope=view+'|'+S.menu,same=scope===lastRenderScope,app=$('#app'),active=document.activeElement;let focus=null;
+ if(same&&active&&app.contains(active)){const c=active.dataset.c,a=active.dataset.a,v=active.dataset.v,key=active.closest('.cp')?.dataset.k||'';if(c||a)focus={c,a,v,key};}
+ if(lastRenderScope)document.querySelectorAll('#app details[data-detail]').forEach(d=>disclosureState.set(lastRenderScope+'|'+d.dataset.detail,d.open));
+ const sy=same?window.scrollY:0,sc={};if(same)document.querySelectorAll('.cp[data-k]').forEach(p=>{const b=p.querySelector('.cpb');if(b)sc[p.dataset.chef+'|'+p.dataset.k]=b.scrollTop});
+ PL=null;document.body.dataset.view=view;$('#mname').textContent=view==='holiday'?'Christmas dinner':menu().name;
+ document.documentElement.style.setProperty('--meal-accent',menu().idea?ideaTheme(DINNER_IDEAS.find(r=>'idea-'+r.id===S.menu)||{}).accent:'var(--gold)');
+ app.innerHTML={meals:vMeals,home:vHome,cook:vCook,plan:vPlan,recipes:vRecipes,shop:vShop,holiday:vHoliday}[view]();
+ document.querySelectorAll('#app details[data-detail]').forEach(d=>{const id=scope+'|'+d.dataset.detail;if(disclosureState.has(id))d.open=disclosureState.get(id)});
  document.querySelectorAll('.cp[data-k]').forEach(p=>{const v=sc[p.dataset.chef+'|'+p.dataset.k],b=p.querySelector('.cpb');if(v&&b)b.scrollTop=v});
- document.querySelectorAll('.tab').forEach(a=>a.dataset.v===view?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))}
-function go(v){view=VIEWS.includes(v)?v:'home';S.view=view;save();closeSheet();render();window.scrollTo(0,0);wake()}
-window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(VIEWS.includes(h)&&h!==view)go(h)});
+ const tabView=(view==='home'||view==='holiday')?'meals':view;document.querySelectorAll('.tab').forEach(a=>a.dataset.v===tabView?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ lastRenderScope=scope;if(same){window.scrollTo(0,sy);if(focus){const opts=app.querySelectorAll(focus.c?'[data-c]':'[data-a]');const found=[...opts].find(el=>el.dataset.c===focus.c&&el.dataset.a===focus.a&&el.dataset.v===focus.v&&(el.closest('.cp')?.dataset.k||'')===focus.key);if(found&&!found.disabled)found.focus({preventScroll:true})}}
+}
+function go(v,fromHistory=false){view=VIEWS.includes(v)?v:'meals';if(!S.setup&&view!=='meals'&&view!=='holiday')view='meals';S.view=view;save();closeSheet();if(!fromHistory&&location.hash!=='#'+view)history.pushState(null,'','#'+view);render();window.scrollTo(0,0);wake()}
+window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(VIEWS.includes(h)&&h!==view)go(h,true)});
 $('#sheet').addEventListener('click',e=>{if(e.target.id==='sheet')closeSheet()});
-function finishStep(c){const P=plan(),k=curStep(c,P).k;if(!k)return;const x=P.K.get(k),s=x.s,st=MS(),now=Date.now();
+const doneGuard=[0,0];
+function finishStep(c,expected){if(Date.now()-doneGuard[c]<400)return;const P=plan(),k=curStep(c,P).k;if(!k||(expected&&expected!==k))return;doneGuard[c]=Date.now();const x=P.K.get(k),s=x.s,st=MS(),now=Date.now();
  st.done[k]=now;st.last[c]=(st.last[c]||[]).concat(k).slice(-25);st.pick=st.pick.map(p=>p===k?null:p);
  if(s.w&&s.tm){st.wait[k]=now+s.tm*60000;startTimer(k,stepName(k),s.tm,s.m,s.c!=null?[x.r,s.c]:null,true)}
  else{const t=tByKey(k);if(t)S.timers=S.timers.filter(y=>y!==t)}
@@ -1565,14 +1637,15 @@ const A={
  settings(){settingsSheet()},menuSheet(){menuSheet()},
  setChefs(v){S.chefs=+v;if(S.active>=S.chefs)S.active=0;resetRel();save();if(!$('#sheet').hidden)settingsSheet();render()},
  setLevel(v){S.level=v;resetRel();save();if(!$('#sheet').hidden)settingsSheet();render()},
- setupDone(){S.setup=true;save();go('cook')},
+ setupDone(){S.setup=true;save();go('home')},
  saveNames(){const a=$('#n0'),b=$('#n1');if(a)S.names[0]=a.value.trim().slice(0,16);if(b)S.names[1]=b.value.trim().slice(0,16);save();closeSheet();render()},
- setMenu(v){if(!MENU[v])return;S.menu=v;save();closeSheet();render();toast(`${MENU[v].name} is on`)},
+ setMenu(v){if(!MENU[v])return;if(S.menu!==v){MS().target=S.target;S.menu=v;S.active=0;S.target=MS().target??null}S.setup=true;save();go('home')},
  openR(v){S.lib[S.menu]=v;go('recipes')},
  lib(v){S.lib[S.menu]=v;save();render();window.scrollTo(0,0)},
  cookR(v){const st=MS();if(st.skip[v])delete st.skip[v];const P=plan(),i=REC[v].steps.findIndex((_,j)=>!st.done[v+':'+j]&&!(P.K.get(v+':'+j)||{}).auto);if(i>=0)A.pickR(S.active+'|'+v+':'+i);else go('cook')},
- chef(v){S.active=+v;save();render()},
- done(v){finishStep(+v)},
+ chef(v){S.active=+v;save();render();if(!isWide())window.scrollTo(0,0)},
+ ingredientsSheet(v){ingredientsSheet(v)},
+ done(v){const [c,k]=v.split('|');finishStep(+c,k);if(!isWide())window.scrollTo(0,0)},
  undo(v){undoStep(+v)},
  hand(v){const c=+v,P=plan(),k=curStep(c,P).k;if(!k)return;const st=MS(),o=1-c;st.by[k]=o;st.pick[c]=null;delete st.at[k];S.active=c;save();render();toast(`Handed to ${chefName(o)}: ${nod(P.K.get(k).s.t)}`)},
  stepsSheet(v){stepsSheet(+v)},pickSheet(v){pickSheet(+v)},
@@ -1594,8 +1667,8 @@ const A={
  ackGo(v){const t=S.timers.find(x=>x.id===v);S.timers=S.timers.filter(x=>x.id!==v);if(t&&t.key&&t.key.includes(':')){const r=t.key.split(':')[0],m=menuOf(r);if(m&&m.id!==S.menu)S.menu=m.id;const P=plan(),nx=P.steps.filter(x=>x.r===r&&!x.dn&&!x.auto&&P.start[x.key]!=null).sort((a,b)=>P.start[a.key]-P.start[b.key])[0];if(nx){const w=P.who[nx.key];if(w===0||w===1)S.active=w}}save();strip();alarm();go('cook')},
  snooze(v){const t=S.timers.find(x=>x.id===v);if(t)Object.assign(t,{total:300,left:300,end:Date.now()+300000,run:true,done:false,ack:false,chain:null});save();strip();alarm();render()},
  skipR(v){const st=MS();st.skip[v]?delete st.skip[v]:st.skip[v]=1;st.rel={};save();render()},
- target(v){if(v==='asap')S.target=null;else if(S.target==null){const P=plan();S.target=Math.round((nowM()+P.serve+30)/15)*15%1440}save();render()},
- tgtAdj(v){S.target=((S.target+(+v))%1440+1440)%1440;save();render()},
+ target(v){if(v==='asap')S.target=null;else if(S.target==null){const P=plan();S.target=Math.round((nowM()+P.serve+30)/15)*15%1440}MS().target=S.target;save();render()},
+ tgtAdj(v){S.target=((S.target+(+v))%1440+1440)%1440;MS().target=S.target;save();render()},
  restart(v,b){if(Date.now()-resetArm>4000){resetArm=Date.now();const sp=b.querySelector('span');if(sp)sp.textContent='Tap again to clear this dinner’s progress';return}freshStart()},
  copy(){const txt=shopText(),fb=()=>sheet(`${shd('Copy your list')}<textarea readonly style="width:100%;height:50vh;font:.9rem var(--ui);padding:.8rem;background:var(--bg);color:var(--ink);border:1px solid var(--stone);border-radius:1rem">${esc(txt)}</textarea>`);
   try{navigator.clipboard.writeText(txt).then(()=>toast('Shopping list copied.'),fb)}catch(e){fb()}},
@@ -1616,8 +1689,8 @@ document.addEventListener('change',e=>{const el=e.target,c=el.dataset.c,v=el.dat
  if(c==='christmasShop'){const cs=christmasState();el.checked?cs.shop[v]=1:delete cs.shop[v];save();render();return}
  if(c==='shop'){el.checked?st.shop[v]=1:delete st.shop[v];save();render();return}
  if(c==='inc'){el.checked?delete st.skip[v]:st.skip[v]=1;st.rel={};save();render();return}
- if(c==='step'){if(el.checked){st.done[v]=Date.now();st.pick=st.pick.map(p=>p===v?null:p)}else{delete st.done[v];delete st.wait[v]}save();render();if(!$('#sheet').hidden)stepsSheet(SHC,SHR)}});
-document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeSheet();return}if(e.target.matches&&e.target.matches('input,textarea'))return;if(view!=='cook'||!$('#sheet').hidden||!$('#alarm').hidden)return;
+ if(c==='step'){if(el.checked){st.done[v]=Date.now();st.pick=st.pick.map(p=>p===v?null:p)}else{delete st.done[v]}delete st.wait[v];S.timers=S.timers.filter(t=>t.key!==v);save();strip();alarm();render();if(!$('#sheet').hidden)stepsSheet(SHC,SHR)}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeSheet();return}if(e.repeat||e.target.closest?.('input,textarea,button,a,summary,select,[contenteditable]'))return;if(view!=='cook'||!$('#sheet').hidden||!$('#alarm').hidden)return;
  if(e.key==='ArrowRight'||e.key===' '&&!e.target.closest('button')){e.preventDefault();finishStep(S.active)}else if(e.key==='ArrowLeft')undoStep(S.active);else if(e.key==='1'||e.key==='2'){if(S.chefs===2){S.active=+e.key-1;save();render()}}});
 /* on a phone or tablet with two cooks, swipe sideways on the step to switch cooks */
 let sw=null;
@@ -1634,14 +1707,14 @@ setInterval(()=>{let ch=false;
  if(ch){save();strip();render();alarm()}
  document.querySelectorAll('[data-tl]').forEach(el=>{const t=S.timers.find(x=>x.id===el.dataset.tl);if(t&&!t.done)el.textContent=fmtT(tLeft(t))});
  document.querySelectorAll('[data-tp]').forEach(el=>{const t=S.timers.find(x=>x.id===el.dataset.tp);if(t&&t.total&&!t.done)el.style.width=tPc(t)+'%'})},500);
-let lastMin=Math.floor(nowM());setInterval(()=>{clock();const m=Math.floor(nowM());if(m!==lastMin){lastMin=m;if((view==='cook'||view==='plan'||view==='home')&&$('#sheet').hidden&&$('#alarm').hidden&&!(document.activeElement&&document.activeElement.matches&&document.activeElement.matches('input')))render()}},5000);
+let lastMin=Math.floor(nowM());setInterval(()=>{clock();const m=Math.floor(nowM());if(m!==lastMin){lastMin=m;if((view==='cook'||view==='plan')&&$('#sheet').hidden&&$('#alarm').hidden&&!(document.activeElement&&document.activeElement.matches&&document.activeElement.matches('input')))render()}},5000);
 
 /* ================= START ================= */
 const hdr=$('#top'),setHH=()=>document.documentElement.style.setProperty('--hh',hdr.offsetHeight+'px');
 try{new ResizeObserver(setHH).observe(hdr)}catch(e){window.addEventListener('resize',setHH)}
 $('#fsb').innerHTML=I('full');$('#tnb').innerHTML=I('timer');$('#gear').innerHTML=I('gear');
 {const n=Date.now();S.timers=S.timers.filter(t=>!(t.run&&t.end&&n-t.end>30*60000)&&!(t.done&&n-(t.fin||0)>30*60000))}
-clock();sndUI();strip();{const h=location.hash.slice(1);go(VIEWS.includes(h)?h:(S.setup?(S.view||'home'):'home'))}setHH();alarm();
+clock();sndUI();strip();{const h=location.hash.slice(1);go(VIEWS.includes(h)?h:(S.setup?(VIEWS.includes(S.view)?S.view:'home'):'meals'),true);if(location.hash!=='#'+view)history.replaceState(null,'','#'+view)}setHH();alarm();
 }
 </script>
 </body>
